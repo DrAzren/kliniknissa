@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-11-29_VIDEO_02_MENTAL_HEALTH_TRAUMA_BANJIR_trauma-banjir",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Trauma selepas banjir: bila perlu bantuan?",
+  "elevenlabs": {
+    "flow_id": "LaYhsXkZ6QSndXFpSC2S",
+    "tts_generation_id": "bVEz5FvyWavWRIv4VwXr",
+    "tts_credits": 1413.86,
+    "tts_duration_s": 84.48,
+    "sfx": {
+      "file": "rain.mp3 baharu (2 s)",
+      "generation_id": "5GV3PeSLxeN4DHoVRy5W",
+      "credits": 6.67
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending."
+}

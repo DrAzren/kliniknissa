@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-11-29_VIDEO_01_KESIHATAN_HEPATITIS_B_hepatitis-b",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Hepatitis B: senyap tapi merosakkan hati",
+  "elevenlabs": {
+    "flow_id": "LaYhsXkZ6QSndXFpSC2S",
+    "tts_generation_id": "jbmROeEzQA2QlxLnRl1r",
+    "tts_credits": 1376.86,
+    "tts_duration_s": 85.28,
+    "sfx": {
+      "file": "diguna semula sahaja (0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending."
+}
