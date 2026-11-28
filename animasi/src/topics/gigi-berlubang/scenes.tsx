@@ -23,7 +23,7 @@ const Kid: React.FC<{x: number; y: number; w: number; mood?: 'sad' | 'happy' | '
 /** Lelehan ubat gigi: "beras" atau "kacang". */
 const Paste: React.FC<{big?: boolean}> = ({big}) => (
   <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
-    <svg width={160} height={80} viewBox="0 0 160 80">
+    <svg width={96} height={48} viewBox="0 0 160 80">
       <rect x={10} y={46} width={140} height={16} rx={8} fill="#4FA3FF" />
       {[0, 1, 2, 3, 4, 5, 6].map((i) => <rect key={i} x={70 + i * 10} y={30} width={6} height={16} fill="#fff" />)}
       {big ? <ellipse cx={100} cy={22} rx={16} ry={12} fill="#BFE3F7" stroke="#fff" strokeWidth={3} /> : <ellipse cx={100} cy={26} rx={7} ry={4} fill="#BFE3F7" stroke="#fff" strokeWidth={2} />}
@@ -151,8 +151,8 @@ export const Berus: React.FC<SceneProps> = (p) => {
       hero={<KIcon name="toothbrush" size={250} f={f} />}
       items={[
         {a: at(p, 'berfluorida', 2.4), icon: <KIcon name="toothbrush" size={76} f={f} />, text: 'Ubat gigi berfluorida', bg: C.green},
-        {a: aBawah, icon: <Paste />, text: 'Bawah 3 tahun: sebesar beras', size: 30},
-        {a: aAtas, icon: <Paste big />, text: '3 tahun+: sebesar biji kacang', size: 30, bg: C.green},
+        {a: aBawah, icon: <KIcon name="baby" size={76} />, text: '< 3 tahun: sebesar beras', size: 34},
+        {a: aAtas, icon: <KIcon name="person" size={76} />, text: '3 tahun+: sebesar kacang', size: 34, bg: C.green},
       ]}
       mood="happy"
     />
@@ -313,4 +313,4 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   sakit: Sakit, pulih: Pulih, penutup: Penutup,
 };
 
-void Txt;
+void Txt; void Paste;
