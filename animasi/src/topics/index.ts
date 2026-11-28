@@ -125,6 +125,18 @@ import {SCENES as S31} from './anak-skrin/scenes';
 import {Cover as Cover31} from './anak-skrin/Cover';
 import script31 from '../../topics/anak-skrin/script.json';
 import words31 from '../../topics/anak-skrin/words.json';
+import {SCENES as S32} from './hepatitis-b/scenes';
+import {Cover as Cover32} from './hepatitis-b/Cover';
+import script32 from '../../topics/hepatitis-b/script.json';
+import words32 from '../../topics/hepatitis-b/words.json';
+import {SCENES as S33} from './trauma-banjir/scenes';
+import {Cover as Cover33} from './trauma-banjir/Cover';
+import script33 from '../../topics/trauma-banjir/script.json';
+import words33 from '../../topics/trauma-banjir/words.json';
+import {SCENES as S34} from './gigi-berlubang/scenes';
+import {Cover as Cover34} from './gigi-berlubang/Cover';
+import script34 from '../../topics/gigi-berlubang/script.json';
+import words34 from '../../topics/gigi-berlubang/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -165,5 +177,8 @@ export const TOPICS: Record<string, Topic> = {
   'jatuh-warga-emas': {script: script29 as ScriptFile, words: words29 as WordsFile, scenes: S29, Cover: Cover29},
   'senaman-mood': {script: script30 as ScriptFile, words: words30 as WordsFile, scenes: S30, Cover: Cover30},
   'anak-skrin': {script: script31 as ScriptFile, words: words31 as WordsFile, scenes: S31, Cover: Cover31},
+  'hepatitis-b': {script: script32 as ScriptFile, words: words32 as WordsFile, scenes: S32, Cover: Cover32},
+  'trauma-banjir': {script: script33 as ScriptFile, words: words33 as WordsFile, scenes: S33, Cover: Cover33},
+  'gigi-berlubang': {script: script34 as ScriptFile, words: words34 as WordsFile, scenes: S34, Cover: Cover34},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };
