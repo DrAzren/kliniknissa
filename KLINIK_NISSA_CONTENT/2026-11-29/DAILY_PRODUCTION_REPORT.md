@@ -40,7 +40,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag,
   - #5 warning signs: nightmares, flashbacks, avoidance, hypervigilance for > 1 month and disrupting life
 - **Extra:** effective treatment exists (trauma-focused talking therapy).
 - **Voice:** 1 take, 84.48 s (generation `bVEz5FvyWavWRIv4VwXr`). **Leveled locally** (see Notes).
-- **Duration / tech:** V2_TECH
+- **Duration / tech:** 85.03 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (82 MB → 67 MB), AAC 48 kHz, **−14.4 LUFS**, TP −1.1 dB. Slightly below −14 because of the true-peak cap.
 - **SFX:**
   - **New:** `sfx_rain.mp3` (heavy rain & thunder, on "hujan lebat").
   - Reused: water splash, tick, sting, slap, pop on #1–#5, chime, whoosh.
@@ -59,7 +59,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag,
   - #5 first dental visit when the first tooth appears or before age 1; regular check-ups
 - **Extra:** toothache or discoloured teeth → see a dentist promptly.
 - **Voice:** 1 take, 81.84 s (generation `gMRdx3cQpcgS4I7AmFYe`). **Leveled locally** (see Notes).
-- **Duration / tech:** V3_TECH
+- **Duration / tech:** 82.41 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (82 MB → 66 MB), AAC 48 kHz, **−14.0 LUFS**, TP −1.1 dB.
 - **SFX:**
   - **New:** `sfx_brush.mp3` (toothbrushing).
   - Reused: sting, slap, pop on #1–#5, chime, whoosh.
@@ -89,6 +89,6 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag,
 - **Higgsfield:** 0 credits
 
 ## Notes
-- **Voice leveling (local, 0 credits, no regeneration):** the trauma-banjir take (−19.6 LUFS) and the gigi-berlubang take (−16.5 LUFS) were quiet and peaky, so the first renders came out at −16.9 and −15.1 LUFS. Both `voice.mp3` files were leveled with ffmpeg two-pass `loudnorm` (linear, I −14, TP −1.5) to −14.9 / −14.7 LUFS, duration unchanged, then the videos were re-rendered. Original takes kept in the session scratchpad.
+- **Voice leveling (local, 0 credits, no regeneration):** the trauma-banjir take (−19.6 LUFS) and the gigi-berlubang take (−16.5 LUFS) were quiet and peaky, so the first renders came out at −16.9 and −15.1 LUFS. Both `voice.mp3` files were leveled with ffmpeg two-pass `loudnorm` (linear, I −14, TP −1.5) to −14.9 / −14.7 LUFS, duration unchanged, then the videos were re-rendered (final −14.4 / −14.0 LUFS). Original takes kept in the session scratchpad.
 - Pronunciation could not be checked automatically. Please listen for: antiviral, sirosis, "hepatitis B", pemindahan, kaunseling, berfluorida, pergigian.
 - The remaining credit balance could not be read (the ElevenLabs usage tool needs extra connector permission).
