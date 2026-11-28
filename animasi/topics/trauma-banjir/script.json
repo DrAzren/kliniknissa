@@ -1,0 +1,214 @@
+{
+ "id": "trauma-banjir",
+ "title": "Trauma Selepas Banjir: Bila Perlu Bantuan?",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Banjir sudah surut. Tapi takutnya masih belum hilang.\n\n[storytelling] Puan Salmah, lima puluh tahun, suri rumah. Dua minggu lalu, rumahnya ditenggelami banjir, dan keluarganya dipindahkan ke pusat pemindahan.\n\n[worried] Sejak itu, setiap kali hujan lebat, jantungnya berdebar. Dia mimpi buruk, sukar tidur, dan terbayang air naik.\n\n[serious] Doktor menilai, dan menerangkan... ini tindak balas tekanan selepas trauma. Ramai yang pulih dengan sokongan.\n\n[warmly] Bencana boleh menjejaskan minda. Ini lima perkara yang perlu anda tahu.\n\nSatu. Rasa takut, sedih, dan sukar tidur selepas bencana adalah reaksi biasa. Kebanyakannya beransur pulih dalam beberapa minggu.\n\nDua. Kembalikan rutin. Tidur, makan, dan aktiviti harian, sebaik yang mungkin.\n\nTiga. Berhubung dengan orang lain. Bercakap dengan keluarga atau jiran, tetapi jangan paksa diri bercerita jika belum bersedia.\n\nEmpat. Hadkan menonton berita dan video bencana berulang kali.\n\nLima. Kenali tanda bahaya. Mimpi buruk, terbayang kejadian, mengelak, dan sentiasa berjaga-jaga, lebih sebulan dan mengganggu hidup.\n\n[reassuring] Jika ini berlaku, jumpa doktor. Ada rawatan berkesan, seperti terapi bercakap yang berfokus pada trauma.\n\n[relieved] Dengan sokongan keluarga dan kaunseling, Puan Salmah kini tidur lebih lena, dan kembali ke rutin hariannya.\n\n[warmly] Trauma selepas banjir? Anda tidak sendirian. Dapatkan bantuan. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow LaYhsXkZ6QSndXFpSC2S, generation bVEz5FvyWavWRIv4VwXr, 84.48 s. Muzik diguna semula; SFX baharu rain.mp3 (5GV3PeSLxeN4DHoVRy5W)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "salmah",
+   "marker": "Puan Salmah"
+  },
+  {
+   "id": "hujan",
+   "marker": "Sejak itu"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor menilai"
+  },
+  {
+   "id": "lima",
+   "marker": "Bencana boleh"
+  },
+  {
+   "id": "biasa",
+   "marker": "Satu Rasa",
+   "n": 1,
+   "label": "Reaksi biasa"
+  },
+  {
+   "id": "rutin",
+   "marker": "Dua Kembalikan",
+   "n": 2,
+   "label": "Kembalikan rutin"
+  },
+  {
+   "id": "hubung",
+   "marker": "Tiga Berhubung",
+   "n": 3,
+   "label": "Berhubung dengan orang"
+  },
+  {
+   "id": "berita",
+   "marker": "Empat Hadkan",
+   "n": 4,
+   "label": "Hadkan berita bencana"
+  },
+  {
+   "id": "tanda",
+   "marker": "Lima Kenali",
+   "n": 5,
+   "label": "Tanda perlu bantuan"
+  },
+  {
+   "id": "rawatan",
+   "marker": "Jika ini"
+  },
+  {
+   "id": "pulih",
+   "marker": "Dengan sokongan"
+  },
+  {
+   "id": "penutup",
+   "marker": "Trauma selepas banjir"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Banjir",
+  "surut",
+  "takutnya",
+  "Puan Salmah",
+  "50 tahun",
+  "suri rumah",
+  "2 minggu lalu",
+  "ditenggelami banjir",
+  "pusat pemindahan",
+  "hujan lebat",
+  "jantungnya berdebar",
+  "mimpi buruk",
+  "sukar tidur",
+  "terbayang air naik",
+  "tindak balas tekanan",
+  "trauma",
+  "pulih dengan sokongan",
+  "menjejaskan minda",
+  "5 perkara",
+  "takut",
+  "sedih",
+  "reaksi biasa",
+  "beransur pulih",
+  "beberapa minggu",
+  "Kembalikan rutin",
+  "aktiviti harian",
+  "Berhubung",
+  "keluarga",
+  "jiran",
+  "jangan paksa diri",
+  "belum bersedia",
+  "Hadkan",
+  "berita",
+  "berulang kali",
+  "tanda bahaya",
+  "terbayang kejadian",
+  "mengelak",
+  "berjaga-jaga",
+  "lebih sebulan",
+  "mengganggu hidup",
+  "jumpa doktor",
+  "rawatan berkesan",
+  "terapi bercakap",
+  "kaunseling",
+  "lebih lena",
+  "rutin hariannya",
+  "tidak sendirian",
+  "Dapatkan bantuan",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "lima puluh tahun": "50 tahun",
+  "Dua minggu": "2 minggu",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "splash.mp3",
+    "at": "ditenggelami",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "rain.mp3",
+    "at": "hujan lebat",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "sting.mp3",
+    "at": "mimpi buruk",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Rasa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Kembalikan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Berhubung",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Hadkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Kenali",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "lebih lena",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "BANJIR SURUT, TAKUT MASIH ADA?",
+  "headline": [
+   "TRAUMA",
+   "BANJIR"
+  ],
+  "highlight": "Bila perlu bantuan?",
+  "sub": "Anda tidak sendirian",
+  "tags": []
+ }
+}

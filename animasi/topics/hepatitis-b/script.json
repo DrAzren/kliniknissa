@@ -1,0 +1,211 @@
+{
+ "id": "hepatitis-b",
+ "title": "Hepatitis B: Senyap Tapi Merosakkan Hati",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[serious] Hati boleh rosak tanpa sebarang rasa sakit. Salah satu puncanya, hepatitis B.\n\n[storytelling] Encik Azman, empat puluh satu tahun, pemandu lori. Dia menderma darah buat kali pertama, dan rasa sihat seperti biasa.\n\n[worried] Seminggu kemudian, dia dipanggil semula. Ujian saringan darahnya positif.\n\n[serious] Doktor buat ujian lanjut, dan sahkan... Encik Azman menghidap hepatitis B kronik.\n\n[warmly] Ramai tidak tahu mereka dijangkiti. Ini lima perkara yang perlu anda tahu.\n\nSatu. Hepatitis B merebak melalui darah dan cecair badan. Dari ibu kepada bayi, hubungan seks, atau berkongsi jarum dan pisau cukur. Ia tidak merebak melalui makan bersama atau bersalam.\n\nDua. Ramai tiada simptom. Tetapi jangkitan kronik boleh merosakkan hati secara senyap, sehingga sirosis atau kanser hati.\n\nTiga. Buat ujian darah, terutamanya jika ahli keluarga ada hepatitis B, atau semasa mengandung.\n\nEmpat. Vaksin melindungi. Bayi diberi vaksin sejak lahir, dan orang dewasa berisiko boleh bertanya kepada doktor.\n\nLima. Ia boleh dikawal. Pemantauan berkala, ubat antiviral jika perlu, dan elakkan alkohol.\n\n[reassuring] Jika anda positif, jangan malu. Ahli keluarga dan pasangan juga perlu diuji dan divaksin.\n\n[relieved] Kini, hati Encik Azman dipantau setiap enam bulan, dan keluarganya sudah dilindungi.\n\n[warmly] Pernah buat ujian hepatitis B? Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow LaYhsXkZ6QSndXFpSC2S, generation jbmROeEzQA2QlxLnRl1r, 85.28 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "azman",
+   "marker": "Encik Azman"
+  },
+  {
+   "id": "panggil",
+   "marker": "Seminggu kemudian"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor buat"
+  },
+  {
+   "id": "lima",
+   "marker": "Ramai tidak"
+  },
+  {
+   "id": "rebak",
+   "marker": "Satu Hepatitis",
+   "n": 1,
+   "label": "Cara merebak"
+  },
+  {
+   "id": "senyap",
+   "marker": "Dua Ramai",
+   "n": 2,
+   "label": "Senyap tanpa simptom"
+  },
+  {
+   "id": "ujian",
+   "marker": "Tiga Buat",
+   "n": 3,
+   "label": "Buat ujian darah"
+  },
+  {
+   "id": "vaksin",
+   "marker": "Empat Vaksin",
+   "n": 4,
+   "label": "Vaksin melindungi"
+  },
+  {
+   "id": "kawal",
+   "marker": "Lima Ia",
+   "n": 5,
+   "label": "Boleh dikawal"
+  },
+  {
+   "id": "positif",
+   "marker": "Jika anda"
+  },
+  {
+   "id": "pulih",
+   "marker": "Kini hati"
+  },
+  {
+   "id": "penutup",
+   "marker": "Pernah buat"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Hati boleh rosak",
+  "tanpa sebarang rasa sakit",
+  "hepatitis B",
+  "Encik Azman",
+  "41 tahun",
+  "pemandu lori",
+  "menderma darah",
+  "sihat",
+  "dipanggil semula",
+  "Ujian saringan",
+  "positif",
+  "ujian lanjut",
+  "hepatitis B kronik",
+  "tidak tahu",
+  "5 perkara",
+  "darah dan cecair badan",
+  "ibu kepada bayi",
+  "hubungan seks",
+  "jarum",
+  "pisau cukur",
+  "tidak merebak",
+  "makan bersama",
+  "bersalam",
+  "tiada simptom",
+  "jangkitan kronik",
+  "senyap",
+  "sirosis",
+  "kanser hati",
+  "Buat ujian darah",
+  "ahli keluarga",
+  "mengandung",
+  "Vaksin melindungi",
+  "sejak lahir",
+  "dewasa berisiko",
+  "dikawal",
+  "Pemantauan berkala",
+  "antiviral",
+  "alkohol",
+  "jangan malu",
+  "pasangan",
+  "diuji",
+  "divaksin",
+  "6 bulan",
+  "dilindungi",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "empat puluh satu tahun": "41 tahun",
+  "enam bulan": "6 bulan",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "phone.mp3",
+    "at": "dipanggil",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "beep.mp3",
+    "at": "Ujian saringan",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "sting.mp3",
+    "at": "B kronik",
+    "offset": 0,
+    "volume": 0.65
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Hepatitis",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Ramai",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Buat",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Vaksin",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Ia",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "sudah dilindungi",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "HATI ROSAK TANPA RASA SAKIT",
+  "headline": [
+   "HEPATITIS",
+   "B"
+  ],
+  "highlight": "5 perkara perlu anda tahu",
+  "sub": "Ujian darah & vaksin melindungi",
+  "tags": []
+ }
+}

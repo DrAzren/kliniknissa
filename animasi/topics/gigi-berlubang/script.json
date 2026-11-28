@@ -1,0 +1,211 @@
+{
+ "id": "gigi-berlubang",
+ "title": "Gigi Berlubang Anak: Boleh Dicegah!",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Gigi anak hitam dan berlubang? Ia boleh dicegah sejak gigi pertama tumbuh.\n\n[storytelling] Adik Sofea, empat tahun. Setiap malam, dia tidur sambil minum susu botol, dan dia suka gula-gula.\n\n[worried] Lama-kelamaan, gigi depannya berubah warna, dan dia menangis setiap kali makan.\n\n[serious] Di klinik pergigian, doktor sahkan... Sofea mengalami gigi berlubang pada beberapa batang gigi.\n\n[warmly] Gigi susu juga perlu dijaga. Ini lima perkara yang ibu bapa perlu tahu.\n\nSatu. Gigi susu penting. Ia membantu anak makan, bercakap, dan memberi ruang untuk gigi kekal.\n\nDua. Berus gigi dua kali sehari dengan ubat gigi berfluorida. Bawah tiga tahun, secalit sebesar butir beras. Tiga tahun ke atas, sebesar biji kacang.\n\nTiga. Ibu bapa perlu membantu dan memantau anak memberus gigi, sekurang-kurangnya sehingga tujuh tahun.\n\nEmpat. Jangan biarkan anak tidur dengan botol susu atau air manis. Kurangkan gula-gula dan minuman manis.\n\nLima. Bawa anak ke klinik pergigian seawal gigi pertama tumbuh, atau sebelum umur satu tahun, dan periksa secara berkala.\n\n[reassuring] Jika anak sakit gigi, atau gigi berubah warna, jumpa doktor gigi segera.\n\n[relieved] Selepas dirawat, Sofea memberus gigi setiap pagi dan malam, dan kini tersenyum dengan yakin.\n\n[warmly] Senyuman anak bermula dengan berus gigi. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow LaYhsXkZ6QSndXFpSC2S, generation gMRdx3cQpcgS4I7AmFYe, 81.84 s. Muzik diguna semula; SFX baharu brush.mp3 (FQxim7Z7q5fM3m6uj9cO)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "sofea",
+   "marker": "Adik Sofea"
+  },
+  {
+   "id": "warna",
+   "marker": "Lama-kelamaan"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Di klinik"
+  },
+  {
+   "id": "lima",
+   "marker": "Gigi susu juga"
+  },
+  {
+   "id": "susu",
+   "marker": "Satu Gigi",
+   "n": 1,
+   "label": "Gigi susu penting"
+  },
+  {
+   "id": "berus",
+   "marker": "Dua Berus",
+   "n": 2,
+   "label": "Berus 2 kali sehari"
+  },
+  {
+   "id": "bantu",
+   "marker": "Tiga Ibu",
+   "n": 3,
+   "label": "Bantu & pantau"
+  },
+  {
+   "id": "botol",
+   "marker": "Empat Jangan",
+   "n": 4,
+   "label": "Tiada botol waktu tidur"
+  },
+  {
+   "id": "klinik",
+   "marker": "Lima Bawa",
+   "n": 5,
+   "label": "Lawatan pergigian awal"
+  },
+  {
+   "id": "sakit",
+   "marker": "Jika anak"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas dirawat"
+  },
+  {
+   "id": "penutup",
+   "marker": "Senyuman anak"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "hitam",
+  "berlubang",
+  "dicegah",
+  "gigi pertama",
+  "Adik Sofea",
+  "4 tahun",
+  "susu botol",
+  "gula-gula",
+  "berubah warna",
+  "menangis",
+  "klinik pergigian",
+  "gigi berlubang",
+  "Gigi susu",
+  "dijaga",
+  "5 perkara",
+  "penting",
+  "makan",
+  "bercakap",
+  "gigi kekal",
+  "Berus gigi",
+  "2 kali sehari",
+  "berfluorida",
+  "3 tahun",
+  "butir beras",
+  "biji kacang",
+  "membantu",
+  "memantau",
+  "7 tahun",
+  "botol susu",
+  "air manis",
+  "minuman manis",
+  "seawal gigi pertama tumbuh",
+  "1 tahun",
+  "berkala",
+  "sakit gigi",
+  "doktor gigi",
+  "segera",
+  "pagi dan malam",
+  "tersenyum",
+  "yakin",
+  "Senyuman anak",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "empat tahun": "4 tahun",
+  "tiga tahun": "3 tahun",
+  "tujuh tahun": "7 tahun",
+  "satu tahun": "1 tahun",
+  "dua kali": "2 kali",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "sting.mp3",
+    "at": "berlubang pada",
+    "offset": 0,
+    "volume": 0.55
+   },
+   {
+    "file": "brush.mp3",
+    "at": "Berus gigi dua",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Gigi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Berus",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Ibu",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Bawa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "brush.mp3",
+    "at": "memberus gigi setiap",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "chime.mp3",
+    "at": "tersenyum",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "GIGI ANAK HITAM & BERLUBANG?",
+  "headline": [
+   "GIGI",
+   "BERLUBANG"
+  ],
+  "highlight": "5 perkara ibu bapa perlu tahu",
+  "sub": "Boleh dicegah sejak gigi pertama",
+  "tags": []
+ }
+}
