@@ -1,0 +1,29 @@
+# Gigi Berlubang Anak: Boleh Dicegah! — narration DRAFT (Dr Azren, ElevenLabs eleven_v4, 1 take) — 1339 aksara, MENUNGGU 'OK jana'
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "empat tahun" -> "4 tahun", "tiga tahun" -> "3 tahun", "tujuh tahun" -> "7 tahun", "satu tahun" -> "1 tahun", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Gigi anak hitam dan berlubang? Ia boleh dicegah sejak gigi pertama tumbuh.
+
+[storytelling] Adik Sofea, empat tahun. Setiap malam, dia tidur sambil minum susu botol, dan dia suka gula-gula.
+
+[worried] Lama-kelamaan, gigi depannya berubah warna, dan dia menangis setiap kali makan.
+
+[serious] Di klinik pergigian, doktor sahkan... Sofea mengalami gigi berlubang pada beberapa batang gigi.
+
+[warmly] Gigi susu juga perlu dijaga. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Gigi susu penting. Ia membantu anak makan, bercakap, dan memberi ruang untuk gigi kekal.
+
+Dua. Berus gigi dua kali sehari dengan ubat gigi berfluorida. Bawah tiga tahun, secalit sebesar butir beras. Tiga tahun ke atas, sebesar biji kacang.
+
+Tiga. Ibu bapa perlu membantu dan memantau anak memberus gigi, sekurang-kurangnya sehingga tujuh tahun.
+
+Empat. Jangan biarkan anak tidur dengan botol susu atau air manis. Kurangkan gula-gula dan minuman manis.
+
+Lima. Bawa anak ke klinik pergigian seawal gigi pertama tumbuh, atau sebelum umur satu tahun, dan periksa secara berkala.
+
+[reassuring] Jika anak sakit gigi, atau gigi berubah warna, jumpa doktor gigi segera.
+
+[relieved] Selepas dirawat, Sofea memberus gigi setiap pagi dan malam, dan kini tersenyum dengan yakin.
+
+[warmly] Senyuman anak bermula dengan berus gigi. Jangan tunggu. Saya Doktor Azren.

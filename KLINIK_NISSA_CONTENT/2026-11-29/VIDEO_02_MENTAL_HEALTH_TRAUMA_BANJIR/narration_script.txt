@@ -1,0 +1,29 @@
+# Trauma Selepas Banjir: Bila Perlu Bantuan? — narration DRAFT (Dr Azren, ElevenLabs eleven_v4, 1 take) — 1414 aksara, MENUNGGU 'OK jana'
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "lima puluh tahun" -> "50 tahun", "dua minggu" -> "2 minggu", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Banjir sudah surut. Tapi takutnya masih belum hilang.
+
+[storytelling] Puan Salmah, lima puluh tahun, suri rumah. Dua minggu lalu, rumahnya ditenggelami banjir, dan keluarganya dipindahkan ke pusat pemindahan.
+
+[worried] Sejak itu, setiap kali hujan lebat, jantungnya berdebar. Dia mimpi buruk, sukar tidur, dan terbayang air naik.
+
+[serious] Doktor menilai, dan menerangkan... ini tindak balas tekanan selepas trauma. Ramai yang pulih dengan sokongan.
+
+[warmly] Bencana boleh menjejaskan minda. Ini lima perkara yang perlu anda tahu.
+
+Satu. Rasa takut, sedih, dan sukar tidur selepas bencana adalah reaksi biasa. Kebanyakannya beransur pulih dalam beberapa minggu.
+
+Dua. Kembalikan rutin. Tidur, makan, dan aktiviti harian, sebaik yang mungkin.
+
+Tiga. Berhubung dengan orang lain. Bercakap dengan keluarga atau jiran, tetapi jangan paksa diri bercerita jika belum bersedia.
+
+Empat. Hadkan menonton berita dan video bencana berulang kali.
+
+Lima. Kenali tanda bahaya. Mimpi buruk, terbayang kejadian, mengelak, dan sentiasa berjaga-jaga, lebih sebulan dan mengganggu hidup.
+
+[reassuring] Jika ini berlaku, jumpa doktor. Ada rawatan berkesan, seperti terapi bercakap yang berfokus pada trauma.
+
+[relieved] Dengan sokongan keluarga dan kaunseling, Puan Salmah kini tidur lebih lena, dan kembali ke rutin hariannya.
+
+[warmly] Trauma selepas banjir? Anda tidak sendirian. Dapatkan bantuan. Saya Doktor Azren.
