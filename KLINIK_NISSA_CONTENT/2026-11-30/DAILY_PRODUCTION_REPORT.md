@@ -23,7 +23,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug,
   - #5 undetectable = untransmittable (sexual transmission)
 - **Extra:** start treatment early; don't stop medication without a doctor's advice.
 - **Voice:** 1 take, 86.48 s (generation `CUl4RzQwUmA6dPwqwt2J`).
-- **Duration / tech:** V1_TECH
+- **Duration / tech:** 87.04 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (85 MB → 69 MB), AAC 48 kHz, **−14.6 LUFS**, TP −1.1 dB. Slightly below −14 because of the true-peak cap.
 - **SFX:** all reused (beep, heartbeat, sting, pop on #1–#5, chime, whoosh).
 - **Medical review:** PENDING.
   - Sources: WHO fact sheet & 2023 viral-suppression brief, CDC, NICHD, MOH RVD pharmacy protocol, MyGOV pre-marital screening page.
@@ -40,7 +40,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug,
   - #5 low mood or loss of interest > 2 weeks that disrupts life → see a doctor
 - **Extra:** positivity is fine; honesty about feelings helps recovery.
 - **Voice:** 1 take, 88.48 s (generation `8J7LlqboE3gPlVUEPFhX`).
-- **Duration / tech:** V2_TECH
+- **Duration / tech:** 89.05 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (87 MB → 71 MB), AAC 48 kHz, **−14.0 LUFS**, TP −1.1 dB.
 - **SFX:** all reused (phone, tick, sting, pop on #1–#5, chime, whoosh).
 - **Medical review:** PENDING.
   - Sources: Psychology Today, Campbell-Sills et al. 2006, MOH CPG MDD (2-week threshold).
@@ -57,7 +57,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug,
   - #5 prevention: keep children out of the kitchen, hot drinks out of reach, avoid pull-able tablecloths
 - **Extra:** in children, burns that blister, are large, or are on the face, hands or genitals → clinic immediately.
 - **Voice:** 1 take, 82.32 s (generation `5WaBxjhZQW0uDfnW5zEr`). **Leveled locally** (see Notes).
-- **Duration / tech:** V3_TECH
+- **Duration / tech:** 82.88 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (81 MB → 66 MB), AAC 48 kHz, **−14.0 LUFS**, TP −1.3 dB.
 - **SFX:**
   - **New:** `sfx_cup.mp3` (on "secawan kopi"), `sfx_tap.mp3` (on "alirkan air").
   - Reused: sting, pop on #1–#5, chime, whoosh.
