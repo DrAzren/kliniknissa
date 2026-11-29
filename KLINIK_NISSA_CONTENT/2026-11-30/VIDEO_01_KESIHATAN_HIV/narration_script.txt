@@ -1,0 +1,29 @@
+# HIV Hari Ini: Uji, Rawat, Hidup Sihat — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga puluh dua tahun" -> "32 tahun", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[serious] HIV hari ini bukan lagi hukuman mati. Tapi ramai masih takut untuk diuji.
+
+[storytelling] Encik Hafiz, tiga puluh dua tahun, juruteknik. Sebelum berkahwin, dia dan tunangnya membuat ujian saringan HIV di klinik kesihatan.
+
+[worried] Keputusan ujiannya reaktif. Dunianya terasa gelap.
+
+[serious] Ujian pengesahan dibuat, dan doktor sahkan... Encik Hafiz hidup dengan HIV.
+
+[warmly] Banyak yang sudah berubah. Ini lima perkara yang perlu anda tahu.
+
+Satu. HIV merebak melalui darah, hubungan seks, berkongsi jarum, dan dari ibu kepada bayi. Ia tidak merebak melalui pelukan, berkongsi makanan, atau gigitan nyamuk.
+
+Dua. Ramai tiada simptom selama bertahun-tahun. Satu-satunya cara untuk tahu, ialah melalui ujian.
+
+Tiga. Ujian HIV mudah dan sulit. Jika berisiko, uji sekarang, dan ulang jika baru terdedah, kerana antibodi mungkin belum terbentuk.
+
+Empat. Rawatan antiretroviral, diambil setiap hari, mengawal virus dan melindungi sistem imun.
+
+Lima. Apabila virus tidak dapat dikesan dalam darah, ia tidak berjangkit melalui hubungan seks. Tak dapat dikesan, bermakna tak berjangkit.
+
+[reassuring] Mulakan rawatan seawal mungkin, dan jangan berhenti makan ubat tanpa nasihat doktor.
+
+[relieved] Kini, virus dalam darah Encik Hafiz tidak dapat dikesan. Dia sihat, bekerja seperti biasa, dan merancang masa depannya dengan yakin.
+
+[warmly] Bila kali terakhir anda buat ujian HIV? Jangan tunggu. Saya Doktor Azren.

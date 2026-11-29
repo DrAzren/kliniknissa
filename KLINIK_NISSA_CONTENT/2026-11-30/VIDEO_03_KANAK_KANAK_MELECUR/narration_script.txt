@@ -1,0 +1,29 @@
+# Anak Melecur: Air Paip, Bukan Ubat Gigi! — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua tahun" -> "2 tahun", "tahap dua" -> "tahap 2", "dua puluh minit" -> "20 minit", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Anak terkena air panas? Jangan sapu ubat gigi. Ini yang patut dibuat.
+
+[storytelling] Adik Danish, dua tahun. Dia menarik alas meja, dan secawan kopi panas tertumpah ke tangannya.
+
+[worried] Neneknya segera menyapu ubat gigi. Tetapi kulitnya makin merah, melepuh, dan Danish terus menangis kesakitan.
+
+[serious] Di klinik, doktor sahkan... ia melecur tahap dua, dan ubat gigi itu perlu dicuci dahulu sebelum dirawat.
+
+[warmly] Pertolongan cemas yang betul sangat penting. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Segera alirkan air paip yang sejuk, bukan air ais, pada bahagian yang melecur, selama dua puluh minit.
+
+Dua. Tanggalkan pakaian dan barang kemas di sekitarnya, kecuali yang melekat pada kulit.
+
+Tiga. Jangan sapu ubat gigi, minyak, mentega, atau ais. Ia boleh memburukkan luka dan menyebabkan jangkitan.
+
+Empat. Jangan pecahkan lepuh. Tutup dengan plastik pembalut makanan atau kain bersih, dan pastikan anak kekal hangat.
+
+Lima. Cegah di rumah. Jauhkan anak dari dapur, letak minuman panas di luar capaian, dan elakkan alas meja yang mudah ditarik.
+
+[reassuring] Bagi kanak-kanak, melecur yang melepuh, besar, atau di muka, tangan, dan kemaluan, perlu dirawat di klinik segera.
+
+[relieved] Selepas dirawat dengan betul, tangan Danish sembuh dengan baik, dan kopi panas kini diletak jauh dari capaiannya.
+
+[warmly] Anak melecur? Air paip dahulu, dua puluh minit. Jangan tunggu. Saya Doktor Azren.
