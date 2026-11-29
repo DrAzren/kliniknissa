@@ -98,7 +98,7 @@ export const Diagnosis: React.FC<SceneProps> = (p) => {
       <Who preset={p.preset} x={20} y={1040} w={460} mood="neutral" pose={f < aStamp ? 'chin' : 'point'} />
       <Who preset={NENEK} x={560} y={1020} w={400} mood="curious" pose="clasp" seed={62} />
       <Kid x={780} y={1240} w={230} mood="sad" />
-      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="MELECUR TAHAP 2" sub="Ubat gigi perlu dicuci dahulu" bigSize={88} y={560} />
+      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="MELECUR TAHAP 2" sub="Ubat gigi perlu dicuci dahulu" bigSize={70} y={560} />
     </Camera>
   );
 };

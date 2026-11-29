@@ -101,7 +101,7 @@ export const Diagnosis: React.FC<SceneProps> = (p) => {
       {f < aStamp - 6 ? <Pop at={0.2} style={{left: 0, width: 1080, top: 720, display: 'flex', justifyContent: 'center'}}><IconPill icon={<MIcon name="tube" size={56} f={f} />} text="Ujian pengesahan" size={46} /></Pop> : null}
       <Who preset={p.preset} x={20} y={1040} w={460} mood="neutral" pose={f < aStamp ? 'chin' : 'point'} />
       <Who preset={HAFIZ} x={600} y={1060} w={420} mood={f >= aStamp ? 'sad' : 'neutral'} pose="clasp" seed={41} />
-      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="HIDUP DENGAN HIV" sub="Disahkan doktor" bigSize={84} y={560} />
+      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="HIDUP DENGAN HIV" sub="Disahkan doktor" bigSize={66} y={560} />
     </Camera>
   );
 };
@@ -264,7 +264,7 @@ export const Pulih: React.FC<SceneProps> = (p) => {
       <Pop at={aYakin} style={{left: 60, top: 800}}><Pill text="Merancang masa depan!" bg={C.green} size={48} /></Pop>
       <Who preset={HAFIZ} x={300} y={960} w={480} mood="happy" pose="wave" seed={41} />
       <div style={{position: 'absolute', left: 800, top: 1000}}><KIcon name="ribbon" size={180} f={f} /></div>
-      <Burst f={f} a={aYakin} x={540} y={1060} />
+      <Burst f={f} a={aYakin} x={880} y={1080} />
     </Camera>
   );
 };

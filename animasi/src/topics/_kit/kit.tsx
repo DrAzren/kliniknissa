@@ -142,7 +142,7 @@ export type KIconName =
   | 'stairs' | 'steak' | 'rbc' | 'spiral' | 'notebook' | 'grape' | 'nuts' | 'backblow' | 'thrust' | 'chest2'
   | 'cane' | 'grabbar' | 'mat' | 'slipper' | 'dumbbell' | 'tv' | 'book' | 'music'
   | 'liver' | 'bloodbag' | 'razor' | 'handshake' | 'raincloud' | 'flood' | 'tooth' | 'toothbrush' | 'candy'
-  | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'mask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth';
+  | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'smilemask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1379,7 +1379,7 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
             <path d="M 92 14 l 8 -8 M 98 28 l 12 -2" stroke={y} strokeWidth={4} strokeLinecap="round" opacity={0.5 + 0.5 * Math.abs(Math.sin(f / 4))} />
           </g>
         );
-      case 'mask': {
+      case 'smilemask': {
         // topeng senyum menutup wajah sedih (air mata di belakang)
         const tear = (f * 2) % 40;
         return (

@@ -53,7 +53,7 @@ export const Nadia: React.FC<SceneProps> = (p) => {
       <Pop at={0} style={{left: 60, top: 560}}><Pill text="Cik Nadia, 28 tahun" bg={C.navy} color={C.yellow} size={48} /></Pop>
       <Pop at={1.9} style={{left: 60, top: 680}}><IconPill icon={<KIcon name="laptop" size={56} />} text="Eksekutif pemasaran" size={40} /></Pop>
       <Pop at={aBerhenti} style={{left: 60, top: 800}}><IconPill icon={<KIcon name="empty" size={56} />} text="Baru diberhentikan kerja" size={38} bg={RED} color="#fff" /></Pop>
-      <Pop at={aKata} style={{left: 360, top: 930}}><Bubble tail="right" size={36}>"Bersyukurlah, orang lain lagi susah."</Bubble></Pop>
+      <Pop at={aKata} style={{left: 60, top: 920}}><Bubble tail="right" size={34}>"Bersyukurlah, orang lain lagi susah."</Bubble></Pop>
       <Who preset={NADIA} x={40} y={1080} w={420} mood={f >= aBerhenti ? 'sad' : 'neutral'} pose="clasp" seed={51} />
       <Who preset={KAWAN} x={600} y={1080} w={400} mood="happy" pose="point" seed={52} />
     </Camera>
@@ -71,12 +71,12 @@ export const Senyum: React.FC<SceneProps> = (p) => {
     <Camera dur={p.dur} to={1.07} panY={-15}>
       <AbsoluteFill style={{background: BG(C.night[1], C.violet[1])}} />
       <NightSky seed={93} top="transparent" bottom="transparent" stars={alone ? 50 : 10} glow={C.violet[3]} />
-      <Pop at={0.1} style={{left: 60, top: 560}}><IconPill icon={<KIcon name="mask" size={56} f={f} />} text="Tersenyum di depan orang" size={38} /></Pop>
+      <Pop at={0.1} style={{left: 60, top: 560}}><IconPill icon={<KIcon name="smilemask" size={56} f={f} />} text="Tersenyum di depan orang" size={38} /></Pop>
       <Pop at={aNangis} style={{left: 60, top: 680}}><IconPill icon={<KIcon name="heartbreak" size={56} f={f} />} text="Menangis seorang diri" size={38} bg={RED} color="#fff" /></Pop>
       <Pop at={aCerita} style={{left: 60, top: 800}}><IconPill icon={<KIcon name="talk" size={56} f={f} />} text="Berhenti bercerita" size={38} /></Pop>
       <Pop at={aTidur} style={{left: 60, top: 920}}><IconPill icon={<KIcon name="zzz" size={56} f={f} />} text="Sukar tidur" size={40} bg={RED} color="#fff" /></Pop>
       <Who preset={NADIA} x={300} y={1060} w={460} mood={alone ? 'sad' : 'fake-smile'} pose="clasp" seed={51} />
-      {!alone ? <div style={{position: 'absolute', left: 760, top: 1040}}><KIcon name="mask" size={200} f={f} /></div> : null}
+      {!alone ? <div style={{position: 'absolute', left: 760, top: 1040}}><KIcon name="smilemask" size={200} f={f} /></div> : null}
     </Camera>
   );
 };
@@ -93,7 +93,7 @@ export const Diagnosis: React.FC<SceneProps> = (p) => {
       {f < aStamp - 6 ? <Pop at={0.2} style={{left: 0, width: 1080, top: 720, display: 'flex', justifyContent: 'center'}}><IconPill icon={<KIcon name="ear" size={56} f={f} />} text="Doktor mendengar" size={46} /></Pop> : null}
       <Who preset={p.preset} x={20} y={1040} w={460} mood="neutral" pose={f < aStamp ? 'chin' : 'point'} />
       <Who preset={NADIA} x={600} y={1060} w={420} mood={f >= aStamp ? 'curious' : 'sad'} pose="clasp" seed={51} />
-      <Stamp f={f} a={aStamp} top="DOKTOR MENERANGKAN" big="EMOSI DIPENDAM" sub="Perlukan sokongan, bukan disuruh positif" bigSize={84} y={560} />
+      <Stamp f={f} a={aStamp} top="DOKTOR MENERANGKAN" big="EMOSI DIPENDAM" sub="Perlukan sokongan" bigSize={76} y={560} />
     </Camera>
   );
 };
@@ -107,7 +107,7 @@ export const Lima: React.FC<SceneProps> = (p) => (
     glow={C.pink[0]}
     head={
       <Pop at={at(p, 'dipanggil', 0.1)} style={{left: 0, width: 1080, top: 580, display: 'flex', justifyContent: 'center'}}>
-        <IconPill icon={<KIcon name="mask" size={56} />} text="Ini dipanggil toxic positivity" size={40} />
+        <IconPill icon={<KIcon name="smilemask" size={56} />} text="Ini dipanggil toxic positivity" size={40} />
       </Pop>
     }
   />
@@ -123,7 +123,7 @@ export const Apa: React.FC<SceneProps> = (p) => {
       titleSize={64}
       bg={BG(C.night[0], '#5A1F3A')}
       glow={RED}
-      hero={<KIcon name="mask" size={250} f={f} />}
+      hero={<KIcon name="smilemask" size={250} f={f} />}
       items={[
         {a: at(p, 'memaksa', 2.2), icon: <KIcon name="smile" size={76} />, text: 'Paksa sentiasa positif', size: 38},
         {a: at(p, 'diri', 2.8), icon: <KIcon name="person" size={76} />, text: 'Pada diri atau orang lain', size: 34},
@@ -144,7 +144,7 @@ export const Pendam: React.FC<SceneProps> = (p) => {
       glow={RED}
       hero={<KIcon name="storm" size={250} f={f} />}
       items={[
-        {a: at(p, 'memendam', 0.6), icon: <KIcon name="mask" size={76} f={f} />, text: 'Emosi dipendam…'},
+        {a: at(p, 'memendam', 0.6), icon: <KIcon name="smilemask" size={76} f={f} />, text: 'Emosi dipendam…'},
         {a: at(p, 'menghilangkannya', 2.0), icon: <KIcon name="question" size={76} />, text: '…tidak hilang', size: 40},
         {a: at(p, 'tekanan', 3.9), icon: <MIcon name="brain" size={76} f={f} />, text: 'Tambah tekanan: minda', bg: RED, size: 36},
         {a: at(p, 'badan', 5.7), icon: <KIcon name="heart" size={76} f={f} />, text: '…dan juga badan', bg: RED},
@@ -166,7 +166,7 @@ export const Normal: React.FC<SceneProps> = (p) => {
         {a: at(p, 'sedih', 2.8), icon: <KIcon name="raincloud" size={90} f={f} />, text: 'Sedih', size: 34},
         {a: at(p, 'marah', 3.6), icon: <KIcon name="storm" size={90} f={f} />, text: 'Marah', bg: RED, size: 34},
         {a: at(p, 'kecewa', 4.2), icon: <KIcon name="heartbreak" size={90} f={f} />, text: 'Kecewa', size: 34},
-        {a: at(p, 'reaksi', 5.1), icon: <Check size={80} />, text: 'Reaksi biasa terhadap kehilangan', bg: C.green, size: 22},
+        {a: at(p, 'reaksi', 5.1), icon: <Check size={80} />, text: 'Reaksi biasa', bg: C.green, size: 30},
       ]}
     />
   );
@@ -184,7 +184,7 @@ export const Validasi: React.FC<SceneProps> = (p) => {
       glow={C.green}
       hero={<KIcon name="ear" size={240} f={f} />}
       items={[
-        {a: aGanti, icon: <NoIcon name="mask" f={f} a={aGanti} />, text: 'Bukan "positif je"', bg: RED, size: 38},
+        {a: aGanti, icon: <NoIcon name="smilemask" f={f} a={aGanti} />, text: 'Bukan "positif je"', bg: RED, size: 38},
         {a: at(p, 'faham', 3.1), icon: <KIcon name="talk" size={76} f={f} />, text: '"Saya faham, memang berat."', size: 30},
         {a: at(p, 'sini', 5.0), icon: <KIcon name="hug" size={76} f={f} />, text: '"Saya ada di sini."', bg: C.green, size: 36},
         {a: at(p, 'nasihat', 7.1), icon: <KIcon name="ear" size={76} f={f} />, text: 'Dengar dulu, nasihat kemudian', size: 30},

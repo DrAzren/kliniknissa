@@ -30,7 +30,7 @@ export const Cover: React.FC<{preset: AvatarPreset; script: ScriptFile}> = ({pre
       <div style={{position: 'absolute', left: 30, top: 1000}}>
         <Avatar preset={NADIA} width={430} mood="fake-smile" pose="clasp" seed={51} />
       </div>
-      <div style={{position: 'absolute', left: 420, top: 960}}><KIcon name="mask" size={190} /></div>
+      <div style={{position: 'absolute', left: 420, top: 960}}><KIcon name="smilemask" size={190} /></div>
       <div style={{position: 'absolute', left: 580, top: 1000}}>
         <Avatar preset={preset} width={450} mood="curious" pose="point" />
       </div>
