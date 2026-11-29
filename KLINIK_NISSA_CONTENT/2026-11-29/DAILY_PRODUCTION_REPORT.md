@@ -8,7 +8,7 @@ The user approved option **A+** ("+ A, ditambah 2 SFX baharu"):
 - **2 new short SFX:** heavy rain & thunder, toothbrushing.
 - Music reused from `jenis-nyamuk`.
 
-Topics were checked against all 46 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Not scheduled** on Metricool (not requested).
+Topics were checked against all 46 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Scheduled** on Metricool for 29 Nov at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag, razor, handshake, rain cloud, flood, tooth (healthy/decayed), toothbrush, candy. Topics registered in `src/topics/index.ts`: `hepatitis-b`, `trauma-banjir`, `gigi-berlubang`.
 
@@ -77,7 +77,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag,
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈4,142.9 credits** (estimate before approval: ~4,143 for option A+)
@@ -92,3 +92,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 9 icons: liver, blood bag,
 - **Voice leveling (local, 0 credits, no regeneration):** the trauma-banjir take (−19.6 LUFS) and the gigi-berlubang take (−16.5 LUFS) were quiet and peaky, so the first renders came out at −16.9 and −15.1 LUFS. Both `voice.mp3` files were leveled with ffmpeg two-pass `loudnorm` (linear, I −14, TP −1.5) to −14.9 / −14.7 LUFS, duration unchanged, then the videos were re-rendered (final −14.4 / −14.0 LUFS). Original takes kept in the session scratchpad.
 - Pronunciation could not be checked automatically. Please listen for: antiviral, sirosis, "hepatitis B", pemindahan, kaunseling, berfluorida, pergigian.
 - The remaining credit balance could not be read (the ElevenLabs usage tool needs extra connector permission).
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-11-29 ~09:04: "cari waktu terbaik hari ini dan jadualkan". Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Sun 29 Nov 10:10 | VIDEO_01 Hepatitis B | 445983361 | FB 10:00 and TikTok 10:00 are the top hours on Sunday; ties to the 29 Nov hepatitis B calendar item |
+| Sun 29 Nov 12:20 | VIDEO_03 Gigi Berlubang Anak | 445985543 | TikTok 12:00 (2nd), FB 12:00 (2nd); parents free at weekend lunchtime |
+| Sun 29 Nov 18:10 | VIDEO_02 Trauma Selepas Banjir | 445992356 | IG 18:00 is the top hour, TikTok and FB 18:00 strong; calmer evening slot for a mental health topic |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. Medical review is still pending: please check before 10:10 today.
