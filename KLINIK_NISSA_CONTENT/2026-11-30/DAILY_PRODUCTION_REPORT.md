@@ -8,7 +8,7 @@ The user approved option **A+** ("+ A, ditambah 2 SFX baharu"):
 - **2 new short SFX:** cup clatter, running tap (both for video 3).
 - Music reused from `jenis-nyamuk`.
 
-Topics were checked against all 49 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Not scheduled** on Metricool (not requested).
+Topics were checked against all 49 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Scheduled** on Metricool for 30 Nov at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug, mosquito, shield, ring, smile mask, ear, tap, toothpaste, butter, ice, burned hand, cling wrap, table with cloth. Topics registered in `src/topics/index.ts`: `hiv-uji-rawat`, `toxic-positivity`, `anak-melecur`.
 
@@ -75,7 +75,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug,
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈4,298.9 credits** (estimate before approval: ~4,300 for option A+)
@@ -92,3 +92,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 14 icons: red ribbon, hug,
 - A worker restart happened between the SFX estimate and the SFX run. The flow state was checked first (both SFX nodes `not_run`), so each SFX was generated exactly once.
 - Pronunciation could not be checked automatically. Please listen for: antiretroviral, antibodi, reaktif, "toxic positivity", kaunselor, melepuh, mentega.
 - The remaining credit balance could not be read (the ElevenLabs usage tool needs extra connector permission).
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-11-29 ~21:07: "cari waktu terbaik esok dan jadualkan esok". Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Mon 30 Nov 10:10 | VIDEO_01 HIV Hari Ini | 446411907 | FB 10:00 is the top hour on Monday, TikTok 10:00 2nd; eve of World AIDS Day |
+| Mon 30 Nov 12:20 | VIDEO_03 Anak Melecur | 446423280 | FB 12:00 (2nd), TikTok 12:00 (3rd); parents at lunch, school holidays |
+| Mon 30 Nov 18:10 | VIDEO_02 Toxic Positivity | 446500107 | TikTok 18:00 is the top hour, IG 18:00 strong; after-work slot for a mental health topic |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. A worker restart happened between posts 2 and 3; scheduled posts were checked before post 3, so there are no duplicates. Medical review is still pending: please check before 10:10.
