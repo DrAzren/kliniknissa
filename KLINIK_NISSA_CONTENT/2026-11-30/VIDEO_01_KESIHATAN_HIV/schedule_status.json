@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-11-30_VIDEO_01_KESIHATAN_HIV_hiv-uji-rawat",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "HIV hari ini: uji, rawat, hidup sihat",
+  "elevenlabs": {
+    "flow_id": "qnCF4saaE0wpO9JlI0fF",
+    "tts_generation_id": "CUl4RzQwUmA6dPwqwt2J",
+    "tts_credits": 1420.86,
+    "tts_duration_s": 86.48,
+    "sfx": {
+      "file": "diguna semula sahaja (0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending."
+}

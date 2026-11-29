@@ -1,4 +1,4 @@
-# Anak Melecur: Air Paip, Bukan Ubat Gigi! — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Anak Melecur: Air Paip, Bukan Ubat Gigi! — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 82.32 s, generation 5WaBxjhZQW0uDfnW5zEr)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua tahun" -> "2 tahun", "tahap dua" -> "tahap 2", "dua puluh minit" -> "20 minit", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

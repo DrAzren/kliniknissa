@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-11-30_VIDEO_02_MENTAL_HEALTH_TOXIC_POSITIVITY_toxic-positivity",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Toxic positivity: bila \"positif je\" tak membantu",
+  "elevenlabs": {
+    "flow_id": "qnCF4saaE0wpO9JlI0fF",
+    "tts_generation_id": "8J7LlqboE3gPlVUEPFhX",
+    "tts_credits": 1435.86,
+    "tts_duration_s": 88.48,
+    "sfx": {
+      "file": "diguna semula sahaja (0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending."
+}

@@ -1,4 +1,4 @@
-# HIV Hari Ini: Uji, Rawat, Hidup Sihat — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# HIV Hari Ini: Uji, Rawat, Hidup Sihat — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 86.48 s, generation CUl4RzQwUmA6dPwqwt2J)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga puluh dua tahun" -> "32 tahun", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 
