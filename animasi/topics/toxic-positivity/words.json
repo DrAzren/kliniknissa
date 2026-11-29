@@ -1,0 +1,946 @@
+{
+ "source": "scribe",
+ "duration": 88.529,
+ "words": [
+  {
+   "text": "\"Positif",
+   "start": 0.067,
+   "end": 0.64
+  },
+  {
+   "text": "je",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "text": "lah.\"",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "text": "Niatnya",
+   "start": 1.76,
+   "end": 2.16
+  },
+  {
+   "text": "baik.",
+   "start": 2.28,
+   "end": 2.72
+  },
+  {
+   "text": "Tapi",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "text": "kadang-kadang,",
+   "start": 3.44,
+   "end": 4.4
+  },
+  {
+   "text": "ayat",
+   "start": 4.48,
+   "end": 4.64
+  },
+  {
+   "text": "ini",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "text": "lebih",
+   "start": 4.96,
+   "end": 5.2
+  },
+  {
+   "text": "melukakan.",
+   "start": 5.28,
+   "end": 6
+  },
+  {
+   "text": "Cik",
+   "start": 6.469,
+   "end": 6.56
+  },
+  {
+   "text": "Nadia,",
+   "start": 6.6,
+   "end": 7.28
+  },
+  {
+   "text": "dua",
+   "start": 7.32,
+   "end": 7.4
+  },
+  {
+   "text": "puluh",
+   "start": 7.44,
+   "end": 7.547
+  },
+  {
+   "text": "lapan",
+   "start": 7.573,
+   "end": 7.76
+  },
+  {
+   "text": "tahun,",
+   "start": 7.84,
+   "end": 8.32
+  },
+  {
+   "text": "eksekutif",
+   "start": 8.4,
+   "end": 8.88
+  },
+  {
+   "text": "pemasaran.",
+   "start": 8.92,
+   "end": 9.6
+  },
+  {
+   "text": "Dia",
+   "start": 10,
+   "end": 10.08
+  },
+  {
+   "text": "baru",
+   "start": 10.16,
+   "end": 10.4
+  },
+  {
+   "text": "diberhentikan",
+   "start": 10.44,
+   "end": 10.96
+  },
+  {
+   "text": "kerja.",
+   "start": 11.04,
+   "end": 11.64
+  },
+  {
+   "text": "Kawan-kawannya",
+   "start": 11.84,
+   "end": 12.32
+  },
+  {
+   "text": "berkata,",
+   "start": 12.4,
+   "end": 12.88
+  },
+  {
+   "text": "\"Bersyukurlah,",
+   "start": 13.2,
+   "end": 14.24
+  },
+  {
+   "text": "orang",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "text": "lain",
+   "start": 14.56,
+   "end": 14.64
+  },
+  {
+   "text": "lagi",
+   "start": 14.72,
+   "end": 14.84
+  },
+  {
+   "text": "susah.\"",
+   "start": 14.88,
+   "end": 15.44
+  },
+  {
+   "text": "Nadia",
+   "start": 15.907,
+   "end": 16.16
+  },
+  {
+   "text": "tersenyum",
+   "start": 16.28,
+   "end": 16.64
+  },
+  {
+   "text": "di",
+   "start": 16.68,
+   "end": 16.72
+  },
+  {
+   "text": "depan",
+   "start": 16.8,
+   "end": 17.04
+  },
+  {
+   "text": "orang,",
+   "start": 17.24,
+   "end": 17.76
+  },
+  {
+   "text": "tapi",
+   "start": 17.84,
+   "end": 18
+  },
+  {
+   "text": "menangis",
+   "start": 18.08,
+   "end": 18.48
+  },
+  {
+   "text": "seorang",
+   "start": 18.56,
+   "end": 18.8
+  },
+  {
+   "text": "diri.",
+   "start": 18.88,
+   "end": 19.28
+  },
+  {
+   "text": "Dia",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "text": "berhenti",
+   "start": 20,
+   "end": 20.24
+  },
+  {
+   "text": "bercerita,",
+   "start": 20.32,
+   "end": 21.28
+  },
+  {
+   "text": "dan",
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "text": "sukar",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "text": "tidur.",
+   "start": 21.92,
+   "end": 22.52
+  },
+  {
+   "text": "Doktor",
+   "start": 22.784,
+   "end": 23.04
+  },
+  {
+   "text": "mendengar,",
+   "start": 23.093,
+   "end": 23.76
+  },
+  {
+   "text": "dan",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "text": "menerangkan...",
+   "start": 24,
+   "end": 25.04
+  },
+  {
+   "text": "emosinya",
+   "start": 25.2,
+   "end": 25.6
+  },
+  {
+   "text": "terlalu",
+   "start": 25.68,
+   "end": 26.08
+  },
+  {
+   "text": "lama",
+   "start": 26.16,
+   "end": 26.48
+  },
+  {
+   "text": "dipendam.",
+   "start": 26.533,
+   "end": 27.36
+  },
+  {
+   "text": "Dia",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "text": "perlukan",
+   "start": 27.6,
+   "end": 27.84
+  },
+  {
+   "text": "sokongan,",
+   "start": 27.88,
+   "end": 28.64
+  },
+  {
+   "text": "bukan",
+   "start": 28.747,
+   "end": 28.96
+  },
+  {
+   "text": "disuruh",
+   "start": 29.04,
+   "end": 29.28
+  },
+  {
+   "text": "positif.",
+   "start": 29.48,
+   "end": 30.24
+  },
+  {
+   "text": "Ini",
+   "start": 30.446,
+   "end": 30.48
+  },
+  {
+   "text": "dipanggil",
+   "start": 30.52,
+   "end": 30.96
+  },
+  {
+   "text": "toxic",
+   "start": 31.12,
+   "end": 31.6
+  },
+  {
+   "text": "positivity.",
+   "start": 31.68,
+   "end": 32.8
+  },
+  {
+   "text": "Ini",
+   "start": 32.92,
+   "end": 33.04
+  },
+  {
+   "text": "lima",
+   "start": 33.2,
+   "end": 33.4
+  },
+  {
+   "text": "perkara",
+   "start": 33.44,
+   "end": 33.92
+  },
+  {
+   "text": "yang",
+   "start": 34,
+   "end": 34.16
+  },
+  {
+   "text": "perlu",
+   "start": 34.24,
+   "end": 34.48
+  },
+  {
+   "text": "anda",
+   "start": 34.56,
+   "end": 34.72
+  },
+  {
+   "text": "tahu.",
+   "start": 34.8,
+   "end": 35.44
+  },
+  {
+   "text": "Satu.",
+   "start": 35.56,
+   "end": 36.16
+  },
+  {
+   "text": "Toxic",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "text": "positivity",
+   "start": 36.56,
+   "end": 37.28
+  },
+  {
+   "text": "ialah",
+   "start": 37.36,
+   "end": 37.6
+  },
+  {
+   "text": "memaksa",
+   "start": 37.72,
+   "end": 38.16
+  },
+  {
+   "text": "diri",
+   "start": 38.28,
+   "end": 38.56
+  },
+  {
+   "text": "atau",
+   "start": 38.64,
+   "end": 38.84
+  },
+  {
+   "text": "orang",
+   "start": 38.88,
+   "end": 39.04
+  },
+  {
+   "text": "lain",
+   "start": 39.12,
+   "end": 39.44
+  },
+  {
+   "text": "untuk",
+   "start": 39.52,
+   "end": 39.68
+  },
+  {
+   "text": "sentiasa",
+   "start": 39.84,
+   "end": 40.32
+  },
+  {
+   "text": "positif,",
+   "start": 40.4,
+   "end": 41.12
+  },
+  {
+   "text": "sehingga",
+   "start": 41.2,
+   "end": 41.44
+  },
+  {
+   "text": "perasaan",
+   "start": 41.52,
+   "end": 41.84
+  },
+  {
+   "text": "sedih",
+   "start": 41.92,
+   "end": 42.24
+  },
+  {
+   "text": "dinafikan.",
+   "start": 42.32,
+   "end": 43.36
+  },
+  {
+   "text": "Dua.",
+   "start": 43.467,
+   "end": 43.92
+  },
+  {
+   "text": "Memendam",
+   "start": 44,
+   "end": 44.32
+  },
+  {
+   "text": "emosi",
+   "start": 44.4,
+   "end": 44.8
+  },
+  {
+   "text": "tidak",
+   "start": 44.96,
+   "end": 45.28
+  },
+  {
+   "text": "menghilangkannya.",
+   "start": 45.36,
+   "end": 46.4
+  },
+  {
+   "text": "Ia",
+   "start": 46.44,
+   "end": 46.56
+  },
+  {
+   "text": "boleh",
+   "start": 46.64,
+   "end": 46.76
+  },
+  {
+   "text": "menambah",
+   "start": 46.8,
+   "end": 47.2
+  },
+  {
+   "text": "tekanan,",
+   "start": 47.28,
+   "end": 47.92
+  },
+  {
+   "text": "pada",
+   "start": 47.973,
+   "end": 48.08
+  },
+  {
+   "text": "minda",
+   "start": 48.16,
+   "end": 48.56
+  },
+  {
+   "text": "dan",
+   "start": 48.72,
+   "end": 48.88
+  },
+  {
+   "text": "juga",
+   "start": 48.92,
+   "end": 49.04
+  },
+  {
+   "text": "badan.",
+   "start": 49.12,
+   "end": 49.76
+  },
+  {
+   "text": "Tiga.",
+   "start": 49.8,
+   "end": 50.4
+  },
+  {
+   "text": "Semua",
+   "start": 50.52,
+   "end": 50.8
+  },
+  {
+   "text": "emosi",
+   "start": 51,
+   "end": 51.28
+  },
+  {
+   "text": "adalah",
+   "start": 51.36,
+   "end": 51.6
+  },
+  {
+   "text": "normal.",
+   "start": 51.68,
+   "end": 52.48
+  },
+  {
+   "text": "Sedih,",
+   "start": 52.52,
+   "end": 53.2
+  },
+  {
+   "text": "marah,",
+   "start": 53.32,
+   "end": 53.68
+  },
+  {
+   "text": "dan",
+   "start": 53.76,
+   "end": 53.84
+  },
+  {
+   "text": "kecewa",
+   "start": 53.92,
+   "end": 54.32
+  },
+  {
+   "text": "ialah",
+   "start": 54.48,
+   "end": 54.72
+  },
+  {
+   "text": "reaksi",
+   "start": 54.84,
+   "end": 55.04
+  },
+  {
+   "text": "biasa",
+   "start": 55.2,
+   "end": 55.6
+  },
+  {
+   "text": "terhadap",
+   "start": 55.68,
+   "end": 56
+  },
+  {
+   "text": "kehilangan.",
+   "start": 56.08,
+   "end": 56.88
+  },
+  {
+   "text": "Empat.",
+   "start": 57,
+   "end": 57.44
+  },
+  {
+   "text": "Ganti",
+   "start": 57.48,
+   "end": 57.92
+  },
+  {
+   "text": "\"positif",
+   "start": 58.08,
+   "end": 58.56
+  },
+  {
+   "text": "je\"",
+   "start": 58.68,
+   "end": 59.04
+  },
+  {
+   "text": "dengan,",
+   "start": 59.08,
+   "end": 59.6
+  },
+  {
+   "text": "\"Saya",
+   "start": 59.76,
+   "end": 59.92
+  },
+  {
+   "text": "faham,",
+   "start": 60,
+   "end": 60.48
+  },
+  {
+   "text": "memang",
+   "start": 60.72,
+   "end": 60.96
+  },
+  {
+   "text": "berat.",
+   "start": 61.04,
+   "end": 61.6
+  },
+  {
+   "text": "Saya",
+   "start": 61.68,
+   "end": 61.84
+  },
+  {
+   "text": "ada",
+   "start": 61.92,
+   "end": 62.16
+  },
+  {
+   "text": "di",
+   "start": 62.24,
+   "end": 62.32
+  },
+  {
+   "text": "sini.\"",
+   "start": 62.36,
+   "end": 62.96
+  },
+  {
+   "text": "Dengar",
+   "start": 63,
+   "end": 63.28
+  },
+  {
+   "text": "dahulu,",
+   "start": 63.32,
+   "end": 63.88
+  },
+  {
+   "text": "nasihat",
+   "start": 64,
+   "end": 64.48
+  },
+  {
+   "text": "kemudian.",
+   "start": 64.56,
+   "end": 65.28
+  },
+  {
+   "text": "Lima.",
+   "start": 65.32,
+   "end": 65.92
+  },
+  {
+   "text": "Jika",
+   "start": 65.96,
+   "end": 66.16
+  },
+  {
+   "text": "rasa",
+   "start": 66.24,
+   "end": 66.4
+  },
+  {
+   "text": "sedih",
+   "start": 66.48,
+   "end": 66.88
+  },
+  {
+   "text": "atau",
+   "start": 66.96,
+   "end": 67.12
+  },
+  {
+   "text": "hilang",
+   "start": 67.2,
+   "end": 67.36
+  },
+  {
+   "text": "minat",
+   "start": 67.44,
+   "end": 67.68
+  },
+  {
+   "text": "berterusan",
+   "start": 67.76,
+   "end": 68.24
+  },
+  {
+   "text": "lebih",
+   "start": 68.32,
+   "end": 68.56
+  },
+  {
+   "text": "dua",
+   "start": 68.64,
+   "end": 68.76
+  },
+  {
+   "text": "minggu,",
+   "start": 68.8,
+   "end": 69.36
+  },
+  {
+   "text": "dan",
+   "start": 69.44,
+   "end": 69.52
+  },
+  {
+   "text": "mengganggu",
+   "start": 69.573,
+   "end": 69.92
+  },
+  {
+   "text": "hidup,",
+   "start": 70,
+   "end": 70.48
+  },
+  {
+   "text": "jumpa",
+   "start": 70.56,
+   "end": 70.84
+  },
+  {
+   "text": "doktor.",
+   "start": 70.88,
+   "end": 71.4
+  },
+  {
+   "text": "Positif",
+   "start": 71.657,
+   "end": 71.92
+  },
+  {
+   "text": "itu",
+   "start": 72.04,
+   "end": 72.16
+  },
+  {
+   "text": "baik.",
+   "start": 72.24,
+   "end": 72.88
+  },
+  {
+   "text": "Tapi",
+   "start": 72.96,
+   "end": 73.12
+  },
+  {
+   "text": "kejujuran",
+   "start": 73.2,
+   "end": 73.76
+  },
+  {
+   "text": "tentang",
+   "start": 73.88,
+   "end": 74.04
+  },
+  {
+   "text": "perasaan,",
+   "start": 74.08,
+   "end": 74.88
+  },
+  {
+   "text": "itulah",
+   "start": 75,
+   "end": 75.36
+  },
+  {
+   "text": "yang",
+   "start": 75.44,
+   "end": 75.52
+  },
+  {
+   "text": "membantu",
+   "start": 75.573,
+   "end": 75.92
+  },
+  {
+   "text": "kita",
+   "start": 75.973,
+   "end": 76.08
+  },
+  {
+   "text": "pulih.",
+   "start": 76.16,
+   "end": 76.72
+  },
+  {
+   "text": "Selepas",
+   "start": 76.926,
+   "end": 77.12
+  },
+  {
+   "text": "mula",
+   "start": 77.16,
+   "end": 77.36
+  },
+  {
+   "text": "bercerita",
+   "start": 77.44,
+   "end": 77.84
+  },
+  {
+   "text": "dengan",
+   "start": 77.88,
+   "end": 78.08
+  },
+  {
+   "text": "kaunselor",
+   "start": 78.12,
+   "end": 78.56
+  },
+  {
+   "text": "dan",
+   "start": 78.64,
+   "end": 78.72
+  },
+  {
+   "text": "kawan",
+   "start": 78.8,
+   "end": 79.12
+  },
+  {
+   "text": "yang",
+   "start": 79.2,
+   "end": 79.28
+  },
+  {
+   "text": "benar-benar",
+   "start": 79.36,
+   "end": 79.92
+  },
+  {
+   "text": "mendengar,",
+   "start": 79.973,
+   "end": 80.64
+  },
+  {
+   "text": "Nadia",
+   "start": 80.68,
+   "end": 80.96
+  },
+  {
+   "text": "kini",
+   "start": 81.04,
+   "end": 81.2
+  },
+  {
+   "text": "lebih",
+   "start": 81.24,
+   "end": 81.44
+  },
+  {
+   "text": "tenang,",
+   "start": 81.52,
+   "end": 82
+  },
+  {
+   "text": "dan",
+   "start": 82.08,
+   "end": 82.16
+  },
+  {
+   "text": "sedang",
+   "start": 82.24,
+   "end": 82.48
+  },
+  {
+   "text": "mencari",
+   "start": 82.56,
+   "end": 82.8
+  },
+  {
+   "text": "kerja",
+   "start": 82.88,
+   "end": 83.12
+  },
+  {
+   "text": "baharu.",
+   "start": 83.2,
+   "end": 83.76
+  },
+  {
+   "text": "Kadang-kadang,",
+   "start": 83.88,
+   "end": 84.64
+  },
+  {
+   "text": "kita",
+   "start": 84.68,
+   "end": 84.88
+  },
+  {
+   "text": "cuma",
+   "start": 84.92,
+   "end": 85.12
+  },
+  {
+   "text": "perlu",
+   "start": 85.2,
+   "end": 85.36
+  },
+  {
+   "text": "didengar.",
+   "start": 85.44,
+   "end": 86.24
+  },
+  {
+   "text": "Jangan",
+   "start": 86.28,
+   "end": 86.48
+  },
+  {
+   "text": "pendam.",
+   "start": 86.6,
+   "end": 87.2
+  },
+  {
+   "text": "Saya",
+   "start": 87.24,
+   "end": 87.52
+  },
+  {
+   "text": "Doktor",
+   "start": 87.6,
+   "end": 87.84
+  },
+  {
+   "text": "Azren.",
+   "start": 87.92,
+   "end": 88.56
+  }
+ ]
+}

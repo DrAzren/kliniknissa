@@ -1,0 +1,218 @@
+{
+ "id": "toxic-positivity",
+ "title": "Toxic Positivity: Bila \"Positif Je\" Tak Membantu",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[gently] \"Positif je lah.\" Niatnya baik. Tapi kadang-kadang, ayat ini lebih melukakan.\n\n[storytelling] Cik Nadia, dua puluh lapan tahun, eksekutif pemasaran. Dia baru diberhentikan kerja. Kawan-kawannya berkata, \"Bersyukurlah, orang lain lagi susah.\"\n\n[worried] Nadia tersenyum di depan orang, tapi menangis seorang diri. Dia berhenti bercerita, dan sukar tidur.\n\n[serious] Doktor mendengar, dan menerangkan... emosinya terlalu lama dipendam. Dia perlukan sokongan, bukan disuruh positif.\n\n[warmly] Ini dipanggil toxic positivity. Ini lima perkara yang perlu anda tahu.\n\nSatu. Toxic positivity ialah memaksa diri atau orang lain untuk sentiasa positif, sehingga perasaan sedih dinafikan.\n\nDua. Memendam emosi tidak menghilangkannya. Ia boleh menambah tekanan, pada minda dan juga badan.\n\nTiga. Semua emosi adalah normal. Sedih, marah, dan kecewa ialah reaksi biasa terhadap kehilangan.\n\nEmpat. Ganti \"positif je\" dengan, \"Saya faham, memang berat. Saya ada di sini.\" Dengar dahulu, nasihat kemudian.\n\nLima. Jika rasa sedih atau hilang minat berterusan lebih dua minggu, dan mengganggu hidup, jumpa doktor.\n\n[reassuring] Positif itu baik. Tapi kejujuran tentang perasaan, itulah yang membantu kita pulih.\n\n[relieved] Selepas mula bercerita dengan kaunselor dan kawan yang benar-benar mendengar, Nadia kini lebih tenang, dan sedang mencari kerja baharu.\n\n[warmly] Kadang-kadang, kita cuma perlu didengar. Jangan pendam. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow qnCF4saaE0wpO9JlI0fF, generation 8J7LlqboE3gPlVUEPFhX, 88.48 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "nadia",
+   "marker": "Cik Nadia"
+  },
+  {
+   "id": "senyum",
+   "marker": "Nadia tersenyum"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor mendengar"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini dipanggil"
+  },
+  {
+   "id": "apa",
+   "marker": "Satu Toxic",
+   "n": 1,
+   "label": "Apa itu toxic positivity"
+  },
+  {
+   "id": "pendam",
+   "marker": "Dua Memendam",
+   "n": 2,
+   "label": "Memendam tak menghilangkan"
+  },
+  {
+   "id": "normal",
+   "marker": "Tiga Semua",
+   "n": 3,
+   "label": "Semua emosi normal"
+  },
+  {
+   "id": "validasi",
+   "marker": "Empat Ganti",
+   "n": 4,
+   "label": "Dengar dahulu"
+  },
+  {
+   "id": "tanda",
+   "marker": "Lima Jika",
+   "n": 5,
+   "label": "Bila perlu jumpa doktor"
+  },
+  {
+   "id": "jujur",
+   "marker": "Positif itu"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas mula"
+  },
+  {
+   "id": "penutup",
+   "marker": "Kadang-kadang kita"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Positif je lah",
+  "Niatnya baik",
+  "melukakan",
+  "Cik Nadia",
+  "28 tahun",
+  "eksekutif pemasaran",
+  "diberhentikan kerja",
+  "Bersyukurlah",
+  "orang lain lagi susah",
+  "tersenyum",
+  "menangis seorang diri",
+  "berhenti bercerita",
+  "sukar tidur",
+  "emosinya",
+  "terlalu lama dipendam",
+  "sokongan",
+  "disuruh positif",
+  "toxic positivity",
+  "5 perkara",
+  "memaksa",
+  "sentiasa positif",
+  "perasaan sedih",
+  "dinafikan",
+  "Memendam emosi",
+  "tidak menghilangkannya",
+  "tekanan",
+  "minda",
+  "badan",
+  "Semua emosi",
+  "normal",
+  "Sedih",
+  "marah",
+  "kecewa",
+  "reaksi biasa",
+  "kehilangan",
+  "Saya faham",
+  "memang berat",
+  "Saya ada di sini",
+  "Dengar dahulu",
+  "nasihat kemudian",
+  "hilang minat",
+  "lebih 2 minggu",
+  "mengganggu hidup",
+  "jumpa doktor",
+  "kejujuran",
+  "pulih",
+  "kaunselor",
+  "benar-benar mendengar",
+  "lebih tenang",
+  "kerja baharu",
+  "didengar",
+  "Jangan pendam",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "dua puluh lapan tahun": "28 tahun",
+  "dua minggu": "2 minggu",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "phone.mp3",
+    "at": "Kawan-kawannya",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "tick.mp3",
+    "at": "menangis seorang",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "sting.mp3",
+    "at": "terlalu lama",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Toxic",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Memendam",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Semua",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Ganti",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Jika",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "lebih tenang",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "\"POSITIF JE LAH\"?",
+  "headline": [
+   "TOXIC",
+   "POSITIVITY"
+  ],
+  "highlight": "Bila nasihat positif melukakan",
+  "sub": "Kadang-kadang kita cuma perlu didengar",
+  "tags": []
+ }
+}

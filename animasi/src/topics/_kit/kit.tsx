@@ -141,7 +141,8 @@ export type KIconName =
   | 'syringe' | 'testkit' | 'cells' | 'uterus' | 'dthermo' | 'rash' | 'drawer' | 'pillbottle' | 'shirt'
   | 'stairs' | 'steak' | 'rbc' | 'spiral' | 'notebook' | 'grape' | 'nuts' | 'backblow' | 'thrust' | 'chest2'
   | 'cane' | 'grabbar' | 'mat' | 'slipper' | 'dumbbell' | 'tv' | 'book' | 'music'
-  | 'liver' | 'bloodbag' | 'razor' | 'handshake' | 'raincloud' | 'flood' | 'tooth' | 'toothbrush' | 'candy';
+  | 'liver' | 'bloodbag' | 'razor' | 'handshake' | 'raincloud' | 'flood' | 'tooth' | 'toothbrush' | 'candy'
+  | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'mask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1330,6 +1331,154 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
             <path d="M 112 44 L 90 60 L 112 76 Z" fill={C.labelPink} />
             <ellipse cx={60} cy={60} rx={32} ry={22} fill={y} />
             {[0, 1, 2].map((i) => <path key={i} d={`M ${42 + i * 14} 42 Q ${48 + i * 14} 60 ${42 + i * 14} 78`} stroke={C.labelPink} strokeWidth={5} fill="none" />)}
+          </g>
+        );
+      case 'ribbon':
+        return (
+          <g>
+            <path d="M 60 14 Q 40 14 40 36 Q 40 54 60 72 Q 80 54 80 36 Q 80 14 60 14 Z" fill="none" stroke="#E0314B" strokeWidth={14} strokeLinejoin="round" />
+            <path d="M 52 64 L 26 108 L 40 112 L 62 76 Z" fill="#E0314B" />
+            <path d="M 68 64 L 94 108 L 80 112 L 58 76 Z" fill="#C82A40" />
+          </g>
+        );
+      case 'hug':
+        return (
+          <g>
+            <circle cx={40} cy={30} r={18} fill={w} />
+            <circle cx={80} cy={30} r={18} fill={y} />
+            <path d="M 10 112 Q 10 60 40 56 Q 62 58 66 80 L 66 112 Z" fill={w} />
+            <path d="M 110 112 Q 110 60 80 56 Q 58 58 54 80 L 54 112 Z" fill={y} />
+            <path d="M 22 76 Q 60 96 98 76" stroke={C.labelPink} strokeWidth={10} fill="none" strokeLinecap="round" />
+            <path d="M 56 16 q 4 -8 8 0 q 4 -8 8 0 q 0 8 -8 12 q -8 -4 -8 -12 Z" fill={C.labelPink} transform={`translate(-4 ${-4 - 3 * Math.abs(Math.sin(f / 6))})`} />
+          </g>
+        );
+      case 'mosquito':
+        return (
+          <g>
+            <ellipse cx={66} cy={66} rx={30} ry={11} fill="#3A3448" transform="rotate(-18 66 66)" />
+            <circle cx={34} cy={74} r={11} fill="#3A3448" />
+            <path d="M 24 78 L 2 92" stroke="#3A3448" strokeWidth={4} strokeLinecap="round" />
+            <ellipse cx={58} cy={40} rx={16} ry={26} fill="#CFE6F7" opacity={0.85} transform={`rotate(${-30 + 10 * Math.sin(f)} 58 52)`} />
+            <ellipse cx={76} cy={38} rx={14} ry={24} fill="#CFE6F7" opacity={0.7} transform={`rotate(${20 - 10 * Math.sin(f)} 76 52)`} />
+            {[0, 1, 2].map((i) => <path key={i} d={`M ${52 + i * 14} 74 L ${44 + i * 18} 108`} stroke="#3A3448" strokeWidth={3} />)}
+          </g>
+        );
+      case 'shield':
+        return (
+          <g>
+            <path d="M 60 8 L 104 24 Q 104 84 60 112 Q 16 84 16 24 Z" fill={C.green} />
+            <path d="M 60 20 L 92 32 Q 92 78 60 100 Z" fill="rgba(255,255,255,.22)" />
+            <path d="M 40 60 L 54 74 L 82 44" stroke={w} strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        );
+      case 'ring':
+        return (
+          <g>
+            <circle cx={60} cy={74} r={32} fill="none" stroke={y} strokeWidth={12} />
+            <path d="M 46 30 L 60 12 L 74 30 L 60 46 Z" fill="#BFE3F7" stroke={w} strokeWidth={3} />
+            <path d="M 92 14 l 8 -8 M 98 28 l 12 -2" stroke={y} strokeWidth={4} strokeLinecap="round" opacity={0.5 + 0.5 * Math.abs(Math.sin(f / 4))} />
+          </g>
+        );
+      case 'mask': {
+        // topeng senyum menutup wajah sedih (air mata di belakang)
+        const tear = (f * 2) % 40;
+        return (
+          <g>
+            <path d="M 16 30 Q 60 6 104 30 Q 108 80 60 110 Q 12 80 16 30 Z" fill={y} />
+            <ellipse cx={42} cy={50} rx={10} ry={7} fill={C.navy} />
+            <ellipse cx={78} cy={50} rx={10} ry={7} fill={C.navy} />
+            <path d="M 34 72 Q 60 96 86 72" stroke={C.navy} strokeWidth={7} fill="none" strokeLinecap="round" />
+            <path d={`M 80 ${60 + tear} q -5 8 0 12 q 5 -4 0 -12 Z`} fill="#7FC4F2" opacity={1 - tear / 40} />
+          </g>
+        );
+      }
+      case 'ear':
+        return (
+          <g>
+            <path d="M 40 46 Q 40 12 72 12 Q 104 12 102 48 Q 100 70 80 82 Q 72 88 72 102 Q 70 116 54 114 Q 40 112 40 96" fill={SKIN} stroke="#D9A982" strokeWidth={4} />
+            <path d="M 58 48 Q 58 30 74 30 Q 88 30 86 48 Q 84 60 72 64" stroke="#C9926A" strokeWidth={6} fill="none" strokeLinecap="round" />
+            {[0, 1, 2].map((i) => <path key={i} d={`M ${18 - i * 8} ${40 - i * 6} Q ${8 - i * 8} 60 ${18 - i * 8} ${80 + i * 6}`} stroke={y} strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.3 + 0.7 * Math.abs(Math.sin(f / 5 - i))} />)}
+          </g>
+        );
+      case 'tap': {
+        const run = text !== 'off';
+        return (
+          <g>
+            <rect x={14} y={22} width={60} height={20} rx={8} fill="#B8C3D6" />
+            <rect x={36} y={8} width={16} height={18} rx={4} fill="#8A96B8" />
+            <rect x={20} y={2} width={48} height={10} rx={5} fill="#4FA3FF" />
+            <path d="M 70 26 L 92 26 Q 104 26 104 40 L 104 50 L 88 50 L 88 42 L 70 42 Z" fill="#B8C3D6" />
+            {run ? [0, 1, 2].map((i) => {
+              const yy = 54 + ((f * 5 + i * 20) % 60);
+              return <rect key={i} x={90 + (i % 2) * 4} y={yy} width={8} height={16} rx={4} fill="#7FC4F2" />;
+            }) : null}
+            {run ? <rect x={90} y={52} width={12} height={62} rx={6} fill="#9FD6F7" opacity={0.6} /> : null}
+          </g>
+        );
+      }
+      case 'toothpaste':
+        return (
+          <g transform="rotate(-20 60 60)">
+            <path d="M 14 46 L 84 40 L 84 80 L 14 74 Z" fill={w} />
+            <rect x={14} y={44} width={10} height={32} fill="#D9485F" />
+            <rect x={84} y={50} width={14} height={20} rx={3} fill="#4FA3FF" />
+            <rect x={34} y={54} width={36} height={12} rx={4} fill="#4FA3FF" />
+            <path d="M 98 56 Q 112 54 114 62 Q 112 70 100 66" fill="#BFE3F7" />
+          </g>
+        );
+      case 'butter':
+        return (
+          <g>
+            <path d="M 10 70 L 110 70 L 100 96 L 20 96 Z" fill="#E7EEF8" />
+            <path d="M 26 44 L 86 44 L 96 70 L 30 70 Z" fill="#F6D86A" />
+            <path d="M 86 44 L 100 54 L 100 70 L 96 70 Z" fill="#E8C24A" />
+            <rect x={34} y={50} width={30} height={6} rx={3} fill="#FFF0A6" />
+          </g>
+        );
+      case 'ice':
+        return (
+          <g>
+            <path d="M 20 44 L 60 28 L 96 44 L 96 88 L 56 104 L 20 88 Z" fill="#BFE3F7" />
+            <path d="M 20 44 L 56 60 L 96 44" stroke={w} strokeWidth={4} fill="none" />
+            <path d="M 56 60 L 56 104" stroke={w} strokeWidth={4} />
+            <path d="M 30 52 L 40 56" stroke={w} strokeWidth={5} strokeLinecap="round" />
+            <path d="M 102 18 l 0 14 M 95 25 l 14 0" stroke={w} strokeWidth={4} strokeLinecap="round" opacity={0.5 + 0.5 * Math.abs(Math.sin(f / 4))} />
+          </g>
+        );
+      case 'burnhand': {
+        // tangan kecil dengan kawasan merah dan lepuh; text='cool' = air mengalir
+        const cool = text === 'cool';
+        return (
+          <g>
+            <path d="M 30 112 L 30 60 Q 30 50 38 50 Q 44 50 44 60 L 44 30 Q 44 22 51 22 Q 58 22 58 30 L 58 56 L 58 22 Q 58 14 65 14 Q 72 14 72 22 L 72 56 L 72 28 Q 72 20 79 20 Q 86 20 86 28 L 86 80 Q 86 112 60 112 Z" fill={SKIN} />
+            <ellipse cx={64} cy={82} rx={18} ry={14} fill="#E35D6A" opacity={cool ? 0.55 : 0.9} />
+            <circle cx={58} cy={80} r={6} fill="#FFE9E4" stroke="#F2A7A0" strokeWidth={2} />
+            <circle cx={70} cy={86} r={4} fill="#FFE9E4" stroke="#F2A7A0" strokeWidth={2} />
+            {cool ? [0, 1, 2, 3].map((i) => {
+              const yy = ((f * 5 + i * 15) % 60);
+              return <rect key={i} x={52 + i * 6} y={yy} width={6} height={14} rx={3} fill="#7FC4F2" opacity={0.85} />;
+            }) : [0, 1, 2].map((i) => <path key={i} d={`M ${48 + i * 14} 10 q -6 -8 0 -14`} stroke="#F08A24" strokeWidth={4} fill="none" strokeLinecap="round" transform={`translate(0 ${-(f % 20) / 3})`} opacity={0.7} />)}
+          </g>
+        );
+      }
+      case 'wrap':
+        return (
+          <g>
+            <rect x={10} y={30} width={100} height={24} rx={12} fill="#C9D3E6" />
+            <ellipse cx={14} cy={42} rx={6} ry={12} fill="#9AA6C0" />
+            <path d="M 28 54 L 102 54 L 96 106 L 34 106 Z" fill="#E7F4FF" opacity={0.75} />
+            <path d="M 44 62 L 40 98 M 70 62 L 70 100" stroke={w} strokeWidth={4} opacity={0.8} />
+          </g>
+        );
+      case 'tablecloth':
+        return (
+          <g>
+            <rect x={8} y={40} width={104} height={10} rx={3} fill="#9A6A44" />
+            <path d="M 6 40 L 114 40 L 118 74 L 2 74 Z" fill="#E0314B" />
+            {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={10 + i * 22} y={44} width={10} height={26} fill="#fff" opacity={0.6} />)}
+            <rect x={16} y={74} width={8} height={40} fill="#7A5236" /><rect x={96} y={74} width={8} height={40} fill="#7A5236" />
+            <path d="M 70 20 L 90 20 L 88 38 L 72 38 Z" fill={w} />
+            <path d="M 76 14 q -4 -6 0 -12 M 84 14 q -4 -6 0 -12" stroke="#B8C3D6" strokeWidth={3} fill="none" />
           </g>
         );
       case 'lungs':

@@ -1,0 +1,216 @@
+{
+ "id": "anak-melecur",
+ "title": "Anak Melecur: Air Paip, Bukan Ubat Gigi!",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Anak terkena air panas? Jangan sapu ubat gigi. Ini yang patut dibuat.\n\n[storytelling] Adik Danish, dua tahun. Dia menarik alas meja, dan secawan kopi panas tertumpah ke tangannya.\n\n[worried] Neneknya segera menyapu ubat gigi. Tetapi kulitnya makin merah, melepuh, dan Danish terus menangis kesakitan.\n\n[serious] Di klinik, doktor sahkan... ia melecur tahap dua, dan ubat gigi itu perlu dicuci dahulu sebelum dirawat.\n\n[warmly] Pertolongan cemas yang betul sangat penting. Ini lima perkara yang ibu bapa perlu tahu.\n\nSatu. Segera alirkan air paip yang sejuk, bukan air ais, pada bahagian yang melecur, selama dua puluh minit.\n\nDua. Tanggalkan pakaian dan barang kemas di sekitarnya, kecuali yang melekat pada kulit.\n\nTiga. Jangan sapu ubat gigi, minyak, mentega, atau ais. Ia boleh memburukkan luka dan menyebabkan jangkitan.\n\nEmpat. Jangan pecahkan lepuh. Tutup dengan plastik pembalut makanan atau kain bersih, dan pastikan anak kekal hangat.\n\nLima. Cegah di rumah. Jauhkan anak dari dapur, letak minuman panas di luar capaian, dan elakkan alas meja yang mudah ditarik.\n\n[reassuring] Bagi kanak-kanak, melecur yang melepuh, besar, atau di muka, tangan, dan kemaluan, perlu dirawat di klinik segera.\n\n[relieved] Selepas dirawat dengan betul, tangan Danish sembuh dengan baik, dan kopi panas kini diletak jauh dari capaiannya.\n\n[warmly] Anak melecur? Air paip dahulu, dua puluh minit. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow qnCF4saaE0wpO9JlI0fF, generation 5WaBxjhZQW0uDfnW5zEr, 82.32 s; suara diseimbangkan secara tempatan (loudnorm, tiada penjanaan semula). Muzik diguna semula; SFX baharu cup.mp3 (sGJVEeAc6gO2XQxXoeoA) dan tap.mp3 (hzy37tQWRDZGdsWtbnWX)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "danish",
+   "marker": "Adik Danish"
+  },
+  {
+   "id": "ubatgigi",
+   "marker": "Neneknya segera"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Di klinik"
+  },
+  {
+   "id": "lima",
+   "marker": "Pertolongan cemas"
+  },
+  {
+   "id": "air",
+   "marker": "Satu Segera",
+   "n": 1,
+   "label": "Air paip 20 minit"
+  },
+  {
+   "id": "tanggal",
+   "marker": "Dua Tanggalkan",
+   "n": 2,
+   "label": "Tanggalkan pakaian"
+  },
+  {
+   "id": "jangan",
+   "marker": "Tiga Jangan",
+   "n": 3,
+   "label": "Jangan sapu apa-apa"
+  },
+  {
+   "id": "lepuh",
+   "marker": "Empat Jangan",
+   "n": 4,
+   "label": "Jangan pecahkan lepuh"
+  },
+  {
+   "id": "cegah",
+   "marker": "Lima Cegah",
+   "n": 5,
+   "label": "Cegah di rumah"
+  },
+  {
+   "id": "klinik",
+   "marker": "Bagi kanak-kanak"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas dirawat"
+  },
+  {
+   "id": "penutup",
+   "marker": "Anak melecur Air"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "air panas",
+  "Jangan sapu ubat gigi",
+  "patut dibuat",
+  "Adik Danish",
+  "2 tahun",
+  "alas meja",
+  "kopi panas",
+  "tertumpah",
+  "Neneknya",
+  "ubat gigi",
+  "merah",
+  "melepuh",
+  "menangis kesakitan",
+  "melecur tahap 2",
+  "dicuci",
+  "Pertolongan cemas",
+  "sangat penting",
+  "5 perkara",
+  "ibu bapa",
+  "air paip",
+  "sejuk",
+  "bukan air ais",
+  "20 minit",
+  "Tanggalkan pakaian",
+  "barang kemas",
+  "melekat pada kulit",
+  "minyak",
+  "mentega",
+  "ais",
+  "memburukkan luka",
+  "jangkitan",
+  "pecahkan lepuh",
+  "plastik pembalut makanan",
+  "kain bersih",
+  "kekal hangat",
+  "Cegah di rumah",
+  "dapur",
+  "minuman panas",
+  "luar capaian",
+  "alas meja",
+  "besar",
+  "muka",
+  "tangan",
+  "kemaluan",
+  "klinik segera",
+  "sembuh",
+  "jauh dari capaiannya",
+  "Air paip dahulu",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "dua tahun": "2 tahun",
+  "tahap dua": "tahap 2",
+  "dua puluh minit": "20 minit",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "cup.mp3",
+    "at": "secawan kopi",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "sting.mp3",
+    "at": "menyapu ubat",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "tap.mp3",
+    "at": "alirkan air",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Segera",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Tanggalkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Cegah",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "sembuh dengan",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ANAK TERKENA AIR PANAS?",
+  "headline": [
+   "ANAK",
+   "MELECUR"
+  ],
+  "highlight": "Air paip, bukan ubat gigi!",
+  "sub": "Pertolongan cemas yang betul",
+  "tags": []
+ }
+}

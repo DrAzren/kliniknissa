@@ -1,0 +1,213 @@
+{
+ "id": "hiv-uji-rawat",
+ "title": "HIV Hari Ini: Uji, Rawat, Hidup Sihat",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[serious] HIV hari ini bukan lagi hukuman mati. Tapi ramai masih takut untuk diuji.\n\n[storytelling] Encik Hafiz, tiga puluh dua tahun, juruteknik. Sebelum berkahwin, dia dan tunangnya membuat ujian saringan HIV di klinik kesihatan.\n\n[worried] Keputusan ujiannya reaktif. Dunianya terasa gelap.\n\n[serious] Ujian pengesahan dibuat, dan doktor sahkan... Encik Hafiz hidup dengan HIV.\n\n[warmly] Banyak yang sudah berubah. Ini lima perkara yang perlu anda tahu.\n\nSatu. HIV merebak melalui darah, hubungan seks, berkongsi jarum, dan dari ibu kepada bayi. Ia tidak merebak melalui pelukan, berkongsi makanan, atau gigitan nyamuk.\n\nDua. Ramai tiada simptom selama bertahun-tahun. Satu-satunya cara untuk tahu, ialah melalui ujian.\n\nTiga. Ujian HIV mudah dan sulit. Jika berisiko, uji sekarang, dan ulang jika baru terdedah, kerana antibodi mungkin belum terbentuk.\n\nEmpat. Rawatan antiretroviral, diambil setiap hari, mengawal virus dan melindungi sistem imun.\n\nLima. Apabila virus tidak dapat dikesan dalam darah, ia tidak berjangkit melalui hubungan seks. Tak dapat dikesan, bermakna tak berjangkit.\n\n[reassuring] Mulakan rawatan seawal mungkin, dan jangan berhenti makan ubat tanpa nasihat doktor.\n\n[relieved] Kini, virus dalam darah Encik Hafiz tidak dapat dikesan. Dia sihat, bekerja seperti biasa, dan merancang masa depannya dengan yakin.\n\n[warmly] Bila kali terakhir anda buat ujian HIV? Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow qnCF4saaE0wpO9JlI0fF, generation CUl4RzQwUmA6dPwqwt2J, 86.48 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "hafiz",
+   "marker": "Encik Hafiz"
+  },
+  {
+   "id": "reaktif",
+   "marker": "Keputusan ujiannya"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Ujian pengesahan"
+  },
+  {
+   "id": "lima",
+   "marker": "Banyak yang"
+  },
+  {
+   "id": "rebak",
+   "marker": "Satu HIV",
+   "n": 1,
+   "label": "Cara merebak"
+  },
+  {
+   "id": "senyap",
+   "marker": "Dua Ramai",
+   "n": 2,
+   "label": "Senyap bertahun-tahun"
+  },
+  {
+   "id": "ujian",
+   "marker": "Tiga Ujian",
+   "n": 3,
+   "label": "Ujian mudah & sulit"
+  },
+  {
+   "id": "art",
+   "marker": "Empat Rawatan",
+   "n": 4,
+   "label": "Rawatan setiap hari"
+  },
+  {
+   "id": "uu",
+   "marker": "Lima Apabila",
+   "n": 5,
+   "label": "Tak dikesan = tak berjangkit"
+  },
+  {
+   "id": "awal",
+   "marker": "Mulakan rawatan"
+  },
+  {
+   "id": "pulih",
+   "marker": "Kini virus"
+  },
+  {
+   "id": "penutup",
+   "marker": "Bila kali"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "HIV",
+  "bukan lagi hukuman mati",
+  "takut untuk diuji",
+  "Encik Hafiz",
+  "32 tahun",
+  "juruteknik",
+  "Sebelum berkahwin",
+  "tunangnya",
+  "ujian saringan HIV",
+  "klinik kesihatan",
+  "reaktif",
+  "gelap",
+  "Ujian pengesahan",
+  "hidup dengan HIV",
+  "sudah berubah",
+  "5 perkara",
+  "darah",
+  "hubungan seks",
+  "berkongsi jarum",
+  "ibu kepada bayi",
+  "tidak merebak",
+  "pelukan",
+  "berkongsi makanan",
+  "gigitan nyamuk",
+  "tiada simptom",
+  "bertahun-tahun",
+  "melalui ujian",
+  "mudah dan sulit",
+  "berisiko",
+  "uji sekarang",
+  "ulang",
+  "baru terdedah",
+  "antibodi",
+  "antiretroviral",
+  "setiap hari",
+  "mengawal virus",
+  "sistem imun",
+  "tidak dapat dikesan",
+  "tidak berjangkit",
+  "Tak dapat dikesan",
+  "tak berjangkit",
+  "seawal mungkin",
+  "jangan berhenti",
+  "nasihat doktor",
+  "sihat",
+  "bekerja seperti biasa",
+  "yakin",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga puluh dua tahun": "32 tahun",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "beep.mp3",
+    "at": "ujian saringan",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "heart.mp3",
+    "at": "reaktif",
+    "offset": 0,
+    "volume": 0.55
+   },
+   {
+    "file": "sting.mp3",
+    "at": "hidup dengan",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu HIV",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Ramai",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Ujian",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Rawatan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Apabila",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "dengan yakin",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "BUKAN LAGI HUKUMAN MATI",
+  "headline": [
+   "HIV",
+   "HARI INI"
+  ],
+  "highlight": "Uji, rawat, hidup sihat",
+  "sub": "Tak dapat dikesan = tak berjangkit",
+  "tags": []
+ }
+}

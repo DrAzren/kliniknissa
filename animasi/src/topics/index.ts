@@ -137,6 +137,18 @@ import {SCENES as S34} from './gigi-berlubang/scenes';
 import {Cover as Cover34} from './gigi-berlubang/Cover';
 import script34 from '../../topics/gigi-berlubang/script.json';
 import words34 from '../../topics/gigi-berlubang/words.json';
+import {SCENES as S35} from './hiv-uji-rawat/scenes';
+import {Cover as Cover35} from './hiv-uji-rawat/Cover';
+import script35 from '../../topics/hiv-uji-rawat/script.json';
+import words35 from '../../topics/hiv-uji-rawat/words.json';
+import {SCENES as S36} from './toxic-positivity/scenes';
+import {Cover as Cover36} from './toxic-positivity/Cover';
+import script36 from '../../topics/toxic-positivity/script.json';
+import words36 from '../../topics/toxic-positivity/words.json';
+import {SCENES as S37} from './anak-melecur/scenes';
+import {Cover as Cover37} from './anak-melecur/Cover';
+import script37 from '../../topics/anak-melecur/script.json';
+import words37 from '../../topics/anak-melecur/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -180,5 +192,8 @@ export const TOPICS: Record<string, Topic> = {
   'hepatitis-b': {script: script32 as ScriptFile, words: words32 as WordsFile, scenes: S32, Cover: Cover32},
   'trauma-banjir': {script: script33 as ScriptFile, words: words33 as WordsFile, scenes: S33, Cover: Cover33},
   'gigi-berlubang': {script: script34 as ScriptFile, words: words34 as WordsFile, scenes: S34, Cover: Cover34},
+  'hiv-uji-rawat': {script: script35 as ScriptFile, words: words35 as WordsFile, scenes: S35, Cover: Cover35},
+  'toxic-positivity': {script: script36 as ScriptFile, words: words36 as WordsFile, scenes: S36, Cover: Cover36},
+  'anak-melecur': {script: script37 as ScriptFile, words: words37 as WordsFile, scenes: S37, Cover: Cover37},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };
