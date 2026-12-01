@@ -1,13 +1,30 @@
 {
   "video_id": "2026-12-02_VIDEO_02_MENTAL_HEALTH_STRES_KEWANGAN_stres-kewangan",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+    "publishing_instruction": "User instructed (2026-12-01 ~13:20: 'cari waktu terbaik esok dan jadualkan esok') to schedule on Metricool for 2 Dec at the best times; AI-generated label OFF, commercial content OFF (made-for-kids applies only to YouTube, which this brand does not have)"
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "metricool_post_id": 448873828,
+      "uuid": "-506998572980616138",
+      "publication": "2026-12-02 18:10 Asia/Kuala_Lumpur",
+      "networks": {
+        "facebook": "REEL / PENDING",
+        "instagram": "REEL, showReelOnFeed, isAiGenerated=false / PENDING",
+        "tiktok": "PUBLIC, isAigc=false, commercial (own brand / third party) = false, autoAddMusic=false, title 'Stres Kewangan Hujung Tahun' / PENDING"
+      },
+      "autoPublish": true,
+      "caption_file": "caption_instagram.txt",
+      "source_media": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JY4YdIKVikfVoQnvogqPkiBhNk/26473782-84a0-43ac-94b0-a2021901dd0c.mp4",
+      "media": "https://static.metricool.com/planner/202612/7840561-file-5588375411248871608.mp4",
+      "thumbnail": "https://static.metricool.com/planner/202612/7840561-file-17601455362728110123.jpeg",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7840561&openWithPostUuid=-506998572980616138"
+    }
+  ],
   "suggested_tiktok_title": "Stres kewangan hujung tahun",
   "elevenlabs": {
     "flow_id": "0oeRMhX9zJwwr73bD1Gk",
@@ -23,5 +40,10 @@
     "scribe_credits": 0
   },
   "higgsfield_credits": 0,
-  "notes": "Medical review still pending. Voice leveled locally with ffmpeg loudnorm (no regeneration, 0 credits)."
+  "notes": "Medical review still pending. Voice leveled locally with ffmpeg loudnorm (no regeneration, 0 credits). Times from Metricool best-time data for Wednesday (FB 12:00 > 10:00 > 11:00; TikTok 10:00 > 18:00 > 12:00; IG 16:00 > 20:00 > 18:00). Media hosted on the user's Higgsfield storage (free upload, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage.",
+  "metricool_brand": {
+    "label": "Klinik Nissa",
+    "brandId": 7840561,
+    "timezone": "Asia/Kuala_Lumpur"
+  }
 }

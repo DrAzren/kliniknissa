@@ -8,7 +8,7 @@ The user approved option **A+** ("+ A, ditambah 2 SFX baharu"):
 - **2 new short SFX:** measuring tape (video 1), coins & receipt (video 2).
 - Music reused from `jenis-nyamuk`.
 
-Topics were checked against all 52 earlier topics; none repeat. "Makan besar & gastrik" (calendar 2 Dec) was skipped because it overlaps with refluks asid. No helpline line. **No clinic CTA.** **Not scheduled** on Metricool (not requested).
+Topics were checked against all 52 earlier topics; none repeat. "Makan besar & gastrik" (calendar 2 Dec) was skipped because it overlaps with refluks asid. No helpline line. **No clinic CTA.** **Scheduled** on Metricool for 2 Dec at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, belly, healthy plate, wallet, coins, credit card, dice, lotion bottle, nail clipper, pregnant woman. Topics registered in `src/topics/index.ts`: `lemak-perut`, `stres-kewangan`, `cacar-air`.
 
@@ -77,7 +77,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, 
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈4,094.9 credits** (estimate before approval: ~4,095 for option A+)
@@ -95,3 +95,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, 
 - The first render attempt failed with "no space left on device". Old intermediate renders in `animasi/out/` (git-ignored; final videos already committed in `KLINIK_NISSA_CONTENT`) were deleted to free 3.7 GB, then the three videos were rendered again.
 - Pronunciation could not be checked automatically. Please listen for: sentimeter, rusuk, kerani, parasetamol, ibuprofen, kalamin.
 - The remaining credit balance could not be read (the ElevenLabs usage tool needs extra connector permission).
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-01 ~13:20: "cari waktu terbaik esok dan jadualkan esok". Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Wed 2 Dec 10:10 | VIDEO_01 Lemak Perut | 448873562 | TikTok 10:00 is the top hour on Wednesday, FB 10:00 2nd |
+| Wed 2 Dec 12:20 | VIDEO_03 Cacar Air Anak | 448873693 | FB 12:00 is the top hour, TikTok 12:00 3rd; parents at lunch, school holidays |
+| Wed 2 Dec 18:10 | VIDEO_02 Stres Kewangan | 448873828 | TikTok 18:00 2nd, IG 18:00 strong; after-work slot for a money & mental health topic |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. Medical review is still pending: please check before 10:10.
