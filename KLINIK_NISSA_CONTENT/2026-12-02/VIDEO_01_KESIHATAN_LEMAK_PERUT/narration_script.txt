@@ -1,4 +1,4 @@
-# Lemak Perut: Ukur Pinggang Anda — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Lemak Perut: Ukur Pinggang Anda — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 85.68 s, generation KC2oqNIOyTkicK5VZgC2)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "empat puluh lima tahun" -> "45 tahun", "sembilan puluh enam sentimeter" -> "96 cm", "sembilan puluh sentimeter" -> "90 cm", "lapan puluh sentimeter" -> "80 cm", "seratus lima puluh minit" -> "150 minit", "lima hingga sepuluh peratus" -> "5–10%", "Enam bulan" -> "6 bulan", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

@@ -1,4 +1,6 @@
-# 2026-12-02 — 3 video animasi — DRAF, MENUNGGU "OK jana" (0 kredit digunakan)
+# 2026-12-02 — 3 video animasi — SIAP (pilihan A+)
+
+Pengguna lulus "+ A, ditambah 2 SFX baharu". Suara 1 take setiap satu, 2 SFX baharu (pita pengukur, syiling & resit), muzik diguna semula. Kredit sebenar: ≈4,094.9 (lihat DAILY_PRODUCTION_REPORT.md).
 
 Konsep sama seperti batch sebelum ini:
 - Remotion `animasi/`, gaya Violet Flat SVG, avatar `dr-azren`, kit `src/topics/_kit/kit.tsx`.

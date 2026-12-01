@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-12-02_VIDEO_01_KESIHATAN_LEMAK_PERUT_lemak-perut",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Lemak perut: ukur pinggang anda",
+  "elevenlabs": {
+    "flow_id": "0oeRMhX9zJwwr73bD1Gk",
+    "tts_generation_id": "KC2oqNIOyTkicK5VZgC2",
+    "tts_credits": 1441.86,
+    "tts_duration_s": 85.68,
+    "sfx": {
+      "file": "tape.mp3 baharu (2 s)",
+      "generation_id": "WuWNbzzRLCUkNpGaizFD",
+      "credits": 6.67
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending."
+}

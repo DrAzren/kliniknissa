@@ -1,4 +1,4 @@
-# Cacar Air Anak: Jaga Gatal, Elak Jangkitan — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Cacar Air Anak: Jaga Gatal, Elak Jangkitan — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 78.88 s, generation xataKPMdvFlG8jPENDfA)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "lima tahun" -> "5 tahun", "Dua minggu" -> "2 minggu", "satu hingga dua" -> "1–2", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 
