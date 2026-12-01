@@ -8,7 +8,7 @@ import {KIcon, RED} from '../_kit/kit';
 import {AINI} from './scenes';
 
 /** Saiz fon tajuk supaya muat 1000 px. */
-const fit = (s: string, max: number) => Math.min(max, Math.floor(1000 / (s.length * 0.72)));
+const fit = (s: string, max: number) => Math.min(max, Math.floor(1000 / (s.length * 0.86)));
 
 // Thumbnail 1080×1920 — teks penting dalam y 240–1680
 export const Cover: React.FC<{preset: AvatarPreset; script: ScriptFile}> = ({preset, script}) => {

@@ -87,7 +87,7 @@ export const Diagnosis: React.FC<SceneProps> = (p) => {
       {f < aStamp - 6 ? <Pop at={0.1} style={{left: 0, width: 1080, top: 720, display: 'flex', justifyContent: 'center'}}><IconPill icon={<KIcon name="talk" size={56} f={f} />} text="Doktor menerangkan" size={46} /></Pop> : null}
       <Who preset={p.preset} x={20} y={1040} w={460} mood="neutral" pose={f < aStamp ? 'chin' : 'point'} />
       <Who preset={ROSLI} x={600} y={1060} w={420} mood={f >= aStamp ? 'sad' : 'neutral'} pose="clasp" seed={71} />
-      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="LEMAK PERUT BERLEBIHAN" sub="Risiko diabetes & penyakit jantung" bigSize={62} y={560} />
+      <Stamp f={f} a={aStamp} top="DIAGNOSIS" big="LEMAK PERUT" sub="Berlebihan: risiko diabetes & jantung" bigSize={96} y={560} />
     </Camera>
   );
 };
