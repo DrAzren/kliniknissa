@@ -60,7 +60,7 @@ Skrip penuh: `VIDEO_0N_*/narration_script.txt`.
 - **Muzik:** guna semula `jenis-nyamuk/music.mp3` (0 kredit).
 - **SFX guna semula (0 kredit):**
   - Asas: whoosh, pop, sting, chime, slap.
-  - Lain-lain: bip (01, saringan), goreng (01, makanan bergoreng), telefon & tick (02), batuk tidak sesuai; 03 guna asas sahaja.
+  - Lain-lain: bip (01, saringan), goreng (01, makanan bergoreng), telefon & tick (02). Video 03 guna SFX asas sahaja.
 - **SFX baharu (pilihan, 2 s, ~7 kredit setiap satu):**
   - 01: pita pengukur ditarik & dilepaskan.
   - 02: syiling & resit (bunyi duit).
