@@ -1,0 +1,29 @@
+# Stres Kewangan Hujung Tahun — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga puluh lapan tahun" -> "38 tahun", "tiga anak" -> "3 anak", "dua minggu" -> "2 minggu", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Hujung tahun, belanja bertambah. Duit makin sempit, fikiran makin berat.
+
+[storytelling] Puan Aini, tiga puluh lapan tahun, kerani, ibu kepada tiga anak. Yuran sekolah, kelengkapan baharu, dan hutang kad kredit datang serentak.
+
+[worried] Dia sukar tidur, mudah marah dengan anak-anak, dan sakit kepala hampir setiap hari.
+
+[serious] Doktor menilai, dan menerangkan... ini tanda stres berpanjangan akibat tekanan kewangan.
+
+[warmly] Masalah duit boleh menjejaskan minda. Ini lima perkara yang perlu anda tahu.
+
+Satu. Kajian menunjukkan hutang berkait dengan risiko kemurungan dan kebimbangan. Ia bukan tanda anda lemah.
+
+Dua. Senaraikan semua pendapatan, perbelanjaan, dan hutang. Masalah yang jelas lebih mudah dirancang.
+
+Tiga. Bincang dengan pasangan atau keluarga. Jangan tanggung seorang diri.
+
+Empat. Dapatkan kaunseling kewangan percuma daripada agensi kerajaan, sebelum hutang bertambah.
+
+Lima. Elakkan pinjaman tidak berlesen, perjudian, atau alkohol untuk melupakan masalah.
+
+[reassuring] Jika sukar tidur, murung, atau rasa putus asa berterusan lebih dua minggu, jumpa doktor.
+
+[relieved] Selepas berbincang dengan suami dan mendapatkan kaunseling kewangan, Puan Aini kini lebih tenang, dan tidur lebih lena.
+
+[warmly] Duit boleh dirancang semula. Kesihatan minda anda juga penting. Saya Doktor Azren.

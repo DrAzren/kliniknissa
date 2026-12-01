@@ -1,0 +1,29 @@
+# Lemak Perut: Ukur Pinggang Anda — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "empat puluh lima tahun" -> "45 tahun", "sembilan puluh enam sentimeter" -> "96 cm", "sembilan puluh sentimeter" -> "90 cm", "lapan puluh sentimeter" -> "80 cm", "seratus lima puluh minit" -> "150 minit", "lima hingga sepuluh peratus" -> "5–10%", "Enam bulan" -> "6 bulan", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[curious] Perut makin buncit selepas musim cuti? Pinggang anda mungkin sedang memberi amaran.
+
+[storytelling] Encik Rosli, empat puluh lima tahun, penyelia kilang. Musim cuti, dia makan besar hampir setiap hari, dan seluarnya makin ketat.
+
+[worried] Semasa saringan kesihatan, lilitan pinggangnya sembilan puluh enam sentimeter, dan gula darahnya mula meningkat.
+
+[serious] Doktor menerangkan... dia mempunyai lemak perut berlebihan, yang meningkatkan risiko diabetes dan penyakit jantung.
+
+[warmly] Lemak perut boleh dikurangkan. Ini lima perkara yang perlu anda tahu.
+
+Satu. Lemak di sekeliling organ dalam perut lebih berbahaya. Ia dikaitkan dengan diabetes, tekanan darah tinggi, dan penyakit jantung.
+
+Dua. Ukur pinggang anda. Lelaki, sembilan puluh sentimeter ke atas, dan wanita, lapan puluh sentimeter ke atas, risikonya lebih tinggi.
+
+Tiga. Cara mengukur: letak pita di antara rusuk terbawah dan tulang pinggul, selepas menghembus nafas perlahan.
+
+Empat. Kurangkan gula, minuman manis, dan makanan bergoreng. Isi separuh pinggan dengan sayur.
+
+Lima. Bergerak sekurang-kurangnya seratus lima puluh minit seminggu, dan kurangkan masa duduk.
+
+[reassuring] Turun lima hingga sepuluh peratus berat badan pun sudah memberi manfaat kepada kesihatan.
+
+[relieved] Enam bulan kemudian, pinggang Encik Rosli semakin kecil, dan bacaan gula darahnya semakin baik.
+
+[warmly] Bila kali terakhir anda ukur pinggang? Jangan tunggu. Saya Doktor Azren.

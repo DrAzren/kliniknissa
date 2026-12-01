@@ -1,0 +1,29 @@
+# Cacar Air Anak: Jaga Gatal, Elak Jangkitan — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "lima tahun" -> "5 tahun", "Dua minggu" -> "2 minggu", "satu hingga dua" -> "1–2", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Anak demam, kemudian keluar bintik merah yang gatal di seluruh badan? Mungkin cacar air.
+
+[storytelling] Adik Irfan, lima tahun. Dua minggu selepas rakan tadikanya dijangkiti, dia demam dan lesu.
+
+[worried] Esoknya, bintik merah muncul, menjadi lepuh berair, dan Irfan asyik menggaru.
+
+[serious] Doktor memeriksa, dan sahkan... Irfan menghidap cacar air.
+
+[warmly] Kebanyakan kanak-kanak pulih dalam satu hingga dua minggu. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Cacar air sangat mudah berjangkit, sejak satu hingga dua hari sebelum bintik muncul, sehingga semua lepuh kering. Rehat di rumah.
+
+Dua. Untuk demam, beri parasetamol. Jangan beri ibuprofen kecuali atas nasihat doktor, dan jangan beri aspirin.
+
+Tiga. Kurangkan gatal. Mandi air suam, sapu losyen kalamin, dan pakai baju longgar.
+
+Empat. Potong kuku anak pendek, supaya garuan tidak menyebabkan jangkitan kulit dan parut.
+
+Lima. Jauhkan anak daripada ibu mengandung, bayi baru lahir, dan orang yang lemah imun.
+
+[reassuring] Jumpa doktor segera jika kulit sekitar lepuh merah dan sakit, anak sukar bernafas, sangat mengantuk, atau tidak mahu minum.
+
+[relieved] Selepas seminggu, lepuh Irfan sudah kering, dan dia kembali ceria ke tadika.
+
+[warmly] Cacar air juga boleh dicegah dengan vaksin. Tanyalah doktor anda. Saya Doktor Azren.
