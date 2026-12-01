@@ -23,7 +23,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, 
   - #5 ≥ 150 min activity a week, less sitting
 - **Extra:** losing 5–10% of body weight already helps.
 - **Voice:** 1 take, 85.68 s (generation `KC2oqNIOyTkicK5VZgC2`).
-- **Duration / tech:** V1_TECH
+- **Duration / tech:** 86.25 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (85 MB → 68 MB), AAC 48 kHz, **−14.3 LUFS**, TP −1.1 dB.
 - **SFX:**
   - **New:** `sfx_tape.mp3` (on "lilitan pinggangnya" and "letak pita").
   - Reused: beep, fry, sting, pop on #1–#5, chime, whoosh.
@@ -42,7 +42,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, 
   - #5 avoid illegal lenders, gambling and alcohol
 - **Extra:** poor sleep, low mood or hopelessness > 2 weeks → see a doctor.
 - **Voice:** 1 take, 76.72 s (generation `DfvOwWbfoVBEEJXFiwmm`). **Leveled locally** (see Notes).
-- **Duration / tech:** V2_TECH
+- **Duration / tech:** 77.27 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (78 MB → 61 MB), AAC 48 kHz, **−14.5 LUFS**, TP −1.0 dB.
 - **SFX:**
   - **New:** `sfx_coins.mp3` (on "belanja bertambah" and "hutang kad").
   - Reused: tick, sting, pop on #1–#5, chime, whoosh.
@@ -61,7 +61,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: measuring tape, 
   - #5 keep away from pregnant women, newborns and people with weak immunity
 - **Extra:** warning signs (red painful skin around blisters, breathing difficulty, very drowsy, not drinking) → doctor urgently; vaccine available, ask a doctor.
 - **Voice:** 1 take, 78.88 s (generation `xataKPMdvFlG8jPENDfA`). **Leveled locally** (see Notes).
-- **Duration / tech:** V3_TECH
+- **Duration / tech:** 79.44 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (79 MB → 63 MB), AAC 48 kHz, **−14.1 LUFS**, TP −1.1 dB.
 - **SFX:** all reused (slap, sting, pop on #1–#5, chime, whoosh).
 - **Medical review:** PENDING.
   - Sources: NHS chickenpox (symptoms & treatment), NI Direct.
