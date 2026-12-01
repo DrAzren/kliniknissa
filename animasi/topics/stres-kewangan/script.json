@@ -1,0 +1,219 @@
+{
+ "id": "stres-kewangan",
+ "title": "Stres Kewangan Hujung Tahun",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Hujung tahun, belanja bertambah. Duit makin sempit, fikiran makin berat.\n\n[storytelling] Puan Aini, tiga puluh lapan tahun, kerani, ibu kepada tiga anak. Yuran sekolah, kelengkapan baharu, dan hutang kad kredit datang serentak.\n\n[worried] Dia sukar tidur, mudah marah dengan anak-anak, dan sakit kepala hampir setiap hari.\n\n[serious] Doktor menilai, dan menerangkan... ini tanda stres berpanjangan akibat tekanan kewangan.\n\n[warmly] Masalah duit boleh menjejaskan minda. Ini lima perkara yang perlu anda tahu.\n\nSatu. Kajian menunjukkan hutang berkait dengan risiko kemurungan dan kebimbangan. Ia bukan tanda anda lemah.\n\nDua. Senaraikan semua pendapatan, perbelanjaan, dan hutang. Masalah yang jelas lebih mudah dirancang.\n\nTiga. Bincang dengan pasangan atau keluarga. Jangan tanggung seorang diri.\n\nEmpat. Dapatkan kaunseling kewangan percuma daripada agensi kerajaan, sebelum hutang bertambah.\n\nLima. Elakkan pinjaman tidak berlesen, perjudian, atau alkohol untuk melupakan masalah.\n\n[reassuring] Jika sukar tidur, murung, atau rasa putus asa berterusan lebih dua minggu, jumpa doktor.\n\n[relieved] Selepas berbincang dengan suami dan mendapatkan kaunseling kewangan, Puan Aini kini lebih tenang, dan tidur lebih lena.\n\n[warmly] Duit boleh dirancang semula. Kesihatan minda anda juga penting. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow 0oeRMhX9zJwwr73bD1Gk, generation DfvOwWbfoVBEEJXFiwmm, 76.72 s; suara diseimbangkan secara tempatan (loudnorm, tiada penjanaan semula). Muzik diguna semula; SFX baharu coins.mp3 (sCk1auJ2AY8TU39giTSV)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "aini",
+   "marker": "Puan Aini"
+  },
+  {
+   "id": "gejala",
+   "marker": "Dia sukar"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor menilai"
+  },
+  {
+   "id": "lima",
+   "marker": "Masalah duit"
+  },
+  {
+   "id": "kajian",
+   "marker": "Satu Kajian",
+   "n": 1,
+   "label": "Hutang & kemurungan"
+  },
+  {
+   "id": "senarai",
+   "marker": "Dua Senaraikan",
+   "n": 2,
+   "label": "Senaraikan semuanya"
+  },
+  {
+   "id": "bincang",
+   "marker": "Tiga Bincang",
+   "n": 3,
+   "label": "Bincang dengan keluarga"
+  },
+  {
+   "id": "kaunseling",
+   "marker": "Empat Dapatkan",
+   "n": 4,
+   "label": "Kaunseling kewangan"
+  },
+  {
+   "id": "elak",
+   "marker": "Lima Elakkan",
+   "n": 5,
+   "label": "Elak jalan pintas"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jika sukar"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas berbincang"
+  },
+  {
+   "id": "penutup",
+   "marker": "Duit boleh"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Hujung tahun",
+  "belanja bertambah",
+  "Duit makin sempit",
+  "fikiran makin berat",
+  "Puan Aini",
+  "38 tahun",
+  "kerani",
+  "3 anak",
+  "Yuran sekolah",
+  "kelengkapan baharu",
+  "hutang kad kredit",
+  "serentak",
+  "sukar tidur",
+  "mudah marah",
+  "sakit kepala",
+  "stres berpanjangan",
+  "tekanan kewangan",
+  "menjejaskan minda",
+  "5 perkara",
+  "hutang",
+  "kemurungan",
+  "kebimbangan",
+  "bukan tanda anda lemah",
+  "Senaraikan",
+  "pendapatan",
+  "perbelanjaan",
+  "lebih mudah dirancang",
+  "Bincang",
+  "pasangan",
+  "keluarga",
+  "seorang diri",
+  "kaunseling kewangan percuma",
+  "agensi kerajaan",
+  "pinjaman tidak berlesen",
+  "perjudian",
+  "alkohol",
+  "murung",
+  "putus asa",
+  "lebih 2 minggu",
+  "jumpa doktor",
+  "suami",
+  "lebih tenang",
+  "lebih lena",
+  "dirancang semula",
+  "Kesihatan minda",
+  "penting",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga puluh lapan tahun": "38 tahun",
+  "tiga anak": "3 anak",
+  "dua minggu": "2 minggu",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "coins.mp3",
+    "at": "belanja bertambah",
+    "offset": 0,
+    "volume": 0.55
+   },
+   {
+    "file": "coins.mp3",
+    "at": "hutang kad",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "tick.mp3",
+    "at": "sukar tidur",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "sting.mp3",
+    "at": "stres berpanjangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kajian",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Senaraikan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Bincang",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Dapatkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Elakkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "lebih tenang",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "DUIT SEMPIT, FIKIRAN BERAT?",
+  "headline": [
+   "STRES",
+   "KEWANGAN"
+  ],
+  "highlight": "5 perkara perlu anda tahu",
+  "sub": "Duit boleh dirancang semula",
+  "tags": []
+ }
+}

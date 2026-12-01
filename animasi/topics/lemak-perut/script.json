@@ -1,0 +1,233 @@
+{
+ "id": "lemak-perut",
+ "title": "Lemak Perut: Ukur Pinggang Anda",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[curious] Perut makin buncit selepas musim cuti? Pinggang anda mungkin sedang memberi amaran.\n\n[storytelling] Encik Rosli, empat puluh lima tahun, penyelia kilang. Musim cuti, dia makan besar hampir setiap hari, dan seluarnya makin ketat.\n\n[worried] Semasa saringan kesihatan, lilitan pinggangnya sembilan puluh enam sentimeter, dan gula darahnya mula meningkat.\n\n[serious] Doktor menerangkan... dia mempunyai lemak perut berlebihan, yang meningkatkan risiko diabetes dan penyakit jantung.\n\n[warmly] Lemak perut boleh dikurangkan. Ini lima perkara yang perlu anda tahu.\n\nSatu. Lemak di sekeliling organ dalam perut lebih berbahaya. Ia dikaitkan dengan diabetes, tekanan darah tinggi, dan penyakit jantung.\n\nDua. Ukur pinggang anda. Lelaki, sembilan puluh sentimeter ke atas, dan wanita, lapan puluh sentimeter ke atas, risikonya lebih tinggi.\n\nTiga. Cara mengukur: letak pita di antara rusuk terbawah dan tulang pinggul, selepas menghembus nafas perlahan.\n\nEmpat. Kurangkan gula, minuman manis, dan makanan bergoreng. Isi separuh pinggan dengan sayur.\n\nLima. Bergerak sekurang-kurangnya seratus lima puluh minit seminggu, dan kurangkan masa duduk.\n\n[reassuring] Turun lima hingga sepuluh peratus berat badan pun sudah memberi manfaat kepada kesihatan.\n\n[relieved] Enam bulan kemudian, pinggang Encik Rosli semakin kecil, dan bacaan gula darahnya semakin baik.\n\n[warmly] Bila kali terakhir anda ukur pinggang? Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow 0oeRMhX9zJwwr73bD1Gk, generation KC2oqNIOyTkicK5VZgC2, 85.68 s. Muzik diguna semula; SFX baharu tape.mp3 (WuWNbzzRLCUkNpGaizFD)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "rosli",
+   "marker": "Encik Rosli"
+  },
+  {
+   "id": "saringan",
+   "marker": "Semasa saringan"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor menerangkan"
+  },
+  {
+   "id": "lima",
+   "marker": "Lemak perut boleh"
+  },
+  {
+   "id": "organ",
+   "marker": "Satu Lemak",
+   "n": 1,
+   "label": "Lemak sekeliling organ"
+  },
+  {
+   "id": "ukur",
+   "marker": "Dua Ukur",
+   "n": 2,
+   "label": "Ukur pinggang anda"
+  },
+  {
+   "id": "cara",
+   "marker": "Tiga Cara",
+   "n": 3,
+   "label": "Cara mengukur"
+  },
+  {
+   "id": "makan",
+   "marker": "Empat Kurangkan",
+   "n": 4,
+   "label": "Kurang gula & goreng"
+  },
+  {
+   "id": "gerak",
+   "marker": "Lima Bergerak",
+   "n": 5,
+   "label": "150 minit seminggu"
+  },
+  {
+   "id": "manfaat",
+   "marker": "Turun lima"
+  },
+  {
+   "id": "pulih",
+   "marker": "Enam bulan"
+  },
+  {
+   "id": "penutup",
+   "marker": "Bila kali"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Perut makin buncit",
+  "musim cuti",
+  "Pinggang",
+  "amaran",
+  "Encik Rosli",
+  "45 tahun",
+  "penyelia kilang",
+  "makan besar",
+  "seluarnya makin ketat",
+  "saringan kesihatan",
+  "lilitan pinggangnya",
+  "96 cm",
+  "gula darahnya",
+  "meningkat",
+  "lemak perut berlebihan",
+  "risiko",
+  "diabetes",
+  "penyakit jantung",
+  "boleh dikurangkan",
+  "5 perkara",
+  "organ dalam perut",
+  "lebih berbahaya",
+  "tekanan darah tinggi",
+  "Ukur pinggang",
+  "Lelaki",
+  "90 cm",
+  "wanita",
+  "80 cm",
+  "risikonya lebih tinggi",
+  "Cara mengukur",
+  "pita",
+  "rusuk terbawah",
+  "tulang pinggul",
+  "menghembus nafas",
+  "gula",
+  "minuman manis",
+  "makanan bergoreng",
+  "separuh pinggan",
+  "sayur",
+  "Bergerak",
+  "150 minit seminggu",
+  "masa duduk",
+  "5–10%",
+  "berat badan",
+  "manfaat",
+  "6 bulan",
+  "semakin kecil",
+  "semakin baik",
+  "ukur pinggang",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "empat puluh lima tahun": "45 tahun",
+  "sembilan puluh enam sentimeter": "96 cm",
+  "sembilan puluh sentimeter": "90 cm",
+  "lapan puluh sentimeter": "80 cm",
+  "seratus lima puluh minit": "150 minit",
+  "lima hingga sepuluh peratus": "5–10%",
+  "Enam bulan": "6 bulan",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "tape.mp3",
+    "at": "lilitan pinggangnya",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "beep.mp3",
+    "at": "gula darahnya mula",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "sting.mp3",
+    "at": "lemak perut berlebihan",
+    "offset": 0,
+    "volume": 0.55
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Lemak",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Ukur",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Cara",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Kurangkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Bergerak",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "tape.mp3",
+    "at": "letak pita",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "fry.mp3",
+    "at": "makanan bergoreng",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "chime.mp3",
+    "at": "semakin baik",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "PERUT MAKIN BUNCIT?",
+  "headline": [
+   "LEMAK",
+   "PERUT"
+  ],
+  "highlight": "Ukur pinggang anda",
+  "sub": "Lelaki ≥ 90 cm · Wanita ≥ 80 cm",
+  "tags": []
+ }
+}

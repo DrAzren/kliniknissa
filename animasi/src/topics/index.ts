@@ -149,6 +149,18 @@ import {SCENES as S37} from './anak-melecur/scenes';
 import {Cover as Cover37} from './anak-melecur/Cover';
 import script37 from '../../topics/anak-melecur/script.json';
 import words37 from '../../topics/anak-melecur/words.json';
+import {SCENES as S38} from './lemak-perut/scenes';
+import {Cover as Cover38} from './lemak-perut/Cover';
+import script38 from '../../topics/lemak-perut/script.json';
+import words38 from '../../topics/lemak-perut/words.json';
+import {SCENES as S39} from './stres-kewangan/scenes';
+import {Cover as Cover39} from './stres-kewangan/Cover';
+import script39 from '../../topics/stres-kewangan/script.json';
+import words39 from '../../topics/stres-kewangan/words.json';
+import {SCENES as S40} from './cacar-air/scenes';
+import {Cover as Cover40} from './cacar-air/Cover';
+import script40 from '../../topics/cacar-air/script.json';
+import words40 from '../../topics/cacar-air/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -195,5 +207,8 @@ export const TOPICS: Record<string, Topic> = {
   'hiv-uji-rawat': {script: script35 as ScriptFile, words: words35 as WordsFile, scenes: S35, Cover: Cover35},
   'toxic-positivity': {script: script36 as ScriptFile, words: words36 as WordsFile, scenes: S36, Cover: Cover36},
   'anak-melecur': {script: script37 as ScriptFile, words: words37 as WordsFile, scenes: S37, Cover: Cover37},
+  'lemak-perut': {script: script38 as ScriptFile, words: words38 as WordsFile, scenes: S38, Cover: Cover38},
+  'stres-kewangan': {script: script39 as ScriptFile, words: words39 as WordsFile, scenes: S39, Cover: Cover39},
+  'cacar-air': {script: script40 as ScriptFile, words: words40 as WordsFile, scenes: S40, Cover: Cover40},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };
