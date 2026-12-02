@@ -1,0 +1,29 @@
+# Anak Sembelit: Bila Perlu Risau? — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga tahun" -> "3 tahun", "dua kali" -> "2 kali", "tiga kali" -> "3 kali", "lima minit" -> "5 minit", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Anak menangis setiap kali hendak buang air besar? Mungkin dia sembelit.
+
+[storytelling] Adik Aisyah, tiga tahun. Sejak mula belajar ke tandas, dia sering menahan najis, dan jarang makan sayur.
+
+[worried] Najisnya keras dan besar, hanya dua kali seminggu, dan perutnya selalu sakit.
+
+[serious] Doktor memeriksa, dan sahkan... Aisyah mengalami sembelit, dan dia menahan najis kerana takut sakit.
+
+[warmly] Sembelit kanak-kanak biasa berlaku, dan boleh dirawat. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Tanda sembelit: buang air kurang daripada tiga kali seminggu, najis keras, sakit ketika membuang, atau anak sengaja menahan.
+
+Dua. Beri air yang cukup, serta buah, sayur, dan bijirin penuh setiap hari.
+
+Tiga. Bina rutin tandas. Duduk di tandas lima minit selepas makan, dengan kaki berpijak pada bangku kecil.
+
+Empat. Puji usaha anak. Jangan marah atau memaksa, kerana anak boleh menjadi lebih takut.
+
+Lima. Jika masih sembelit, doktor mungkin memberi ubat pelawas. Teruskan mengikut nasihat, walaupun anak sudah lega.
+
+[reassuring] Jumpa doktor segera jika sembelit sejak bayi, perut sangat kembung dan muntah, ada darah, atau berat badan menurun.
+
+[relieved] Dengan rutin baharu, Aisyah kini buang air dengan selesa, dan tidak lagi takut ke tandas.
+
+[warmly] Perut anak selesa, anak pun ceria. Jangan tunggu. Saya Doktor Azren.

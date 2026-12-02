@@ -1,0 +1,29 @@
+# OCD: Bukan Sekadar Suka Kemas — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua puluh dua tahun" -> "22 tahun", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[curious] "Saya OCD, sebab suka kemas." Sebenarnya, OCD jauh lebih berat daripada itu.
+
+[storytelling] Cik Farah, dua puluh dua tahun, pelajar universiti. Dia sangat takut kuman, dan mencuci tangan berulang kali sehingga kulitnya merekah.
+
+[worried] Sebelum keluar rumah, dia memeriksa pintu dan dapur berkali-kali. Dia sering lewat ke kelas, dan berasa sangat letih.
+
+[serious] Doktor menilai, dan sahkan... Farah mengalami gangguan obsesif kompulsif, atau OCD.
+
+[warmly] OCD boleh dirawat. Ini lima perkara yang perlu anda tahu.
+
+Satu. Obsesi ialah fikiran atau gambaran yang datang berulang kali, tidak diingini, dan menimbulkan kebimbangan.
+
+Dua. Kompulsi ialah perbuatan yang diulang untuk mengurangkan kebimbangan itu, seperti mencuci, memeriksa, atau mengira.
+
+Tiga. OCD bukan sifat suka kemas. Ia memakan masa, dan mengganggu kerja, pelajaran, dan hubungan.
+
+Empat. Rawatan berkesan termasuk terapi tingkah laku kognitif dengan pendedahan dan pencegahan tindak balas, serta ubat jika perlu.
+
+Lima. Keluarga boleh membantu dengan sokongan, bukan dengan terus memberi jaminan atau mengikut ritual.
+
+[reassuring] Jika fikiran dan ritual ini mengganggu hidup anda, jumpa doktor. Anda tidak keseorangan.
+
+[relieved] Selepas beberapa bulan terapi, Farah kini lebih tenang, dan kembali fokus pada pelajarannya.
+
+[warmly] OCD bukan gurauan. Kenali, dan dapatkan bantuan. Saya Doktor Azren.
