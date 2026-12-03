@@ -1,4 +1,4 @@
-# Storyboard — "Anak Sembelit: Bila Perlu Risau?" (80.40 s, 1080×1920, 30 fps)
+# Storyboard — "Anak Sembelit: Bila Perlu Risau?" (80.94 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `sembelit-anak`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Adik Aisyah** (3 tahun, reben kuning) dan **ibunya** (tudung oren). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `sembelit-anak`), gaya Violet Flat, ava
 | 9 | 56.18–63.26 | ubat | Botol ubat. Kad: Masih sembelit? · Doktor beri ubat pelawas · Teruskan walaupun sudah lega. | whoosh, pop | #5 Ubat pelawas |
 | 10 | 63.26–70.29 | bahaya | Grid merah: Sembelit sejak bayi · Perut kembung & muntah · Ada darah · Berat badan menurun. | whoosh | — |
 | 11 | 70.29–75.72 | pulih | "Rutin baharu", "Buang air dengan selesa", "Tak takut lagi ke tandas", ibu & Aisyah, konfeti. | whoosh, flush | — |
-| 12 | 75.72–80.40 | penutup | "Perut anak selesa…", "…anak pun ceria", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh, chime | — |
+| 12 | 75.72–80.94 | penutup | "Perut anak selesa…", "…anak pun ceria", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh, chime | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (80.40 s, generation `1bG2CbVKShkSZVgIvT4M`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `aR76fPoI4RRQ6dAbwmwn`.

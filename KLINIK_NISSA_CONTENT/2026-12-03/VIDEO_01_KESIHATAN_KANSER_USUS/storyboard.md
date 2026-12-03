@@ -1,4 +1,4 @@
-# Storyboard — "Kanser Usus: Saringan Mudah Mulai 50" (83.92 s, 1080×1920, 30 fps)
+# Storyboard — "Kanser Usus: Saringan Mudah Mulai 50" (84.48 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `kanser-usus`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Encik Kamal** (55 tahun, pemandu teksi, rambut kelabu, bermisai, baju oren). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `kanser-usus`), gaya Violet Flat, avata
 | 9 | 60.86–69.33 | risiko | Grid: Sayur & bijirin penuh · Kurang daging merah & proses (dipangkah) · Aktif bergerak · Berhenti merokok. | whoosh, pop | #5 Kurangkan risiko |
 | 10 | 69.33–73.41 | awal | "Dikesan awal…", "…rawatan lebih berkesan". | whoosh | — |
 | 11 | 73.41–78.60 | pulih | "Pemeriksaan susulan", "Ajak rakan buat saringan", Kamal melambai, konfeti. | whoosh, chime | — |
-| 12 | 78.60–83.92 | penutup | "Umur 50 ke atas?", "Tanya doktor tentang saringan", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 78.60–84.48 | penutup | "Umur 50 ke atas?", "Tanya doktor tentang saringan", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (83.92 s, generation `mmw6GD3gcysIAI4NCYfy`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `aR76fPoI4RRQ6dAbwmwn`.

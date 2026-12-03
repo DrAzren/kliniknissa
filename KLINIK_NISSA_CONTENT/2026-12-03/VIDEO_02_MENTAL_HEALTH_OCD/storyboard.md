@@ -1,4 +1,4 @@
-# Storyboard — "OCD: Bukan Sekadar Suka Kemas" (85.84 s, 1080×1920, 30 fps)
+# Storyboard — "OCD: Bukan Sekadar Suka Kemas" (86.40 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `ocd`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Cik Farah** (22 tahun, pelajar universiti, tudung ungu) dan **kawannya** (tudung merah jambu). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `ocd`), gaya Violet Flat, avatar `dr-az
 | 9 | 63.02–69.34 | keluarga | Pelukan. Kad: Beri sokongan · Bukan terus beri jaminan (dipangkah) · Jangan ikut ritual (dipangkah). | whoosh, pop | #5 Peranan keluarga |
 | 10 | 69.34–75.18 | doktor | Hospital. Kad: Fikiran & ritual… · …mengganggu hidup · Jumpa doktor · Anda tidak keseorangan. | whoosh | — |
 | 11 | 75.18–80.53 | pulih | "Beberapa bulan terapi", "Lebih tenang", "Kembali fokus belajar", Farah tersenyum, konfeti. | whoosh, chime | — |
-| 12 | 80.53–85.84 | penutup | "OCD bukan gurauan", "Kenali & dapatkan bantuan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 80.53–86.40 | penutup | "OCD bukan gurauan", "Kenali & dapatkan bantuan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (85.84 s, generation `GAbzpsrKjAlggdILTIPg`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `aR76fPoI4RRQ6dAbwmwn`.
