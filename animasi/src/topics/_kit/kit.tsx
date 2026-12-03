@@ -143,7 +143,8 @@ export type KIconName =
   | 'cane' | 'grabbar' | 'mat' | 'slipper' | 'dumbbell' | 'tv' | 'book' | 'music'
   | 'liver' | 'bloodbag' | 'razor' | 'handshake' | 'raincloud' | 'flood' | 'tooth' | 'toothbrush' | 'candy'
   | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'smilemask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth'
-  | 'tapemeasure' | 'belly' | 'plate' | 'wallet' | 'coins' | 'card' | 'dice' | 'lotion' | 'clipper' | 'pregnant';
+  | 'tapemeasure' | 'belly' | 'plate' | 'wallet' | 'coins' | 'card' | 'dice' | 'lotion' | 'clipper' | 'pregnant'
+  | 'colon' | 'sausage' | 'stooltube' | 'handwash' | 'door' | 'repeat' | 'toilet' | 'footstool' | 'fruit' | 'star';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1582,6 +1583,106 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
             <path d="M 72 70 q 8 -8 14 0 q -6 8 -14 0" fill="#fff" opacity={0.6 + 0.4 * Math.abs(Math.sin(f / 6))} />
           </g>
         );
+      case 'colon': {
+        // usus besar; text='polyp' menunjukkan polip
+        const polyp = text === 'polyp';
+        return (
+          <g>
+            <path d="M 24 104 L 24 30 Q 24 16 38 16 L 82 16 Q 96 16 96 30 L 96 92 Q 96 104 84 104 L 64 104" fill="none" stroke="#F29CBC" strokeWidth={18} strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M 24 104 L 24 30 Q 24 16 38 16 L 82 16 Q 96 16 96 30 L 96 92 Q 96 104 84 104 L 64 104" fill="none" stroke="#E07A9A" strokeWidth={4} strokeDasharray="4 10" />
+            {polyp ? <circle cx={96} cy={56} r={9} fill="#B8324B" stroke={w} strokeWidth={2} /> : null}
+            {polyp ? <path d="M 108 44 l 8 -6 M 110 58 l 10 0" stroke={y} strokeWidth={4} strokeLinecap="round" opacity={0.5 + 0.5 * Math.abs(Math.sin(f / 4))} /> : null}
+          </g>
+        );
+      }
+      case 'sausage':
+        return (
+          <g>
+            <path d="M 18 70 Q 10 40 40 34 L 84 30 Q 110 30 104 58 Q 100 80 74 82 L 36 86 Q 22 86 18 70 Z" fill="#C0533F" />
+            <path d="M 34 46 L 80 42" stroke="#E07A5F" strokeWidth={5} strokeLinecap="round" />
+            <circle cx={14} cy={74} r={5} fill="#8A3A2A" /><circle cx={108} cy={52} r={5} fill="#8A3A2A" />
+            <rect x={44} y={58} width={8} height={8} rx={2} fill="#F2C9A6" /><rect x={66} y={54} width={8} height={8} rx={2} fill="#F2C9A6" />
+          </g>
+        );
+      case 'stooltube':
+        return (
+          <g>
+            <rect x={44} y={20} width={32} height={84} rx={14} fill="#E7EEF8" stroke={w} strokeWidth={3} />
+            <rect x={40} y={8} width={40} height={18} rx={6} fill="#4CB872" />
+            <rect x={48} y={52} width={24} height={26} rx={4} fill={w} />
+            <path d="M 52 60 L 68 60 M 52 68 L 64 68" stroke={C.navy} strokeWidth={3} />
+            {text === 'pos' ? <circle cx={60} cy={92} r={6} fill="#D9485F" /> : null}
+          </g>
+        );
+      case 'handwash': {
+        const rub = Math.sin(f / 3) * 5;
+        return (
+          <g>
+            <path d={`M ${20 + rub} 96 L ${20 + rub} 54 Q ${20 + rub} 40 34 40 L 58 40 L 58 96 Z`} fill={SKIN} />
+            <path d={`M ${100 - rub} 96 L ${100 - rub} 54 Q ${100 - rub} 40 86 40 L 62 40 L 62 96 Z`} fill="#E5B48F" />
+            {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={30 + i * 16} cy={30 - ((f * 2 + i * 9) % 24)} r={6 + (i % 2) * 2} fill="#DFF3FF" stroke={w} strokeWidth={2} opacity={0.85} />)}
+          </g>
+        );
+      }
+      case 'door':
+        return (
+          <g>
+            <rect x={26} y={8} width={68} height={108} rx={6} fill="#9A6A44" />
+            <rect x={34} y={18} width={52} height={36} rx={4} fill="#B07C52" />
+            <rect x={34} y={62} width={52} height={44} rx={4} fill="#B07C52" />
+            <g transform={`rotate(${8 * Math.sin(f / 2)} 80 64)`}>
+              <rect x={74} y={58} width={22} height={8} rx={4} fill={y} />
+            </g>
+            <rect x={74} y={70} width={10} height={14} rx={3} fill="#8A96B8" />
+          </g>
+        );
+      case 'repeat':
+        return (
+          <g transform={`rotate(${(f * 4) % 360} 60 60)`}>
+            <path d="M 60 18 A 42 42 0 1 1 22 44" fill="none" stroke={y} strokeWidth={12} strokeLinecap="round" />
+            <path d="M 8 30 L 22 50 L 40 34 Z" fill={y} />
+          </g>
+        );
+      case 'toilet':
+        return (
+          <g>
+            <rect x={70} y={10} width={36} height={50} rx={6} fill={w} />
+            <rect x={78} y={18} width={20} height={6} rx={3} fill="#B8C3D6" />
+            <ellipse cx={58} cy={66} rx={44} ry={14} fill={w} stroke="#DDE3F0" strokeWidth={3} />
+            <ellipse cx={58} cy={66} rx={32} ry={8} fill="#BFE3F7" />
+            <path d="M 26 72 Q 30 100 46 106 L 70 106 Q 86 100 90 72 Z" fill={w} />
+            <rect x={40} y={104} width={36} height={10} rx={4} fill="#DDE3F0" />
+          </g>
+        );
+      case 'footstool':
+        return (
+          <g>
+            <rect x={14} y={50} width={92} height={20} rx={8} fill="#4FA3FF" />
+            <rect x={22} y={70} width={14} height={36} rx={4} fill="#3A7FD0" />
+            <rect x={84} y={70} width={14} height={36} rx={4} fill="#3A7FD0" />
+            <path d="M 40 50 Q 44 26 56 22 L 70 24 Q 76 30 70 36 L 60 36 L 60 50 Z" fill={SKIN} />
+          </g>
+        );
+      case 'fruit':
+        return (
+          <g>
+            <circle cx={42} cy={70} r={30} fill="#E0314B" />
+            <path d="M 42 40 Q 46 28 54 24" stroke="#6B4A2E" strokeWidth={5} fill="none" strokeLinecap="round" />
+            <path d="M 46 32 Q 60 22 66 34 Q 54 38 46 32 Z" fill="#4CB872" />
+            <path d="M 70 92 Q 106 86 112 50 Q 116 46 112 42 Q 104 74 70 84 Z" fill={y} stroke="#D9AA2A" strokeWidth={3} />
+            <circle cx={32} cy={60} r={6} fill="#fff" opacity={0.35} />
+          </g>
+        );
+      case 'star': {
+        const s = 1 + 0.08 * Math.sin(f / 4);
+        return (
+          <g transform={`translate(60 60) scale(${s}) translate(-60 -60)`}>
+            <path d="M 60 8 L 74 44 L 112 46 L 82 70 L 92 108 L 60 86 L 28 108 L 38 70 L 8 46 L 46 44 Z" fill={y} stroke="#D9AA2A" strokeWidth={3} strokeLinejoin="round" />
+            <circle cx={52} cy={56} r={4} fill={C.navy} /><circle cx={68} cy={56} r={4} fill={C.navy} />
+            <path d="M 52 68 Q 60 76 68 68" stroke={C.navy} strokeWidth={4} fill="none" strokeLinecap="round" />
+          </g>
+        );
+      }
       case 'lungs':
         return (
           <g>

@@ -1,0 +1,209 @@
+{
+ "id": "sembelit-anak",
+ "title": "Anak Sembelit: Bila Perlu Risau?",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Anak menangis setiap kali hendak buang air besar? Mungkin dia sembelit.\n\n[storytelling] Adik Aisyah, tiga tahun. Sejak mula belajar ke tandas, dia sering menahan najis, dan jarang makan sayur.\n\n[worried] Najisnya keras dan besar, hanya dua kali seminggu, dan perutnya selalu sakit.\n\n[serious] Doktor memeriksa, dan sahkan... Aisyah mengalami sembelit, dan dia menahan najis kerana takut sakit.\n\n[warmly] Sembelit kanak-kanak biasa berlaku, dan boleh dirawat. Ini lima perkara yang ibu bapa perlu tahu.\n\nSatu. Tanda sembelit: buang air kurang daripada tiga kali seminggu, najis keras, sakit ketika membuang, atau anak sengaja menahan.\n\nDua. Beri air yang cukup, serta buah, sayur, dan bijirin penuh setiap hari.\n\nTiga. Bina rutin tandas. Duduk di tandas lima minit selepas makan, dengan kaki berpijak pada bangku kecil.\n\nEmpat. Puji usaha anak. Jangan marah atau memaksa, kerana anak boleh menjadi lebih takut.\n\nLima. Jika masih sembelit, doktor mungkin memberi ubat pelawas. Teruskan mengikut nasihat, walaupun anak sudah lega.\n\n[reassuring] Jumpa doktor segera jika sembelit sejak bayi, perut sangat kembung dan muntah, ada darah, atau berat badan menurun.\n\n[relieved] Dengan rutin baharu, Aisyah kini buang air dengan selesa, dan tidak lagi takut ke tandas.\n\n[warmly] Perut anak selesa, anak pun ceria. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow aR76fPoI4RRQ6dAbwmwn, generation 1bG2CbVKShkSZVgIvT4M, 80.40 s; suara diseimbangkan secara tempatan (loudnorm, tiada penjanaan semula). Muzik diguna semula; SFX baharu flush.mp3 (hFo9J5JcXZLeYinXceWs)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "aisyah",
+   "marker": "Adik Aisyah"
+  },
+  {
+   "id": "keras",
+   "marker": "Najisnya keras"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Sembelit kanak-kanak"
+  },
+  {
+   "id": "tanda",
+   "marker": "Satu Tanda",
+   "n": 1,
+   "label": "Tanda sembelit"
+  },
+  {
+   "id": "diet",
+   "marker": "Dua Beri",
+   "n": 2,
+   "label": "Air, buah & sayur"
+  },
+  {
+   "id": "rutin",
+   "marker": "Tiga Bina",
+   "n": 3,
+   "label": "Rutin tandas"
+  },
+  {
+   "id": "puji",
+   "marker": "Empat Puji",
+   "n": 4,
+   "label": "Puji, jangan paksa"
+  },
+  {
+   "id": "ubat",
+   "marker": "Lima Jika",
+   "n": 5,
+   "label": "Ubat pelawas"
+  },
+  {
+   "id": "bahaya",
+   "marker": "Jumpa doktor segera"
+  },
+  {
+   "id": "pulih",
+   "marker": "Dengan rutin"
+  },
+  {
+   "id": "penutup",
+   "marker": "Perut anak"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "menangis",
+  "buang air besar",
+  "sembelit",
+  "Adik Aisyah",
+  "3 tahun",
+  "belajar ke tandas",
+  "menahan najis",
+  "jarang makan sayur",
+  "keras dan besar",
+  "2 kali seminggu",
+  "perutnya selalu sakit",
+  "takut sakit",
+  "biasa berlaku",
+  "boleh dirawat",
+  "5 perkara",
+  "ibu bapa",
+  "Tanda sembelit",
+  "kurang daripada 3 kali seminggu",
+  "najis keras",
+  "sakit ketika membuang",
+  "sengaja menahan",
+  "air yang cukup",
+  "buah",
+  "sayur",
+  "bijirin penuh",
+  "rutin tandas",
+  "5 minit selepas makan",
+  "bangku kecil",
+  "Puji usaha anak",
+  "Jangan marah",
+  "memaksa",
+  "lebih takut",
+  "ubat pelawas",
+  "Teruskan",
+  "sudah lega",
+  "Jumpa doktor segera",
+  "sejak bayi",
+  "kembung",
+  "muntah",
+  "darah",
+  "berat badan menurun",
+  "rutin baharu",
+  "selesa",
+  "tidak lagi takut",
+  "Perut anak selesa",
+  "ceria",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga tahun": "3 tahun",
+  "dua kali": "2 kali",
+  "tiga kali": "3 kali",
+  "lima minit": "5 minit",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "sting.mp3",
+    "at": "perutnya selalu",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Tanda",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Beri",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Bina",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Puji",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Jika",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "flush.mp3",
+    "at": "dengan selesa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "anak pun ceria",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ANAK TAKUT BUANG AIR?",
+  "headline": [
+   "ANAK",
+   "SEMBELIT"
+  ],
+  "highlight": "5 perkara ibu bapa perlu tahu",
+  "sub": "Bila perlu jumpa doktor?",
+  "tags": []
+ }
+}

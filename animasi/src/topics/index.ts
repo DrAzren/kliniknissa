@@ -161,6 +161,18 @@ import {SCENES as S40} from './cacar-air/scenes';
 import {Cover as Cover40} from './cacar-air/Cover';
 import script40 from '../../topics/cacar-air/script.json';
 import words40 from '../../topics/cacar-air/words.json';
+import {SCENES as S41} from './kanser-usus/scenes';
+import {Cover as Cover41} from './kanser-usus/Cover';
+import script41 from '../../topics/kanser-usus/script.json';
+import words41 from '../../topics/kanser-usus/words.json';
+import {SCENES as S42} from './ocd/scenes';
+import {Cover as Cover42} from './ocd/Cover';
+import script42 from '../../topics/ocd/script.json';
+import words42 from '../../topics/ocd/words.json';
+import {SCENES as S43} from './sembelit-anak/scenes';
+import {Cover as Cover43} from './sembelit-anak/Cover';
+import script43 from '../../topics/sembelit-anak/script.json';
+import words43 from '../../topics/sembelit-anak/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -210,5 +222,8 @@ export const TOPICS: Record<string, Topic> = {
   'lemak-perut': {script: script38 as ScriptFile, words: words38 as WordsFile, scenes: S38, Cover: Cover38},
   'stres-kewangan': {script: script39 as ScriptFile, words: words39 as WordsFile, scenes: S39, Cover: Cover39},
   'cacar-air': {script: script40 as ScriptFile, words: words40 as WordsFile, scenes: S40, Cover: Cover40},
+  'kanser-usus': {script: script41 as ScriptFile, words: words41 as WordsFile, scenes: S41, Cover: Cover41},
+  'ocd': {script: script42 as ScriptFile, words: words42 as WordsFile, scenes: S42, Cover: Cover42},
+  'sembelit-anak': {script: script43 as ScriptFile, words: words43 as WordsFile, scenes: S43, Cover: Cover43},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };

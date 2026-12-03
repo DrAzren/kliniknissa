@@ -1,0 +1,209 @@
+{
+ "id": "kanser-usus",
+ "title": "Kanser Usus: Saringan Mudah Mulai 50",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[serious] Kanser usus sering tidak bergejala pada peringkat awal. Tapi ia boleh dikesan lebih awal dengan ujian yang mudah.\n\n[storytelling] Encik Kamal, lima puluh lima tahun, pemandu teksi. Dia rasa sihat, cuma kadang-kadang perutnya kembung.\n\n[worried] Di klinik kesihatan, dia diberi kit ujian najis. Keputusannya positif, ada darah tersembunyi.\n\n[serious] Kolonoskopi dibuat, dan doktor menemui... polip pada usus besarnya, lalu membuangnya sebelum ia menjadi kanser.\n\n[warmly] Saringan boleh menyelamatkan nyawa. Ini lima perkara yang perlu anda tahu.\n\nSatu. Kanser usus antara kanser paling kerap di Malaysia, dan ramai pesakit dikesan pada peringkat lewat.\n\nDua. Kenali tanda amaran: darah dalam najis, tabiat buang air yang berubah, berat badan turun, atau mudah letih.\n\nTiga. Jika berumur lima puluh hingga tujuh puluh lima tahun, buat ujian saringan najis secara berkala, walaupun tiada simptom.\n\nEmpat. Jika ujian positif, atau ada ahli keluarga yang menghidap kanser usus, doktor mungkin mencadangkan kolonoskopi.\n\nLima. Kurangkan risiko: lebih sayur dan bijirin penuh, kurangkan daging merah dan daging proses, aktif bergerak, dan berhenti merokok.\n\n[reassuring] Jika dikesan awal, kanser usus boleh dirawat dengan lebih berkesan.\n\n[relieved] Kini, Encik Kamal menjalani pemeriksaan susulan, dan mengajak rakan-rakannya membuat saringan.\n\n[warmly] Umur lima puluh ke atas? Tanya doktor tentang saringan. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow aR76fPoI4RRQ6dAbwmwn, generation mmw6GD3gcysIAI4NCYfy, 83.92 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "kamal",
+   "marker": "Encik Kamal"
+  },
+  {
+   "id": "ujian",
+   "marker": "Di klinik"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Kolonoskopi dibuat"
+  },
+  {
+   "id": "lima",
+   "marker": "Saringan boleh"
+  },
+  {
+   "id": "kerap",
+   "marker": "Satu Kanser",
+   "n": 1,
+   "label": "Antara paling kerap"
+  },
+  {
+   "id": "tanda",
+   "marker": "Dua Kenali",
+   "n": 2,
+   "label": "Tanda amaran"
+  },
+  {
+   "id": "saring",
+   "marker": "Tiga Jika",
+   "n": 3,
+   "label": "Saringan 50–75 tahun"
+  },
+  {
+   "id": "kolono",
+   "marker": "Empat Jika",
+   "n": 4,
+   "label": "Bila perlu kolonoskopi"
+  },
+  {
+   "id": "risiko",
+   "marker": "Lima Kurangkan",
+   "n": 5,
+   "label": "Kurangkan risiko"
+  },
+  {
+   "id": "awal",
+   "marker": "Jika dikesan"
+  },
+  {
+   "id": "pulih",
+   "marker": "Kini Encik"
+  },
+  {
+   "id": "penutup",
+   "marker": "Umur lima"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Kanser usus",
+  "tidak bergejala",
+  "peringkat awal",
+  "dikesan lebih awal",
+  "ujian yang mudah",
+  "Encik Kamal",
+  "55 tahun",
+  "pemandu teksi",
+  "rasa sihat",
+  "kembung",
+  "klinik kesihatan",
+  "kit ujian najis",
+  "positif",
+  "darah tersembunyi",
+  "Kolonoskopi",
+  "polip",
+  "usus besarnya",
+  "membuangnya",
+  "sebelum ia menjadi kanser",
+  "Saringan",
+  "menyelamatkan nyawa",
+  "5 perkara",
+  "paling kerap di Malaysia",
+  "peringkat lewat",
+  "tanda amaran",
+  "darah dalam najis",
+  "tabiat buang air",
+  "berat badan turun",
+  "mudah letih",
+  "50–75 tahun",
+  "ujian saringan najis",
+  "secara berkala",
+  "tiada simptom",
+  "ahli keluarga",
+  "kolonoskopi",
+  "sayur",
+  "bijirin penuh",
+  "daging merah",
+  "daging proses",
+  "aktif bergerak",
+  "berhenti merokok",
+  "dikesan awal",
+  "lebih berkesan",
+  "pemeriksaan susulan",
+  "rakan-rakannya",
+  "50 ke atas",
+  "Tanya doktor",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "lima puluh lima tahun": "55 tahun",
+  "lima puluh hingga tujuh puluh lima tahun": "50–75 tahun",
+  "lima puluh": "50",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "beep.mp3",
+    "at": "kit ujian",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "sting.mp3",
+    "at": "darah tersembunyi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kanser",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Kenali",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jika",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jika",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Kurangkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "membuat saringan",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "SIHAT TAPI BELUM DISARING?",
+  "headline": [
+   "KANSER",
+   "USUS"
+  ],
+  "highlight": "Saringan mudah mulai 50",
+  "sub": "Ujian najis boleh selamatkan nyawa",
+  "tags": []
+ }
+}

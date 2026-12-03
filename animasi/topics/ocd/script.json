@@ -1,0 +1,221 @@
+{
+ "id": "ocd",
+ "title": "OCD: Bukan Sekadar Suka Kemas",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[curious] \"Saya OCD, sebab suka kemas.\" Sebenarnya, OCD jauh lebih berat daripada itu.\n\n[storytelling] Cik Farah, dua puluh dua tahun, pelajar universiti. Dia sangat takut kuman, dan mencuci tangan berulang kali sehingga kulitnya merekah.\n\n[worried] Sebelum keluar rumah, dia memeriksa pintu dan dapur berkali-kali. Dia sering lewat ke kelas, dan berasa sangat letih.\n\n[serious] Doktor menilai, dan sahkan... Farah mengalami gangguan obsesif kompulsif, atau OCD.\n\n[warmly] OCD boleh dirawat. Ini lima perkara yang perlu anda tahu.\n\nSatu. Obsesi ialah fikiran atau gambaran yang datang berulang kali, tidak diingini, dan menimbulkan kebimbangan.\n\nDua. Kompulsi ialah perbuatan yang diulang untuk mengurangkan kebimbangan itu, seperti mencuci, memeriksa, atau mengira.\n\nTiga. OCD bukan sifat suka kemas. Ia memakan masa, dan mengganggu kerja, pelajaran, dan hubungan.\n\nEmpat. Rawatan berkesan termasuk terapi tingkah laku kognitif dengan pendedahan dan pencegahan tindak balas, serta ubat jika perlu.\n\nLima. Keluarga boleh membantu dengan sokongan, bukan dengan terus memberi jaminan atau mengikut ritual.\n\n[reassuring] Jika fikiran dan ritual ini mengganggu hidup anda, jumpa doktor. Anda tidak keseorangan.\n\n[relieved] Selepas beberapa bulan terapi, Farah kini lebih tenang, dan kembali fokus pada pelajarannya.\n\n[warmly] OCD bukan gurauan. Kenali, dan dapatkan bantuan. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow aR76fPoI4RRQ6dAbwmwn, generation GAbzpsrKjAlggdILTIPg, 85.84 s; suara diseimbangkan secara tempatan (loudnorm, tiada penjanaan semula). Muzik diguna semula; SFX baharu lock.mp3 (sjC17RZDh60ti1sCfJ8m)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "farah",
+   "marker": "Cik Farah"
+  },
+  {
+   "id": "periksa",
+   "marker": "Sebelum keluar"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor menilai"
+  },
+  {
+   "id": "lima",
+   "marker": "OCD boleh"
+  },
+  {
+   "id": "obsesi",
+   "marker": "Satu Obsesi",
+   "n": 1,
+   "label": "Apa itu obsesi"
+  },
+  {
+   "id": "kompulsi",
+   "marker": "Dua Kompulsi",
+   "n": 2,
+   "label": "Apa itu kompulsi"
+  },
+  {
+   "id": "bukan",
+   "marker": "Tiga OCD",
+   "n": 3,
+   "label": "Bukan suka kemas"
+  },
+  {
+   "id": "rawatan",
+   "marker": "Empat Rawatan",
+   "n": 4,
+   "label": "Rawatan berkesan"
+  },
+  {
+   "id": "keluarga",
+   "marker": "Lima Keluarga",
+   "n": 5,
+   "label": "Peranan keluarga"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jika fikiran"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas beberapa"
+  },
+  {
+   "id": "penutup",
+   "marker": "OCD bukan gurauan"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Saya OCD",
+  "suka kemas",
+  "jauh lebih berat",
+  "Cik Farah",
+  "22 tahun",
+  "pelajar universiti",
+  "takut kuman",
+  "mencuci tangan",
+  "berulang kali",
+  "kulitnya merekah",
+  "memeriksa pintu",
+  "dapur",
+  "berkali-kali",
+  "lewat ke kelas",
+  "sangat letih",
+  "gangguan obsesif kompulsif",
+  "OCD",
+  "boleh dirawat",
+  "5 perkara",
+  "Obsesi",
+  "fikiran",
+  "gambaran",
+  "tidak diingini",
+  "kebimbangan",
+  "Kompulsi",
+  "perbuatan yang diulang",
+  "mencuci",
+  "memeriksa",
+  "mengira",
+  "bukan sifat suka kemas",
+  "memakan masa",
+  "kerja",
+  "pelajaran",
+  "hubungan",
+  "terapi tingkah laku kognitif",
+  "pendedahan",
+  "pencegahan tindak balas",
+  "ubat",
+  "Keluarga",
+  "sokongan",
+  "memberi jaminan",
+  "ritual",
+  "mengganggu hidup",
+  "jumpa doktor",
+  "tidak keseorangan",
+  "terapi",
+  "lebih tenang",
+  "fokus",
+  "bukan gurauan",
+  "dapatkan bantuan",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "dua puluh dua tahun": "22 tahun",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "tap.mp3",
+    "at": "mencuci tangan",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "lock.mp3",
+    "at": "memeriksa pintu",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "tick.mp3",
+    "at": "lewat ke",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "sting.mp3",
+    "at": "obsesif kompulsif",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Obsesi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Kompulsi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga OCD",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Rawatan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Keluarga",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "lebih tenang",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "\"SAYA OCD, SUKA KEMAS\"?",
+  "headline": [
+   "OCD",
+   "BUKAN GURAUAN"
+  ],
+  "highlight": "Bukan sekadar suka kemas",
+  "sub": "OCD boleh dirawat",
+  "tags": []
+ }
+}
