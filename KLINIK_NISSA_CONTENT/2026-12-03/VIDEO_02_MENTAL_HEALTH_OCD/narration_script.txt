@@ -1,4 +1,4 @@
-# OCD: Bukan Sekadar Suka Kemas — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# OCD: Bukan Sekadar Suka Kemas — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 85.84 s, generation GAbzpsrKjAlggdILTIPg)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua puluh dua tahun" -> "22 tahun", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

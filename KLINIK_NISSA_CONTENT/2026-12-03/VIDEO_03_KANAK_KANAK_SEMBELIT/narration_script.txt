@@ -1,4 +1,4 @@
-# Anak Sembelit: Bila Perlu Risau? — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Anak Sembelit: Bila Perlu Risau? — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 80.40 s, generation 1bG2CbVKShkSZVgIvT4M)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga tahun" -> "3 tahun", "dua kali" -> "2 kali", "tiga kali" -> "3 kali", "lima minit" -> "5 minit", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

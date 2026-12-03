@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-12-03_VIDEO_03_KANAK_KANAK_SEMBELIT_sembelit-anak",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Anak sembelit: bila perlu risau?",
+  "elevenlabs": {
+    "flow_id": "aR76fPoI4RRQ6dAbwmwn",
+    "tts_generation_id": "1bG2CbVKShkSZVgIvT4M",
+    "tts_credits": 1349.87,
+    "tts_duration_s": 80.4,
+    "sfx": {
+      "file": "sfx_flush.mp3 (pam tandas, 2 s, eleven_text_to_sound_v2); sting, pop, chime diguna semula",
+      "generation_id": "hFo9J5JcXZLeYinXceWs",
+      "credits": 6.67
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending. Voice leveled locally with ffmpeg loudnorm (-16.1 -> -14.5 LUFS; no regeneration, 0 credits)."
+}

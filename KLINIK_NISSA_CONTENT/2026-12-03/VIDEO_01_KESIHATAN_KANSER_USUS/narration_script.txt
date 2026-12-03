@@ -1,4 +1,4 @@
-# Kanser Usus: Saringan Mudah Mulai 50 — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Kanser Usus: Saringan Mudah Mulai 50 — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 83.92 s, generation mmw6GD3gcysIAI4NCYfy)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "lima puluh lima tahun" -> "55 tahun", "lima puluh hingga tujuh puluh lima tahun" -> "50–75 tahun", "lima puluh" -> "50", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 
