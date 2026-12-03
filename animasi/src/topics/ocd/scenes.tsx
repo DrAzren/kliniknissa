@@ -31,7 +31,7 @@ export const Intro: React.FC<SceneProps> = (p) => {
     <Camera dur={p.dur} to={1.08} panY={-20}>
       <NightSky seed={521} glow={C.labelPink} />
       <Glow x={540} y={1050} r={460} color={C.labelPink} opacity={0.2} />
-      <Pop at={0.05} style={{left: 440, top: 860}}><Bubble tail="left" size={44}>"Saya OCD, suka kemas!"</Bubble></Pop>
+      <Pop at={0.05} style={{left: 300, top: 860}}><Bubble tail="left" size={40}>"Saya OCD, suka kemas!"</Bubble></Pop>
       <Who preset={KAWAN} x={60} y={1040} w={400} mood="happy" pose="point" seed={112} />
       <Pop at={aBerat} style={{left: 0, width: 1080, top: 600, display: 'flex', justifyContent: 'center'}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 16}}>
@@ -149,7 +149,7 @@ export const Kompulsi: React.FC<SceneProps> = (p) => {
       glow={RED}
       grid
       items={[
-        {a: at(p, 'perbuatan', 1.7), icon: <KIcon name="repeat" size={90} f={f} />, text: 'Perbuatan diulang untuk kurangkan bimbang', bg: RED, size: 18},
+        {a: at(p, 'perbuatan', 1.7), icon: <KIcon name="repeat" size={90} f={f} />, text: 'Diulang untuk kurang bimbang', bg: RED, size: 22},
         {a: at(p, 'mencuci', 5.1), icon: <KIcon name="handwash" size={90} f={f} />, text: 'Mencuci', size: 30},
         {a: at(p, 'memeriksa', 6.0), icon: <KIcon name="door" size={90} f={f} />, text: 'Memeriksa', bg: RED, size: 28},
         {a: at(p, 'mengira', 7.0), icon: <KIcon name="checklist" size={90} />, text: 'Mengira', size: 30},
