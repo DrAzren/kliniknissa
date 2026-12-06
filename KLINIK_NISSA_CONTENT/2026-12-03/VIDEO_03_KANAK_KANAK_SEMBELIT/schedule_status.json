@@ -1,13 +1,30 @@
 {
   "video_id": "2026-12-03_VIDEO_03_KANAK_KANAK_SEMBELIT_sembelit-anak",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+    "publishing_instruction": "User instructed (2026-12-06 ~19:50: 'cari waktu terbaik esok dan jadualkan hari ini') to schedule on Metricool for 7 Dec at the best times; AI-generated label OFF, commercial content OFF (made-for-kids applies only to YouTube, which this brand does not have)"
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "metricool_post_id": 456311734,
+      "uuid": "-1443158344706276754",
+      "publication": "2026-12-07 12:20 Asia/Kuala_Lumpur",
+      "networks": {
+        "facebook": "REEL / PENDING",
+        "instagram": "REEL, showReelOnFeed, isAiGenerated=false / PENDING",
+        "tiktok": "PUBLIC, isAigc=false, commercial (own brand / third party) = false, autoAddMusic=false, title 'Anak sembelit: bila perlu risau?' / PENDING"
+      },
+      "autoPublish": true,
+      "caption_file": "caption_instagram.txt",
+      "source_media": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JY4YdIKVikfVoQnvogqPkiBhNk/2276e443-6bba-40bf-8179-a80a4aa87de8.mp4",
+      "media": "https://static.metricool.com/planner/202612/7840561-file-7240628128063374963.mp4",
+      "thumbnail": "https://static.metricool.com/planner/202612/7840561-file-10739844223765012715.jpeg",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7840561&openWithPostUuid=-1443158344706276754"
+    }
+  ],
   "suggested_tiktok_title": "Anak sembelit: bila perlu risau?",
   "elevenlabs": {
     "flow_id": "aR76fPoI4RRQ6dAbwmwn",

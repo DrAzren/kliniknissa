@@ -1,13 +1,30 @@
 {
   "video_id": "2026-12-03_VIDEO_02_MENTAL_HEALTH_OCD_ocd",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF)."
+    "publishing_instruction": "User instructed (2026-12-06 ~19:50: 'cari waktu terbaik esok dan jadualkan hari ini') to schedule on Metricool for 7 Dec at the best times; AI-generated label OFF, commercial content OFF (made-for-kids applies only to YouTube, which this brand does not have)"
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "metricool_post_id": 456311995,
+      "uuid": "7991939686071879866",
+      "publication": "2026-12-07 18:10 Asia/Kuala_Lumpur",
+      "networks": {
+        "facebook": "REEL / PENDING",
+        "instagram": "REEL, showReelOnFeed, isAiGenerated=false / PENDING",
+        "tiktok": "PUBLIC, isAigc=false, commercial (own brand / third party) = false, autoAddMusic=false, title 'OCD: bukan sekadar suka kemas' / PENDING"
+      },
+      "autoPublish": true,
+      "caption_file": "caption_instagram.txt",
+      "source_media": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JY4YdIKVikfVoQnvogqPkiBhNk/6bc47b07-2c55-4619-a39b-941acffb6da2.mp4",
+      "media": "https://static.metricool.com/planner/202612/7840561-file-17578816254128279988.mp4",
+      "thumbnail": "https://static.metricool.com/planner/202612/7840561-file-18421683039023090546.jpeg",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7840561&openWithPostUuid=7991939686071879866"
+    }
+  ],
   "suggested_tiktok_title": "OCD: bukan sekadar suka kemas",
   "elevenlabs": {
     "flow_id": "aR76fPoI4RRQ6dAbwmwn",

@@ -8,7 +8,7 @@ The user approved option **A+** ("+ A, ditambah 2 SFX baharu"):
 - **2 new short SFX:** door handle & lock (video 2), toilet flush (video 3).
 - Music reused from `jenis-nyamuk`.
 
-Topics were checked against all 55 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Not scheduled** (schedule only when the user asks).
+Topics were checked against all 55 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Scheduled** on Metricool for Mon 7 Dec at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: colon with polyp, sausage (processed meat), stool test tube, hand washing, door, repeat arrows, toilet, footstool, fruit, star. Topics registered in `src/topics/index.ts`: `kanser-usus`, `ocd`, `sembelit-anak`.
 
@@ -77,7 +77,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: colon with polyp
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈4,201.9 credits** (estimate before approval: ~4,205 for option A+)
@@ -94,3 +94,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 10 icons: colon with polyp
 - Disk space: 144 stale Remotion webpack bundles in `/tmp` (~20 GB, left by earlier renders) were deleted before rendering.
 - Pronunciation could not be checked automatically. Please listen for: kolonoskopi, polip, obsesif kompulsif, OCD, kognitif, pelawas.
 - The remaining credit balance could not be read (the ElevenLabs usage tool needs extra connector permission).
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-06 ~19:50: "cari waktu terbaik esok dan jadualkan hari ini". Scheduled today for tomorrow, Monday 7 Dec. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Mon 7 Dec 10:10 | VIDEO_01 Kanser Usus | 456311525 | FB 10:00 is the top hour on Monday, TikTok 10:00 2nd |
+| Mon 7 Dec 12:20 | VIDEO_03 Anak Sembelit | 456311734 | FB 12:00 2nd, TikTok 12:00 3rd; parents at lunch |
+| Mon 7 Dec 18:10 | VIDEO_02 OCD | 456311995 | TikTok 18:00 is the top hour, IG 17:00–19:00 strongest; students & young adults after class/work |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. Medical review is still pending: please check before 10:10.
