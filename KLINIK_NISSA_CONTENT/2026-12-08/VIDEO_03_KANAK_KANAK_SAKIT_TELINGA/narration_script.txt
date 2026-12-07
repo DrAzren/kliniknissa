@@ -1,0 +1,29 @@
+# Sakit Telinga Anak: Perlu Antibiotik? — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga tahun" -> "3 tahun", "tiga hari" -> "3 hari", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Anak menangis, menarik-narik telinga, dan tak boleh tidur? Mungkin telinganya dijangkiti.
+
+[storytelling] Adik Hana, tiga tahun. Sudah tiga hari dia selesema, dan hidungnya tersumbat.
+
+[worried] Malam itu, dia demam, menangis kesakitan, dan asyik memegang telinga kanannya.
+
+[serious] Doktor memeriksa, dan sahkan... Hana mengalami jangkitan telinga tengah.
+
+[warmly] Jangkitan telinga sangat biasa pada kanak-kanak. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Ia sering berlaku selepas selesema. Tandanya: sakit telinga, demam, meragam, dan sukar tidur.
+
+Dua. Kebanyakan kanak-kanak pulih dalam tiga hari, kadang-kadang sehingga seminggu, walaupun tanpa antibiotik.
+
+Tiga. Untuk sakit dan demam, beri parasetamol atau ibuprofen, mengikut dos untuk umur atau berat anak.
+
+Empat. Antibiotik hanya jika doktor nasihatkan. Jangan masukkan putik kapas, minyak, atau apa-apa ke dalam telinga anak.
+
+Lima. Jumpa doktor semula jika tiada perubahan selepas tiga hari, atau ada cecair keluar dari telinga.
+
+[reassuring] Pergi ke unit kecemasan segera jika ada bengkak di belakang telinga, leher keras, atau anak sangat lemah dan mengantuk.
+
+[relieved] Selepas tiga hari, demam Hana kebah, dan dia kembali tidur dengan lena.
+
+[warmly] Telinga anak sakit? Kenali tandanya, dan rawat dengan betul. Jangan tunggu. Saya Doktor Azren.

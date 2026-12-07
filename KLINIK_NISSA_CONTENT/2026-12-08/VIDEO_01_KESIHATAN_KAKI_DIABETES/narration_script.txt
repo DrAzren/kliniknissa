@@ -1,0 +1,29 @@
+# Kaki Diabetes: Periksa Setiap Hari — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "enam puluh dua tahun" -> "62 tahun", "sepuluh tahun" -> "10 tahun", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[serious] Luka kecil di kaki, tapi langsung tak rasa sakit? Bagi pesakit kencing manis, ini tanda bahaya.
+
+[storytelling] Pak Karim, enam puluh dua tahun, pesara. Dia menghidap kencing manis sejak sepuluh tahun lalu, dan selalu berkaki ayam di rumah.
+
+[worried] Satu hari, ada lepuh di tapak kakinya, tapi dia tidak rasa apa-apa. Seminggu kemudian, lukanya merah, bengkak, dan berbau.
+
+[serious] Doktor memeriksa, dan sahkan... saraf di kakinya sudah rosak, dan luka itu telah dijangkiti.
+
+[warmly] Luka kaki diabetes boleh dicegah. Ini lima perkara yang perlu anda tahu.
+
+Satu. Gula darah tinggi yang berpanjangan boleh merosakkan saraf dan salur darah. Kaki menjadi kebas, dan luka tidak terasa.
+
+Dua. Periksa kaki setiap hari. Cari luka, lepuh, kulit merah, atau bengkak. Guna cermin untuk melihat tapak kaki.
+
+Tiga. Jangan berkaki ayam, walaupun di dalam rumah. Pakai kasut yang selesa, dan periksa dalam kasut sebelum memakainya.
+
+Empat. Cuci kaki setiap hari, dan keringkan celah jari. Potong kuku lurus, dan jangan rendam kaki dalam air panas.
+
+Lima. Kawal gula darah, berhenti merokok, dan periksa kaki di klinik sekurang-kurangnya setahun sekali.
+
+[reassuring] Jika luka tidak sembuh, atau kulit merah, bengkak, bernanah, atau berbau, jumpa doktor segera.
+
+[relieved] Selepas beberapa minggu rawatan, luka Pak Karim sembuh. Kini, dia memeriksa kakinya setiap malam.
+
+[warmly] Ada kencing manis? Periksa kaki anda malam ini. Jangan tunggu. Saya Doktor Azren.

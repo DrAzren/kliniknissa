@@ -1,0 +1,29 @@
+# Kesedihan Berpanjangan: Bila Rindu Tak Reda — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "lima puluh lapan tahun" -> "58 tahun", "lapan bulan" -> "8 bulan", "enam bulan" -> "6 bulan", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Sudah berbulan-bulan berlalu, tapi rasa sedih kehilangan orang tersayang tidak juga reda?
+
+[storytelling] Puan Rohani, lima puluh lapan tahun. Suaminya meninggal dunia lapan bulan lalu. Dia masih menangis setiap hari, dan sentiasa memikirkan arwah.
+
+[worried] Dia jarang keluar rumah, mengelak berjumpa saudara-mara, dan sukar tidur. Kata anaknya, "Mak bukan macam dulu."
+
+[serious] Doktor menilai, dan menerangkan... Puan Rohani mengalami kesedihan berpanjangan.
+
+[warmly] Kesedihan berpanjangan boleh dibantu. Ini lima perkara yang perlu anda tahu.
+
+Satu. Sedih selepas kehilangan adalah normal. Ia datang dan pergi, dan biasanya semakin ringan dengan masa.
+
+Dua. Kesedihan berpanjangan berbeza. Rindu dan fikiran tentang arwah berterusan lebih enam bulan, dan mengganggu kehidupan harian.
+
+Tiga. Jaga asas diri: tidur yang cukup, makan dengan teratur, dan bergerak setiap hari.
+
+Empat. Jangan pendam seorang diri. Bercakaplah dengan keluarga, kawan, atau kaunselor.
+
+Lima. Terapi bercakap yang khusus untuk kesedihan boleh membantu. Doktor juga akan menilai jika ada kemurungan.
+
+[reassuring] Jika kesedihan terlalu berat, atau ada fikiran untuk mencederakan diri, dapatkan bantuan segera.
+
+[relieved] Selepas beberapa sesi kaunseling, Puan Rohani kembali ke kelas mengaji, dan mula tersenyum bila mengenang arwah.
+
+[warmly] Rindu itu tanda kasih. Tapi anda tidak perlu menanggungnya seorang diri. Saya Doktor Azren.
