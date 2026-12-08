@@ -144,7 +144,8 @@ export type KIconName =
   | 'liver' | 'bloodbag' | 'razor' | 'handshake' | 'raincloud' | 'flood' | 'tooth' | 'toothbrush' | 'candy'
   | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'smilemask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth'
   | 'tapemeasure' | 'belly' | 'plate' | 'wallet' | 'coins' | 'card' | 'dice' | 'lotion' | 'clipper' | 'pregnant'
-  | 'colon' | 'sausage' | 'stooltube' | 'handwash' | 'door' | 'repeat' | 'toilet' | 'footstool' | 'fruit' | 'star';
+  | 'colon' | 'sausage' | 'stooltube' | 'handwash' | 'door' | 'repeat' | 'toilet' | 'footstool' | 'fruit' | 'star'
+  | 'mirror' | 'glucometer' | 'flower' | 'quran' | 'otoscope' | 'cottonbud';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1683,6 +1684,70 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
           </g>
         );
       }
+      case 'mirror':
+        return (
+          <g>
+            <rect x={56} y={84} width={10} height={32} rx={4} fill="#9A6A44" />
+            <ellipse cx={61} cy={50} rx={38} ry={44} fill="#9A6A44" />
+            <ellipse cx={61} cy={50} rx={30} ry={36} fill="#BFE3F7" />
+            <path d={`M ${42 + 4 * Math.sin(f / 6)} 30 L 56 24 M ${40 + 4 * Math.sin(f / 6)} 44 L 64 32`} stroke={w} strokeWidth={6} strokeLinecap="round" />
+          </g>
+        );
+      case 'glucometer':
+        return (
+          <g>
+            <rect x={22} y={14} width={64} height={96} rx={16} fill={w} />
+            <rect x={30} y={24} width={48} height={34} rx={6} fill="#E3F7EA" />
+            <text x={54} y={50} fontSize={20} fontFamily="Montserrat, sans-serif" fontWeight={900} textAnchor="middle" fill={C.green}>{text ?? '6.5'}</text>
+            <circle cx={42} cy={78} r={7} fill="#B8C3D6" />
+            <circle cx={66} cy={78} r={7} fill="#B8C3D6" />
+            <rect x={44} y={106} width={20} height={14} rx={2} fill={y} />
+            <circle cx={96} cy={96} r={10} fill={RED} />
+            <path d="M 96 78 Q 106 92 96 106 Q 86 92 96 78 Z" fill={RED} />
+          </g>
+        );
+      case 'flower':
+        return (
+          <g>
+            <path d="M 60 60 Q 56 90 60 116" stroke={C.green} strokeWidth={6} fill="none" />
+            <path d="M 60 92 Q 80 80 92 88 Q 80 100 60 96 Z" fill={C.green} />
+            {[0, 1, 2, 3, 4].map((i) => {
+              const ang = (i * 72 + f * 0.6) * Math.PI / 180;
+              return <circle key={i} cx={60 + 20 * Math.cos(ang)} cy={42 + 20 * Math.sin(ang)} r={15} fill={C.labelPink} />;
+            })}
+            <circle cx={60} cy={42} r={11} fill={y} />
+          </g>
+        );
+      case 'quran':
+        return (
+          <g>
+            <path d="M 14 96 L 60 78 L 106 96 L 96 104 L 60 92 L 24 104 Z" fill="#9A6A44" />
+            <path d="M 60 88 L 22 70 L 22 22 L 60 40 Z" fill="#2E7D5B" />
+            <path d="M 60 88 L 98 70 L 98 22 L 60 40 Z" fill="#256B4D" />
+            <path d="M 60 40 L 60 88" stroke={y} strokeWidth={3} />
+            <circle cx={40} cy={50} r={8} fill="none" stroke={y} strokeWidth={3} />
+            <circle cx={80} cy={50} r={8} fill="none" stroke={y} strokeWidth={3} />
+          </g>
+        );
+      case 'otoscope':
+        return (
+          <g>
+            <rect x={20} y={50} width={30} height={64} rx={12} fill="#4F5B7A" />
+            <rect x={24} y={56} width={22} height={8} rx={3} fill="#8A96B8" />
+            <rect x={14} y={34} width={42} height={24} rx={8} fill="#B8C3D6" />
+            <path d="M 56 38 L 96 30 L 96 62 L 56 54 Z" fill="#DDE3F0" />
+            <rect x={94} y={38} width={20} height={16} rx={4} fill={w} />
+            <circle cx={112} cy={46} r={4 + 2 * Math.abs(Math.sin(f / 5))} fill={y} />
+          </g>
+        );
+      case 'cottonbud':
+        return (
+          <g transform="rotate(-35 60 60)">
+            <rect x={56} y={18} width={8} height={84} rx={4} fill="#BFE3F7" />
+            <ellipse cx={60} cy={16} rx={11} ry={15} fill={w} stroke="#DDE3F0" strokeWidth={3} />
+            <ellipse cx={60} cy={104} rx={11} ry={15} fill={w} stroke="#DDE3F0" strokeWidth={3} />
+          </g>
+        );
       case 'lungs':
         return (
           <g>

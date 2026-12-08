@@ -1,0 +1,212 @@
+{
+ "id": "kesedihan-berpanjangan",
+ "title": "Kesedihan Berpanjangan: Bila Rindu Tak Reda",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Sudah berbulan-bulan berlalu, tapi rasa sedih kehilangan orang tersayang tidak juga reda?\n\n[storytelling] Puan Rohani, lima puluh lapan tahun. Suaminya meninggal dunia lapan bulan lalu. Dia masih menangis setiap hari, dan sentiasa memikirkan arwah.\n\n[worried] Dia jarang keluar rumah, mengelak berjumpa saudara-mara, dan sukar tidur. Kata anaknya, \"Mak bukan macam dulu.\"\n\n[serious] Doktor menilai, dan menerangkan... Puan Rohani mengalami kesedihan berpanjangan.\n\n[warmly] Kesedihan berpanjangan boleh dibantu. Ini lima perkara yang perlu anda tahu.\n\nSatu. Sedih selepas kehilangan adalah normal. Ia datang dan pergi, dan biasanya semakin ringan dengan masa.\n\nDua. Kesedihan berpanjangan berbeza. Rindu dan fikiran tentang arwah berterusan lebih enam bulan, dan mengganggu kehidupan harian.\n\nTiga. Jaga asas diri: tidur yang cukup, makan dengan teratur, dan bergerak setiap hari.\n\nEmpat. Jangan pendam seorang diri. Bercakaplah dengan keluarga, kawan, atau kaunselor.\n\nLima. Terapi bercakap yang khusus untuk kesedihan boleh membantu. Doktor juga akan menilai jika ada kemurungan.\n\n[reassuring] Jika kesedihan terlalu berat, atau ada fikiran untuk mencederakan diri, dapatkan bantuan segera.\n\n[relieved] Selepas beberapa sesi kaunseling, Puan Rohani kembali ke kelas mengaji, dan mula tersenyum bila mengenang arwah.\n\n[warmly] Rindu itu tanda kasih. Tapi anda tidak perlu menanggungnya seorang diri. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow I8aTdbuk5hftKdg9GIIt, generation woA8QFbiJnasCI3BhfNP, 83.92 s. Muzik diguna semula; SFX baharu page.mp3 (pJFLuwAQqQAtzg9pXVGC)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "rohani",
+   "marker": "Puan Rohani"
+  },
+  {
+   "id": "menyendiri",
+   "marker": "Dia jarang"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor menilai"
+  },
+  {
+   "id": "lima",
+   "marker": "Kesedihan berpanjangan boleh"
+  },
+  {
+   "id": "normal",
+   "marker": "Satu Sedih",
+   "n": 1,
+   "label": "Sedih itu normal"
+  },
+  {
+   "id": "beza",
+   "marker": "Dua Kesedihan",
+   "n": 2,
+   "label": "Bila berpanjangan"
+  },
+  {
+   "id": "asas",
+   "marker": "Tiga Jaga",
+   "n": 3,
+   "label": "Jaga asas diri"
+  },
+  {
+   "id": "cakap",
+   "marker": "Empat Jangan",
+   "n": 4,
+   "label": "Jangan pendam"
+  },
+  {
+   "id": "terapi",
+   "marker": "Lima Terapi",
+   "n": 5,
+   "label": "Terapi membantu"
+  },
+  {
+   "id": "bantuan",
+   "marker": "Jika kesedihan"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas beberapa"
+  },
+  {
+   "id": "penutup",
+   "marker": "Rindu itu"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "berbulan-bulan",
+  "rasa sedih",
+  "kehilangan",
+  "orang tersayang",
+  "tidak juga reda",
+  "Puan Rohani",
+  "58 tahun",
+  "meninggal dunia",
+  "8 bulan",
+  "menangis setiap hari",
+  "memikirkan arwah",
+  "jarang keluar rumah",
+  "saudara-mara",
+  "sukar tidur",
+  "bukan macam dulu",
+  "kesedihan berpanjangan",
+  "boleh dibantu",
+  "5 perkara",
+  "normal",
+  "datang dan pergi",
+  "semakin ringan",
+  "berbeza",
+  "Rindu",
+  "arwah",
+  "lebih 6 bulan",
+  "kehidupan harian",
+  "asas diri",
+  "tidur yang cukup",
+  "makan",
+  "bergerak",
+  "Jangan pendam",
+  "keluarga",
+  "kawan",
+  "kaunselor",
+  "Terapi bercakap",
+  "khusus",
+  "kemurungan",
+  "terlalu berat",
+  "mencederakan diri",
+  "bantuan segera",
+  "kaunseling",
+  "kelas mengaji",
+  "tersenyum",
+  "tanda kasih",
+  "seorang diri",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "lima puluh lapan tahun": "58 tahun",
+  "lapan bulan": "8 bulan",
+  "enam bulan": "6 bulan",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "rain.mp3",
+    "at": "sedih kehilangan",
+    "offset": 0,
+    "volume": 0.25
+   },
+   {
+    "file": "page.mp3",
+    "at": "memikirkan arwah",
+    "offset": 0,
+    "volume": 0.7
+   },
+   {
+    "file": "sting.mp3",
+    "at": "mengalami kesedihan",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Sedih",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Kesedihan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jaga",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Terapi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "mula tersenyum",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "SUDAH BERBULAN, MASIH SEDIH?",
+  "headline": [
+   "KESEDIHAN",
+   "BERPANJANGAN"
+  ],
+  "highlight": "Bila rindu tak reda",
+  "sub": "Anda tidak keseorangan",
+  "tags": []
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "kaki-diabetes",
+ "title": "Kaki Diabetes: Periksa Setiap Hari",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[serious] Luka kecil di kaki, tapi langsung tak rasa sakit? Bagi pesakit kencing manis, ini tanda bahaya.\n\n[storytelling] Pak Karim, enam puluh dua tahun, pesara. Dia menghidap kencing manis sejak sepuluh tahun lalu, dan selalu berkaki ayam di rumah.\n\n[worried] Satu hari, ada lepuh di tapak kakinya, tapi dia tidak rasa apa-apa. Seminggu kemudian, lukanya merah, bengkak, dan berbau.\n\n[serious] Doktor memeriksa, dan sahkan... saraf di kakinya sudah rosak, dan luka itu telah dijangkiti.\n\n[warmly] Luka kaki diabetes boleh dicegah. Ini lima perkara yang perlu anda tahu.\n\nSatu. Gula darah tinggi yang berpanjangan boleh merosakkan saraf dan salur darah. Kaki menjadi kebas, dan luka tidak terasa.\n\nDua. Periksa kaki setiap hari. Cari luka, lepuh, kulit merah, atau bengkak. Guna cermin untuk melihat tapak kaki.\n\nTiga. Jangan berkaki ayam, walaupun di dalam rumah. Pakai kasut yang selesa, dan periksa dalam kasut sebelum memakainya.\n\nEmpat. Cuci kaki setiap hari, dan keringkan celah jari. Potong kuku lurus, dan jangan rendam kaki dalam air panas.\n\nLima. Kawal gula darah, berhenti merokok, dan periksa kaki di klinik sekurang-kurangnya setahun sekali.\n\n[reassuring] Jika luka tidak sembuh, atau kulit merah, bengkak, bernanah, atau berbau, jumpa doktor segera.\n\n[relieved] Selepas beberapa minggu rawatan, luka Pak Karim sembuh. Kini, dia memeriksa kakinya setiap malam.\n\n[warmly] Ada kencing manis? Periksa kaki anda malam ini. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow I8aTdbuk5hftKdg9GIIt, generation q4ZAaW84NhXCxJEYoX2L, 89.20 s. Muzik diguna semula; SFX baharu footsteps.mp3 (uEP2uOn1dhG06TQAHu7C)."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "karim",
+   "marker": "Pak Karim"
+  },
+  {
+   "id": "lepuh",
+   "marker": "Satu hari"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Luka kaki diabetes"
+  },
+  {
+   "id": "saraf",
+   "marker": "Satu Gula",
+   "n": 1,
+   "label": "Saraf & salur darah"
+  },
+  {
+   "id": "periksa",
+   "marker": "Dua Periksa",
+   "n": 2,
+   "label": "Periksa setiap hari"
+  },
+  {
+   "id": "kasut",
+   "marker": "Tiga Jangan",
+   "n": 3,
+   "label": "Jangan berkaki ayam"
+  },
+  {
+   "id": "cuci",
+   "marker": "Empat Cuci",
+   "n": 4,
+   "label": "Jaga kebersihan kaki"
+  },
+  {
+   "id": "kawal",
+   "marker": "Lima Kawal",
+   "n": 5,
+   "label": "Kawal & periksa"
+  },
+  {
+   "id": "bahaya",
+   "marker": "Jika luka"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas beberapa"
+  },
+  {
+   "id": "penutup",
+   "marker": "Ada kencing"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Luka kecil",
+  "tak rasa sakit",
+  "kencing manis",
+  "tanda bahaya",
+  "Pak Karim",
+  "62 tahun",
+  "pesara",
+  "10 tahun",
+  "berkaki ayam",
+  "lepuh",
+  "tapak kakinya",
+  "tidak rasa apa-apa",
+  "merah",
+  "bengkak",
+  "berbau",
+  "saraf",
+  "rosak",
+  "dijangkiti",
+  "boleh dicegah",
+  "5 perkara",
+  "Gula darah tinggi",
+  "salur darah",
+  "kebas",
+  "tidak terasa",
+  "Periksa kaki setiap hari",
+  "luka",
+  "kulit merah",
+  "cermin",
+  "tapak kaki",
+  "dalam rumah",
+  "kasut yang selesa",
+  "dalam kasut",
+  "Cuci kaki",
+  "celah jari",
+  "kuku lurus",
+  "air panas",
+  "Kawal gula darah",
+  "berhenti merokok",
+  "setahun sekali",
+  "tidak sembuh",
+  "bernanah",
+  "jumpa doktor segera",
+  "sembuh",
+  "setiap malam",
+  "malam ini",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "enam puluh dua tahun": "62 tahun",
+  "sepuluh tahun": "10 tahun",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "footsteps.mp3",
+    "at": "berkaki ayam di",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "sting.mp3",
+    "at": "telah dijangkiti",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Gula",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Periksa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Cuci",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Kawal",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "splash.mp3",
+    "at": "Cuci kaki",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "chime.mp3",
+    "at": "Karim sembuh",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "LUKA KECIL TAPI TAK SAKIT?",
+  "headline": [
+   "KAKI",
+   "DIABETES"
+  ],
+  "highlight": "Periksa setiap hari",
+  "sub": "Luka kecil boleh jadi bahaya",
+  "tags": []
+ }
+}

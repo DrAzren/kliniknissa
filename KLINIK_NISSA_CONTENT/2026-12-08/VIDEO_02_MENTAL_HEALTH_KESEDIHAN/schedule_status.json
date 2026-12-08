@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-12-08_VIDEO_02_MENTAL_HEALTH_KESEDIHAN_kesedihan-berpanjangan",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Kesedihan berpanjangan: bila rindu tak reda",
+  "elevenlabs": {
+    "flow_id": "I8aTdbuk5hftKdg9GIIt",
+    "tts_generation_id": "woA8QFbiJnasCI3BhfNP",
+    "tts_credits": 1430.86,
+    "tts_duration_s": 83.92,
+    "sfx": {
+      "file": "sfx_page.mp3 (helaian album diselak, 2 s, eleven_text_to_sound_v2); rain, sting, pop, chime diguna semula",
+      "generation_id": "pJFLuwAQqQAtzg9pXVGC",
+      "credits": 6.67
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending. Voice not leveled separately (-15.2 LUFS); render gain step handles it."
+}

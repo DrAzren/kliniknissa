@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-12-08_VIDEO_01_KESIHATAN_KAKI_DIABETES_kaki-diabetes",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Kaki diabetes: periksa setiap hari",
+  "elevenlabs": {
+    "flow_id": "I8aTdbuk5hftKdg9GIIt",
+    "tts_generation_id": "q4ZAaW84NhXCxJEYoX2L",
+    "tts_credits": 1465.85,
+    "tts_duration_s": 89.2,
+    "sfx": {
+      "file": "sfx_footsteps.mp3 (tapak kaki berkaki ayam, 2 s, eleven_text_to_sound_v2); sting, pop, splash, chime diguna semula",
+      "generation_id": "uEP2uOn1dhG06TQAHu7C",
+      "credits": 6.67
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending. Voice not leveled separately (-15.5 LUFS); render gain step handles it."
+}

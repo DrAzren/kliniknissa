@@ -1,4 +1,4 @@
-# Kaki Diabetes: Periksa Setiap Hari — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Kaki Diabetes: Periksa Setiap Hari — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 89.20 s, generation q4ZAaW84NhXCxJEYoX2L)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "enam puluh dua tahun" -> "62 tahun", "sepuluh tahun" -> "10 tahun", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

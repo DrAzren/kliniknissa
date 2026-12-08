@@ -1,0 +1,27 @@
+{
+  "video_id": "2026-12-08_VIDEO_03_KANAK_KANAK_SAKIT_TELINGA_sakit-telinga-anak",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Sakit telinga anak: perlu antibiotik?",
+  "elevenlabs": {
+    "flow_id": "I8aTdbuk5hftKdg9GIIt",
+    "tts_generation_id": "BfbKt9Z2Z9mCpy2XxPAR",
+    "tts_credits": 1336.87,
+    "tts_duration_s": 79.52,
+    "sfx": {
+      "file": "diguna semula sahaja (cough, tick, sting, pop, chime; 0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "notes": "Medical review still pending. Voice not leveled separately (-14.5 LUFS)."
+}

@@ -1,4 +1,4 @@
-# Sakit Telinga Anak: Perlu Antibiotik? — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Sakit Telinga Anak: Perlu Antibiotik? — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 79.52 s, generation BfbKt9Z2Z9mCpy2XxPAR)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga tahun" -> "3 tahun", "tiga hari" -> "3 hari", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

@@ -1,4 +1,6 @@
-# 2026-12-08 — 3 video animasi — DRAF, MENUNGGU "OK jana" (0 kredit digunakan)
+# 2026-12-08 — 3 video animasi — SIAP (pilihan A+ diluluskan: "A+")
+
+**Status:** dijana & dirender. ElevenLabs ≈4,247.0 kredit (anggaran A+ ~4,248): TTS 1,465.85 + 1,430.86 + 1,336.87; SFX footsteps 6.67 + page 6.67. Higgsfield 0. Lihat `DAILY_PRODUCTION_REPORT.md`.
 
 Konsep sama seperti batch sebelum ini:
 - Remotion `animasi/`, gaya Violet Flat SVG, avatar `dr-azren`, kit `src/topics/_kit/kit.tsx`.

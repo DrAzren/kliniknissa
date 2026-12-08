@@ -173,6 +173,18 @@ import {SCENES as S43} from './sembelit-anak/scenes';
 import {Cover as Cover43} from './sembelit-anak/Cover';
 import script43 from '../../topics/sembelit-anak/script.json';
 import words43 from '../../topics/sembelit-anak/words.json';
+import {SCENES as S44} from './kaki-diabetes/scenes';
+import {Cover as Cover44} from './kaki-diabetes/Cover';
+import script44 from '../../topics/kaki-diabetes/script.json';
+import words44 from '../../topics/kaki-diabetes/words.json';
+import {SCENES as S45} from './kesedihan-berpanjangan/scenes';
+import {Cover as Cover45} from './kesedihan-berpanjangan/Cover';
+import script45 from '../../topics/kesedihan-berpanjangan/script.json';
+import words45 from '../../topics/kesedihan-berpanjangan/words.json';
+import {SCENES as S46} from './sakit-telinga-anak/scenes';
+import {Cover as Cover46} from './sakit-telinga-anak/Cover';
+import script46 from '../../topics/sakit-telinga-anak/script.json';
+import words46 from '../../topics/sakit-telinga-anak/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -225,5 +237,8 @@ export const TOPICS: Record<string, Topic> = {
   'kanser-usus': {script: script41 as ScriptFile, words: words41 as WordsFile, scenes: S41, Cover: Cover41},
   'ocd': {script: script42 as ScriptFile, words: words42 as WordsFile, scenes: S42, Cover: Cover42},
   'sembelit-anak': {script: script43 as ScriptFile, words: words43 as WordsFile, scenes: S43, Cover: Cover43},
+  'kaki-diabetes': {script: script44 as ScriptFile, words: words44 as WordsFile, scenes: S44, Cover: Cover44},
+  'kesedihan-berpanjangan': {script: script45 as ScriptFile, words: words45 as WordsFile, scenes: S45, Cover: Cover45},
+  'sakit-telinga-anak': {script: script46 as ScriptFile, words: words46 as WordsFile, scenes: S46, Cover: Cover46},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };

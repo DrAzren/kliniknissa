@@ -1,0 +1,211 @@
+{
+ "id": "sakit-telinga-anak",
+ "title": "Sakit Telinga Anak: Perlu Antibiotik?",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Anak menangis, menarik-narik telinga, dan tak boleh tidur? Mungkin telinganya dijangkiti.\n\n[storytelling] Adik Hana, tiga tahun. Sudah tiga hari dia selesema, dan hidungnya tersumbat.\n\n[worried] Malam itu, dia demam, menangis kesakitan, dan asyik memegang telinga kanannya.\n\n[serious] Doktor memeriksa, dan sahkan... Hana mengalami jangkitan telinga tengah.\n\n[warmly] Jangkitan telinga sangat biasa pada kanak-kanak. Ini lima perkara yang ibu bapa perlu tahu.\n\nSatu. Ia sering berlaku selepas selesema. Tandanya: sakit telinga, demam, meragam, dan sukar tidur.\n\nDua. Kebanyakan kanak-kanak pulih dalam tiga hari, kadang-kadang sehingga seminggu, walaupun tanpa antibiotik.\n\nTiga. Untuk sakit dan demam, beri parasetamol atau ibuprofen, mengikut dos untuk umur atau berat anak.\n\nEmpat. Antibiotik hanya jika doktor nasihatkan. Jangan masukkan putik kapas, minyak, atau apa-apa ke dalam telinga anak.\n\nLima. Jumpa doktor semula jika tiada perubahan selepas tiga hari, atau ada cecair keluar dari telinga.\n\n[reassuring] Pergi ke unit kecemasan segera jika ada bengkak di belakang telinga, leher keras, atau anak sangat lemah dan mengantuk.\n\n[relieved] Selepas tiga hari, demam Hana kebah, dan dia kembali tidur dengan lena.\n\n[warmly] Telinga anak sakit? Kenali tandanya, dan rawat dengan betul. Jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow I8aTdbuk5hftKdg9GIIt, generation BfbKt9Z2Z9mCpy2XxPAR, 79.52 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "hana",
+   "marker": "Adik Hana"
+  },
+  {
+   "id": "malam",
+   "marker": "Malam itu"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Jangkitan telinga sangat"
+  },
+  {
+   "id": "tanda",
+   "marker": "Satu Ia",
+   "n": 1,
+   "label": "Tanda jangkitan"
+  },
+  {
+   "id": "pulih3",
+   "marker": "Dua Kebanyakan",
+   "n": 2,
+   "label": "Pulih dalam 3 hari"
+  },
+  {
+   "id": "ubat",
+   "marker": "Tiga Untuk",
+   "n": 3,
+   "label": "Ubat sakit & demam"
+  },
+  {
+   "id": "antibiotik",
+   "marker": "Empat Antibiotik",
+   "n": 4,
+   "label": "Antibiotik & telinga"
+  },
+  {
+   "id": "semula",
+   "marker": "Lima Jumpa",
+   "n": 5,
+   "label": "Bila jumpa doktor semula"
+  },
+  {
+   "id": "kecemasan",
+   "marker": "Pergi ke"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas tiga"
+  },
+  {
+   "id": "penutup",
+   "marker": "Telinga anak sakit"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "menangis",
+  "menarik-narik telinga",
+  "tak boleh tidur",
+  "dijangkiti",
+  "Adik Hana",
+  "3 tahun",
+  "3 hari",
+  "selesema",
+  "tersumbat",
+  "demam",
+  "kesakitan",
+  "telinga kanannya",
+  "jangkitan telinga tengah",
+  "sangat biasa",
+  "5 perkara",
+  "ibu bapa",
+  "selepas selesema",
+  "sakit telinga",
+  "meragam",
+  "sukar tidur",
+  "pulih",
+  "seminggu",
+  "tanpa antibiotik",
+  "parasetamol",
+  "ibuprofen",
+  "dos",
+  "umur",
+  "berat anak",
+  "Antibiotik",
+  "doktor nasihatkan",
+  "putik kapas",
+  "minyak",
+  "tiada perubahan",
+  "cecair",
+  "unit kecemasan",
+  "bengkak",
+  "belakang telinga",
+  "leher keras",
+  "lemah",
+  "mengantuk",
+  "kebah",
+  "tidur dengan lena",
+  "Kenali tandanya",
+  "rawat dengan betul",
+  "Jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga tahun": "3 tahun",
+  "tiga hari": "3 hari",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "cough.mp3",
+    "at": "dia selesema",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "tick.mp3",
+    "at": "Malam itu",
+    "offset": 0,
+    "volume": 0.3
+   },
+   {
+    "file": "sting.mp3",
+    "at": "telinga tengah",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Ia",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Kebanyakan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Untuk",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Antibiotik",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Jumpa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "Hana kebah",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ANAK TARIK-TARIK TELINGA?",
+  "headline": [
+   "SAKIT",
+   "TELINGA"
+  ],
+  "highlight": "Perlu antibiotik?",
+  "sub": "5 perkara ibu bapa perlu tahu",
+  "tags": []
+ }
+}
