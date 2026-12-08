@@ -1,4 +1,4 @@
-# Storyboard — "Kaki Diabetes: Periksa Setiap Hari" (89.23 s, 1080×1920, 30 fps)
+# Storyboard — "Kaki Diabetes: Periksa Setiap Hari" (89.77 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `kaki-diabetes`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Pak Karim** (62 tahun, pesara, rambut kelabu, baju hijau). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `kaki-diabetes`), gaya Violet Flat, ava
 | 9 | 65.38–71.81 | kawal | Meter gula. Kad: Kawal gula darah · Berhenti merokok · Saringan kaki setahun sekali. | whoosh, pop | #5 Kawal & periksa |
 | 10 | 71.81–78.11 | bahaya | Grid merah "JUMPA DOKTOR SEGERA JIKA": Luka tak sembuh · Merah & bengkak · Bernanah · Berbau. | whoosh | — |
 | 11 | 78.11–84.20 | pulih | "Beberapa minggu rawatan", "Luka sembuh!", "Periksa kaki setiap malam"; Karim melambai, cermin, konfeti. | whoosh, chime | — |
-| 12 | 84.20–89.23 | penutup | "Ada kencing manis?", "Periksa kaki malam ini", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 84.20–89.77 | penutup | "Ada kencing manis?", "Periksa kaki malam ini", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (89.20 s, generation `q4ZAaW84NhXCxJEYoX2L`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `I8aTdbuk5hftKdg9GIIt`.

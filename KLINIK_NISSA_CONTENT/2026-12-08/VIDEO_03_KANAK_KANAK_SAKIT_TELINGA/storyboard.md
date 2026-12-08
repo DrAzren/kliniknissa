@@ -1,4 +1,4 @@
-# Storyboard — "Sakit Telinga Anak: Perlu Antibiotik?" (79.57 s, 1080×1920, 30 fps)
+# Storyboard — "Sakit Telinga Anak: Perlu Antibiotik?" (80.11 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `sakit-telinga-anak`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Adik Hana** (3 tahun, reben merah jambu) dan **ibunya** (tudung kuning air, baju kurung jingga). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `sakit-telinga-anak`), gaya Violet Flat
 | 9 | 55.66–61.96 | semula | Hospital. Kad "JUMPA DOKTOR SEMULA JIKA": Tiada perubahan selepas 3 hari · Cecair keluar dari telinga. | whoosh, pop | #5 Bila jumpa doktor semula |
 | 10 | 61.96–69.02 | kecemasan | Grid merah "KE UNIT KECEMASAN JIKA": Bengkak belakang telinga · Leher keras · Sangat lemah · Sangat mengantuk. | whoosh | — |
 | 11 | 69.02–73.63 | pulih | "Selepas 3 hari", "Demam kebah!", "Tidur lena semula"; ibu & Hana, konfeti. | whoosh, chime | — |
-| 12 | 73.63–79.57 | penutup | "Telinga anak sakit?", "Kenali tanda, rawat betul", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 73.63–80.11 | penutup | "Telinga anak sakit?", "Kenali tanda, rawat betul", "Jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (79.52 s, generation `BfbKt9Z2Z9mCpy2XxPAR`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `I8aTdbuk5hftKdg9GIIt`.

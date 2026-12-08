@@ -1,4 +1,4 @@
-# Storyboard — "Kesedihan Berpanjangan: Bila Rindu Tak Reda" (83.96 s, 1080×1920, 30 fps)
+# Storyboard — "Kesedihan Berpanjangan: Bila Rindu Tak Reda" (84.48 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `kesedihan-berpanjangan`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Puan Rohani** (58 tahun, balu, tudung kelabu-biru, baju kurung ungu) dan **anak lelakinya**. Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `kesedihan-berpanjangan`), gaya Violet 
 | 9 | 58.98–66.05 | terapi | Gelembung cakap. Kad: Terapi bercakap · Khusus untuk kesedihan · Doktor nilai kemurungan. | whoosh, pop | #5 Terapi membantu |
 | 10 | 66.05–72.03 | bantuan | "DAPATKAN BANTUAN SEGERA": Kesedihan terlalu berat · Fikiran mencederakan diri · Dapatkan bantuan segera (tanpa nombor talian). | whoosh | — |
 | 11 | 72.03–77.97 | pulih | "Sesi kaunseling", "Kembali ke kelas mengaji" (al-Quran), "Tersenyum mengenang arwah", konfeti. | whoosh, chime | — |
-| 12 | 77.97–83.96 | penutup | "Rindu itu tanda kasih", "Anda tidak keseorangan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 77.97–84.48 | penutup | "Rindu itu tanda kasih", "Anda tidak keseorangan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (83.92 s, generation `woA8QFbiJnasCI3BhfNP`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `I8aTdbuk5hftKdg9GIIt`.
