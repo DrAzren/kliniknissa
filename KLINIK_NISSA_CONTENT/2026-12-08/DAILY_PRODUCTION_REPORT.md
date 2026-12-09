@@ -8,7 +8,7 @@ The user approved option **A+** ("A+"):
 - **2 new short SFX:** bare footsteps on a floor (video 1), album page turn (video 2).
 - Music reused from `jenis-nyamuk`.
 
-Topics were checked against all 58 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Not scheduled** (schedule on Metricool only when the user asks).
+Topics were checked against all 58 earlier topics; none repeat. No helpline line. **No clinic CTA.** **Scheduled** on Metricool for Wed 9 Dec at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 6 icons: mirror, glucometer, flower, Quran (rehal), otoscope, cotton bud. Topics registered in `src/topics/index.ts`: `kaki-diabetes`, `kesedihan-berpanjangan`, `sakit-telinga-anak`.
 
@@ -77,7 +77,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 6 icons: mirror, glucomete
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈4,246.9 credits** (estimate before approval: ~4,248 for option A+)
@@ -92,3 +92,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 6 icons: mirror, glucomete
 - No voice leveling was needed this time; the render gain step brought all three to −14.0 to −14.6 LUFS.
 - Layout checks on stills led to small fixes before render: the long diagnosis stamps (videos 2 and 3) were resized to fit, and Hana got her hair bow on the thumbnail.
 - Pronunciation could not be checked automatically. Please listen for: lepuh, berkaki ayam, bernanah, kaunselor, mengaji, parasetamol, ibuprofen, kebah.
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-09 ~09:35: "cari waktu terbaik dan jadualkan hari ini". Scheduled for today, Wednesday 9 Dec. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Wed 9 Dec 10:15 | VIDEO_01 Kaki Diabetes | 460190360 | TikTok 10:00 is the top hour on Wednesday, FB 10:00 2nd |
+| Wed 9 Dec 12:20 | VIDEO_03 Sakit Telinga Anak | 460190521 | FB 12:00 is the top hour, TikTok 12:00 3rd; parents at lunch |
+| Wed 9 Dec 18:20 | VIDEO_02 Kesedihan Berpanjangan | 460190656 | TikTok 18:00 2nd, IG 15:00–19:00 strongest; quieter evening viewing for a reflective topic |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. Medical review is still pending: please check before 10:15.

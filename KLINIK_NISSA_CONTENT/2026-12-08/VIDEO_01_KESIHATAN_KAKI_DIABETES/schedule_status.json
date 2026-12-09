@@ -1,13 +1,37 @@
 {
   "video_id": "2026-12-08_VIDEO_01_KESIHATAN_KAKI_DIABETES_kaki-diabetes",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request (2026-12-09: \"cari waktu terbaik dan jadualkan hari ini\"). AI-generated label OFF, commercial content OFF, made for kids not applicable (no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 460190360,
+      "publish_at": "2026-12-09T10:15:00+08:00",
+      "timezone": "Asia/Kuala_Lumpur",
+      "networks": [
+        "facebook (REEL)",
+        "instagram (REEL, shown on feed)",
+        "tiktok (PUBLIC_TO_EVERYONE)"
+      ],
+      "autoPublish": true,
+      "isAiGenerated": false,
+      "isAigc": false,
+      "commercialContentOwnBrand": false,
+      "commercialContentThirdParty": false,
+      "autoAddMusic": false,
+      "caption": "caption_instagram.txt",
+      "higgsfield_media_upload": {
+        "video_media_id": "7c2940e7-8566-4c4e-8828-0c6d0eab7bc1",
+        "thumbnail_media_id": "bbbc87c2-5d02-4905-87a5-fee0c6597e2e",
+        "credits": 0
+      }
+    }
+  ],
   "suggested_tiktok_title": "Kaki diabetes: periksa setiap hari",
   "elevenlabs": {
     "flow_id": "I8aTdbuk5hftKdg9GIIt",

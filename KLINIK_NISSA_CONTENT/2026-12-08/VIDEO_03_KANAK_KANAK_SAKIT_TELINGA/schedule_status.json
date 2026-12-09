@@ -1,13 +1,37 @@
 {
   "video_id": "2026-12-08_VIDEO_03_KANAK_KANAK_SAKIT_TELINGA_sakit-telinga-anak",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request (2026-12-09: \"cari waktu terbaik dan jadualkan hari ini\"). AI-generated label OFF, commercial content OFF, made for kids not applicable (no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 460190521,
+      "publish_at": "2026-12-09T12:20:00+08:00",
+      "timezone": "Asia/Kuala_Lumpur",
+      "networks": [
+        "facebook (REEL)",
+        "instagram (REEL, shown on feed)",
+        "tiktok (PUBLIC_TO_EVERYONE)"
+      ],
+      "autoPublish": true,
+      "isAiGenerated": false,
+      "isAigc": false,
+      "commercialContentOwnBrand": false,
+      "commercialContentThirdParty": false,
+      "autoAddMusic": false,
+      "caption": "caption_instagram.txt",
+      "higgsfield_media_upload": {
+        "video_media_id": "785fef36-f655-411e-ada5-6ee0ef31a2b3",
+        "thumbnail_media_id": "9eec1b6d-297e-4f4c-b9ba-1d6ccebe9915",
+        "credits": 0
+      }
+    }
+  ],
   "suggested_tiktok_title": "Sakit telinga anak: perlu antibiotik?",
   "elevenlabs": {
     "flow_id": "I8aTdbuk5hftKdg9GIIt",
