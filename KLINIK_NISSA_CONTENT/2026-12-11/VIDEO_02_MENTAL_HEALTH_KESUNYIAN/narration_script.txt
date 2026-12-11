@@ -1,4 +1,4 @@
-# Kesunyian: Bila Sunyi Jadi Bahaya — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Kesunyian: Bila Sunyi Jadi Bahaya — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 90.08 s, generation MD1I7b2fkMEIqbjkgCIu)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua puluh tujuh tahun" -> "27 tahun", "satu daripada enam" -> "1 daripada 6", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

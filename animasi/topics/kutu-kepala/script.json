@@ -1,0 +1,205 @@
+{
+ "id": "kutu-kepala",
+ "title": "Kutu Kepala: Bukan Kerana Kotor",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[curious] Anak selalu garu kepala, terutama waktu malam? Mungkin ada kutu.\n\n[storytelling] Adik Mira, tujuh tahun. Sejak dua minggu lalu, dia asyik menggaru kepala, sampai susah tidur.\n\n[worried] Ibunya menyelak rambut Mira, dan terkejut. Ada telur putih kecil melekat pada rambut, dan sesuatu yang bergerak.\n\n[serious] Doktor memeriksa, dan sahkan... Mira ada kutu kepala.\n\n[warmly] Kutu kepala boleh dirawat di rumah. Ini lima perkara yang ibu bapa perlu tahu.\n\nSatu. Kutu kepala biasa pada kanak-kanak sekolah. Ia merebak bila kepala bersentuhan, bukan kerana kotor.\n\nDua. Tandanya: kepala gatal, dan telur putih melekat pada rambut, terutama di belakang telinga dan tengkuk. Rawat hanya jika nampak kutu hidup.\n\nTiga. Sikat basah. Sapu perapi rambut, dan sikat dengan sikat kutu bergigi halus, dari akar ke hujung. Ulang setiap tiga hingga empat hari, selama dua minggu.\n\nEmpat. Ubat kutu dari farmasi juga boleh digunakan. Ikut arahan dengan betul, dan tanya ahli farmasi untuk anak kecil.\n\nLima. Periksa semua ahli keluarga, dan rawat yang ada kutu pada hari yang sama. Tak perlu cukur kepala.\n\n[reassuring] Jumpa doktor jika kulit kepala luka bernanah, ruam teruk, atau kutu masih ada selepas rawatan.\n\n[relieved] Selepas dua minggu sikat basah, kepala Mira bersih daripada kutu. Dia kembali tidur dengan lena.\n\n[warmly] Anak selalu garu kepala? Periksa rambutnya malam ini. Jangan malu, jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow uRmpxHWL3rAD7Rw2BPFz, generation aTsz8LxOVd9PrMVtKs0i, 91.36 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "mira",
+   "marker": "Adik Mira"
+  },
+  {
+   "id": "selak",
+   "marker": "Ibunya menyelak"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Kutu kepala boleh"
+  },
+  {
+   "id": "sebab",
+   "marker": "Satu Kutu",
+   "n": 1,
+   "label": "Bukan kerana kotor"
+  },
+  {
+   "id": "tanda",
+   "marker": "Dua Tandanya",
+   "n": 2,
+   "label": "Tanda kutu"
+  },
+  {
+   "id": "sikat",
+   "marker": "Tiga Sikat",
+   "n": 3,
+   "label": "Sikat basah"
+  },
+  {
+   "id": "ubat",
+   "marker": "Empat Ubat",
+   "n": 4,
+   "label": "Ubat dari farmasi"
+  },
+  {
+   "id": "keluarga",
+   "marker": "Lima Periksa",
+   "n": 5,
+   "label": "Periksa seisi rumah"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jumpa doktor jika"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas dua minggu"
+  },
+  {
+   "id": "penutup",
+   "marker": "garu kepala Periksa"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "garu kepala",
+  "waktu malam",
+  "kutu",
+  "Adik Mira",
+  "7 tahun",
+  "2 minggu",
+  "susah tidur",
+  "menyelak rambut",
+  "terkejut",
+  "telur putih",
+  "melekat",
+  "bergerak",
+  "kutu kepala",
+  "dirawat di rumah",
+  "5 perkara",
+  "ibu bapa",
+  "kanak-kanak sekolah",
+  "bersentuhan",
+  "bukan kerana kotor",
+  "kepala gatal",
+  "belakang telinga",
+  "tengkuk",
+  "kutu hidup",
+  "Sikat basah",
+  "perapi rambut",
+  "sikat kutu",
+  "bergigi halus",
+  "akar ke hujung",
+  "3–4 hari",
+  "Ubat kutu",
+  "farmasi",
+  "Ikut arahan",
+  "anak kecil",
+  "semua ahli keluarga",
+  "hari yang sama",
+  "cukur kepala",
+  "bernanah",
+  "ruam teruk",
+  "selepas rawatan",
+  "bersih",
+  "tidur dengan lena",
+  "malam ini",
+  "Jangan malu",
+  "jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tujuh tahun": "7 tahun",
+  "dua minggu": "2 minggu",
+  "tiga hingga empat hari": "3–4 hari",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "brush.mp3",
+    "at": "Sikat basah",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "sting.mp3",
+    "at": "ada kutu kepala",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kutu",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Tandanya",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Sikat",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Ubat",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Periksa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "bersih daripada",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ANAK ASYIK GARU KEPALA?",
+  "headline": [
+   "KUTU",
+   "KEPALA"
+  ],
+  "highlight": "Bukan kerana kotor",
+  "sub": "5 perkara ibu bapa perlu tahu",
+  "tags": []
+ }
+}

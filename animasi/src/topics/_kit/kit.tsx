@@ -145,7 +145,8 @@ export type KIconName =
   | 'ribbon' | 'hug' | 'mosquito' | 'shield' | 'ring' | 'smilemask' | 'ear' | 'tap' | 'toothpaste' | 'butter' | 'ice' | 'burnhand' | 'wrap' | 'tablecloth'
   | 'tapemeasure' | 'belly' | 'plate' | 'wallet' | 'coins' | 'card' | 'dice' | 'lotion' | 'clipper' | 'pregnant'
   | 'colon' | 'sausage' | 'stooltube' | 'handwash' | 'door' | 'repeat' | 'toilet' | 'footstool' | 'fruit' | 'star'
-  | 'mirror' | 'glucometer' | 'flower' | 'quran' | 'otoscope' | 'cottonbud';
+  | 'mirror' | 'glucometer' | 'flower' | 'quran' | 'otoscope' | 'cottonbud'
+  | 'comb' | 'louse' | 'nit' | 'hotpack' | 'squat' | 'runner' | 'group';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1746,6 +1747,78 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
             <rect x={56} y={18} width={8} height={84} rx={4} fill="#BFE3F7" />
             <ellipse cx={60} cy={16} rx={11} ry={15} fill={w} stroke="#DDE3F0" strokeWidth={3} />
             <ellipse cx={60} cy={104} rx={11} ry={15} fill={w} stroke="#DDE3F0" strokeWidth={3} />
+          </g>
+        );
+      case 'comb':
+        return (
+          <g transform="rotate(-12 60 60)">
+            <rect x={14} y={30} width={92} height={22} rx={8} fill="#E07A5F" />
+            {Array.from({length: 15}).map((_, i) => <rect key={i} x={18 + i * 6} y={50} width={3} height={42} rx={1.5} fill="#E07A5F" />)}
+            <rect x={14} y={30} width={92} height={8} rx={4} fill="#F4A58C" />
+          </g>
+        );
+      case 'louse':
+        return (
+          <g transform={`translate(${2 * Math.sin(f / 4)} 0)`}>
+            {[-1, 1].map((sd) => [0, 1, 2].map((i) => (
+              <path key={`${sd}${i}`} d={`M ${60 + sd * 12} ${52 + i * 14} q ${sd * 18} ${-6 + 2 * Math.sin(f / 3 + i)} ${sd * 30} ${4 + i * 4}`} stroke="#5A3A22" strokeWidth={5} fill="none" strokeLinecap="round" />
+            )))}
+            <ellipse cx={60} cy={74} rx={20} ry={30} fill="#8A5A36" />
+            <ellipse cx={60} cy={36} rx={13} ry={12} fill="#6E4628" />
+            <circle cx={55} cy={33} r={3} fill={w} />
+            <circle cx={65} cy={33} r={3} fill={w} />
+            <path d="M 60 56 L 60 98" stroke="#6E4628" strokeWidth={3} />
+          </g>
+        );
+      case 'nit':
+        return (
+          <g>
+            <path d="M 30 8 Q 40 60 34 116" stroke="#2E1C14" strokeWidth={7} fill="none" />
+            <path d="M 78 8 Q 70 60 84 116" stroke="#2E1C14" strokeWidth={7} fill="none" />
+            {[[36, 34], [37, 70], [74, 50], [80, 92]].map(([x, yy], i) => <ellipse key={i} cx={x + 6} cy={yy} rx={7} ry={11} fill={w} stroke="#DDE3F0" strokeWidth={2} />)}
+          </g>
+        );
+      case 'hotpack':
+        return (
+          <g>
+            <rect x={14} y={50} width={92} height={56} rx={22} fill={RED} />
+            <rect x={14} y={50} width={92} height={14} rx={7} fill="#F28C8C" />
+            {[0, 1, 2].map((i) => (
+              <path key={i} d={`M ${36 + i * 24} 44 q -8 -10 0 -18 q 8 -8 0 -18`} stroke={y} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.4 + 0.6 * Math.abs(Math.sin(f / 6 + i))} />
+            ))}
+          </g>
+        );
+      case 'squat':
+        return (
+          <g>
+            <circle cx={50} cy={18} r={12} fill={w} />
+            <path d="M 50 32 L 46 66" stroke={w} strokeWidth={10} strokeLinecap="round" />
+            <path d="M 46 66 L 72 74 L 66 108 M 46 66 L 30 88 L 40 110" stroke={w} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+            <path d="M 48 44 L 76 60" stroke={w} strokeWidth={8} strokeLinecap="round" />
+            <rect x={68} y={56} width={36} height={30} rx={4} fill="#C9935E" />
+            <path d="M 68 70 L 104 70" stroke="#9A6A44" strokeWidth={3} />
+          </g>
+        );
+      case 'runner': {
+        const k = Math.sin(f / 4) * 12;
+        return (
+          <g>
+            <circle cx={66} cy={18} r={12} fill={w} />
+            <path d="M 62 32 L 52 70" stroke={w} strokeWidth={10} strokeLinecap="round" />
+            <path d={`M 52 70 L ${70 + k} 88 L ${66 + k} 112 M 52 70 L ${36 - k} 92 L ${22 - k} 98`} stroke={w} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+            <path d={`M 60 42 L ${80 - k / 2} 58 M 60 42 L ${40 + k / 2} 56`} stroke={w} strokeWidth={8} strokeLinecap="round" fill="none" />
+          </g>
+        );
+      }
+      case 'group':
+        return (
+          <g>
+            {[[30, '#7FD1B9'], [90, '#F2CC8F'], [60, C.labelPink]].map(([x, col], i) => (
+              <g key={i} transform={`translate(0 ${i === 2 ? 8 + 3 * Math.sin(f / 6) : 0})`}>
+                <circle cx={x as number} cy={i === 2 ? 46 : 38} r={15} fill={w} />
+                <path d={`M ${(x as number) - 22} ${i === 2 ? 112 : 104} Q ${x} ${i === 2 ? 58 : 50} ${(x as number) + 22} ${i === 2 ? 112 : 104} Z`} fill={col as string} />
+              </g>
+            ))}
           </g>
         );
       case 'lungs':

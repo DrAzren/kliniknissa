@@ -1,0 +1,211 @@
+{
+ "id": "sakit-belakang",
+ "title": "Sakit Belakang: Rehat atau Bergerak?",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Sakit belakang selepas memandu jauh atau mengangkat barang? Ramai terus berbaring sepanjang hari. Itu mungkin melambatkan pemulihan.\n\n[storytelling] Encik Hafiz, empat puluh tahun. Cuti sekolah, dia memandu enam jam pulang ke kampung, kemudian mengangkat beg berat dari bonet kereta.\n\n[worried] Esok paginya, belakangnya sakit dan tegang. Dia hanya berbaring di katil, takut sakitnya makin teruk.\n\n[serious] Doktor memeriksa, dan sahkan... ini sakit belakang biasa akibat ketegangan otot. Tiada tanda bahaya.\n\n[warmly] Sakit belakang sangat biasa. Ini lima perkara yang perlu anda tahu.\n\nSatu. Kebanyakan sakit belakang bukan tanda penyakit serius, dan biasanya pulih dalam beberapa minggu.\n\nDua. Terus bergerak. Berbaring terlalu lama melambatkan pemulihan. Berjalan perlahan, dan buat kerja ringan.\n\nTiga. Ubat tahan sakit dan tuaman panas boleh melegakan. Tanya doktor atau ahli farmasi ubat yang sesuai.\n\nEmpat. Bila sakit berkurang, senaman regangan dan menguatkan otot membantu mencegahnya berulang.\n\nLima. Angkat barang dengan membengkokkan lutut, rapat ke badan, dan jangan memulas pinggang. Bila memandu jauh, berhenti rehat setiap dua jam.\n\n[serious] Pergi ke unit kecemasan segera jika kebas di celah kangkang, sukar mengawal kencing atau berak, kaki lemah, atau sakit selepas jatuh.\n\n[relieved] Encik Hafiz mula berjalan setiap pagi. Dua minggu kemudian, dia kembali bermain bola dengan anaknya.\n\n[warmly] Sakit belakang? Jangan terus baring. Bergerak perlahan-lahan. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow uRmpxHWL3rAD7Rw2BPFz, generation J1PbNZz67oL8tFzesFfM, 89.44 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "hafiz",
+   "marker": "Encik Hafiz"
+  },
+  {
+   "id": "sakit",
+   "marker": "Esok paginya"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Sakit belakang sangat"
+  },
+  {
+   "id": "biasa",
+   "marker": "Satu Kebanyakan",
+   "n": 1,
+   "label": "Biasanya tidak serius"
+  },
+  {
+   "id": "gerak",
+   "marker": "Dua Terus",
+   "n": 2,
+   "label": "Terus bergerak"
+  },
+  {
+   "id": "ubat",
+   "marker": "Tiga Ubat",
+   "n": 3,
+   "label": "Ubat & tuaman panas"
+  },
+  {
+   "id": "senaman",
+   "marker": "Empat Bila",
+   "n": 4,
+   "label": "Senaman cegah berulang"
+  },
+  {
+   "id": "angkat",
+   "marker": "Lima Angkat",
+   "n": 5,
+   "label": "Angkat dengan betul"
+  },
+  {
+   "id": "bahaya",
+   "marker": "Pergi ke"
+  },
+  {
+   "id": "pulih",
+   "marker": "Hafiz mula"
+  },
+  {
+   "id": "penutup",
+   "marker": "Sakit belakang Jangan"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Sakit belakang",
+  "memandu jauh",
+  "mengangkat barang",
+  "berbaring",
+  "melambatkan pemulihan",
+  "Encik Hafiz",
+  "40 tahun",
+  "Cuti sekolah",
+  "6 jam",
+  "kampung",
+  "beg berat",
+  "sakit dan tegang",
+  "makin teruk",
+  "sakit belakang biasa",
+  "ketegangan otot",
+  "Tiada tanda bahaya",
+  "5 perkara",
+  "bukan tanda penyakit serius",
+  "beberapa minggu",
+  "Terus bergerak",
+  "terlalu lama",
+  "Berjalan perlahan",
+  "kerja ringan",
+  "Ubat tahan sakit",
+  "tuaman panas",
+  "ahli farmasi",
+  "senaman regangan",
+  "menguatkan otot",
+  "berulang",
+  "membengkokkan lutut",
+  "rapat ke badan",
+  "memulas pinggang",
+  "berhenti rehat",
+  "2 jam",
+  "unit kecemasan",
+  "kebas",
+  "celah kangkang",
+  "kencing atau berak",
+  "kaki lemah",
+  "selepas jatuh",
+  "berjalan setiap pagi",
+  "bermain bola",
+  "Jangan terus baring",
+  "Bergerak perlahan-lahan",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "empat puluh tahun": "40 tahun",
+  "enam jam": "6 jam",
+  "dua jam": "2 jam",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "keys.mp3",
+    "at": "memandu enam",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "thud.mp3",
+    "at": "beg berat",
+    "offset": 0,
+    "volume": 0.6
+   },
+   {
+    "file": "sting.mp3",
+    "at": "ketegangan otot",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kebanyakan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Terus",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Ubat",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Bila",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Angkat",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "kembali bermain",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "SAKIT LEPAS BALIK KAMPUNG?",
+  "headline": [
+   "SAKIT",
+   "BELAKANG"
+  ],
+  "highlight": "Rehat atau bergerak?",
+  "sub": "5 perkara perlu anda tahu",
+  "tags": []
+ }
+}

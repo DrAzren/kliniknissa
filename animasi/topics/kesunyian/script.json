@@ -1,0 +1,211 @@
+{
+ "id": "kesunyian",
+ "title": "Kesunyian: Bila Sunyi Jadi Bahaya",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[gently] Dikelilingi ramai orang, tapi tetap rasa sunyi? Anda tidak seorang.\n\n[storytelling] Cik Aina, dua puluh tujuh tahun, bekerja di bandar, jauh dari keluarga. Dia tinggal seorang diri, dan bekerja dari rumah.\n\n[sad] Hujung minggu, dia hanya skrol telefon hingga lewat malam. Mesej kawan jarang dibalas. Hatinya kosong, dan tidurnya terganggu.\n\n[serious] Doktor mendengar, dan menerangkan... Aina mengalami kesunyian yang berpanjangan.\n\n[warmly] Kesunyian boleh diatasi. Ini lima perkara yang perlu anda tahu.\n\nSatu. Sunyi bukan sekadar bersendirian. Ia rasa terputus daripada orang lain, walaupun dikelilingi ramai.\n\nDua. Ia sangat biasa. Menurut WHO, satu daripada enam orang mengalami kesunyian, paling ramai dalam kalangan orang muda.\n\nTiga. Kesunyian yang berpanjangan meningkatkan risiko kemurungan, penyakit jantung, strok, dan kematian awal.\n\nEmpat. Mulakan dengan langkah kecil. Hubungi seorang kawan atau keluarga hari ini, sertai kelas, atau jadi sukarelawan.\n\nLima. Kurangkan skrol tanpa henti. Gantikan dengan perbualan sebenar, walaupun hanya panggilan telefon.\n\n[reassuring] Jika rasa sunyi disertai sedih yang berpanjangan, putus asa, atau fikiran untuk mencederakan diri, jumpa doktor, dan dapatkan bantuan segera.\n\n[relieved] Aina menyertai kelab larian hujung minggu, dan menelefon ibunya setiap malam. Kini, hujung minggunya lebih bermakna.\n\n[warmly] Rasa sunyi? Hubungi seseorang hari ini. Satu mesej kecil boleh mengubah hari anda. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow uRmpxHWL3rAD7Rw2BPFz, generation MD1I7b2fkMEIqbjkgCIu, 90.08 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "aina",
+   "marker": "Cik Aina"
+  },
+  {
+   "id": "sendiri",
+   "marker": "Hujung minggu dia"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor mendengar"
+  },
+  {
+   "id": "lima",
+   "marker": "Kesunyian boleh"
+  },
+  {
+   "id": "maksud",
+   "marker": "Satu Sunyi",
+   "n": 1,
+   "label": "Bukan sekadar bersendirian"
+  },
+  {
+   "id": "biasa",
+   "marker": "Dua Ia",
+   "n": 2,
+   "label": "Sangat biasa"
+  },
+  {
+   "id": "risiko",
+   "marker": "Tiga Kesunyian",
+   "n": 3,
+   "label": "Risiko kesihatan"
+  },
+  {
+   "id": "langkah",
+   "marker": "Empat Mulakan",
+   "n": 4,
+   "label": "Langkah kecil"
+  },
+  {
+   "id": "skrol",
+   "marker": "Lima Kurangkan",
+   "n": 5,
+   "label": "Kurangkan skrol"
+  },
+  {
+   "id": "bantuan",
+   "marker": "Jika rasa"
+  },
+  {
+   "id": "pulih",
+   "marker": "Aina menyertai"
+  },
+  {
+   "id": "penutup",
+   "marker": "Rasa sunyi Hubungi"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "ramai orang",
+  "rasa sunyi",
+  "tidak seorang",
+  "Cik Aina",
+  "27 tahun",
+  "bandar",
+  "jauh dari keluarga",
+  "seorang diri",
+  "dari rumah",
+  "Hujung minggu",
+  "skrol telefon",
+  "lewat malam",
+  "jarang dibalas",
+  "kosong",
+  "terganggu",
+  "kesunyian yang berpanjangan",
+  "boleh diatasi",
+  "5 perkara",
+  "bukan sekadar bersendirian",
+  "terputus",
+  "sangat biasa",
+  "WHO",
+  "1 daripada 6",
+  "orang muda",
+  "kemurungan",
+  "penyakit jantung",
+  "strok",
+  "kematian awal",
+  "langkah kecil",
+  "Hubungi",
+  "kawan",
+  "keluarga",
+  "sertai kelas",
+  "sukarelawan",
+  "skrol tanpa henti",
+  "perbualan sebenar",
+  "panggilan telefon",
+  "putus asa",
+  "mencederakan diri",
+  "jumpa doktor",
+  "bantuan segera",
+  "kelab larian",
+  "menelefon ibunya",
+  "lebih bermakna",
+  "Satu mesej kecil",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "dua puluh tujuh tahun": "27 tahun",
+  "satu daripada enam": "1 daripada 6",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "phone.mp3",
+    "at": "skrol telefon",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "tick.mp3",
+    "at": "lewat malam",
+    "offset": 0,
+    "volume": 0.3
+   },
+   {
+    "file": "sting.mp3",
+    "at": "mengalami kesunyian",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Sunyi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Ia",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Kesunyian",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Mulakan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Kurangkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "chime.mp3",
+    "at": "lebih bermakna",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "RAMAI ORANG, TAPI RASA SUNYI?",
+  "headline": [
+   "RASA",
+   "SUNYI"
+  ],
+  "highlight": "1 daripada 6 orang",
+  "sub": "Anda tidak seorang",
+  "tags": []
+ }
+}
