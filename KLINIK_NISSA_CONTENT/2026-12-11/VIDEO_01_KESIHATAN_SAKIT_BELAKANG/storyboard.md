@@ -1,4 +1,4 @@
-# Storyboard — "Sakit Belakang: Rehat atau Bergerak?" (89.47 s, 1080×1920, 30 fps)
+# Storyboard — "Sakit Belakang: Rehat atau Bergerak?" (90.00 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `sakit-belakang`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Encik Hafiz** (40 tahun, baju biru) dan **anak lelakinya**. Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `sakit-belakang`), gaya Violet Flat, av
 | 9 | 60.46–69.75 | angkat | Grid: Bengkokkan lutut (angkat kotak) · Rapat ke badan · Jangan pulas pinggang (dipangkah) · Memandu: rehat tiap 2 jam. | whoosh, pop | #5 Angkat dengan betul |
 | 10 | 69.75–78.34 | bahaya | Grid merah "KE UNIT KECEMASAN JIKA": Kebas celah kangkang · Sukar kawal kencing / berak · Kaki lemah · Sakit selepas jatuh. | whoosh | — |
 | 11 | 78.34–84.23 | pulih | "Berjalan setiap pagi", "2 minggu kemudian", "Main bola dengan anak!"; Hafiz & anak, bola, konfeti. | whoosh, chime | — |
-| 12 | 84.23–89.47 | penutup | "Sakit belakang?", "Jangan terus baring", "Bergerak perlahan-lahan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 84.23–90.00 | penutup | "Sakit belakang?", "Jangan terus baring", "Bergerak perlahan-lahan", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (89.44 s, generation `J1PbNZz67oL8tFzesFfM`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `uRmpxHWL3rAD7Rw2BPFz`.

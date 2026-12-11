@@ -1,4 +1,4 @@
-# Storyboard — "Kesunyian: Bila Sunyi Jadi Bahaya" (90.12 s, 1080×1920, 30 fps)
+# Storyboard — "Kesunyian: Bila Sunyi Jadi Bahaya" (90.64 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `kesunyian`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Cik Aina** (27 tahun, tudung hijau pudina, baju ungu). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `kesunyian`), gaya Violet Flat, avatar 
 | 9 | 61.46–67.89 | skrol | Gelembung cakap. Kad: Skrol tanpa henti (dipangkah) · Perbualan sebenar · Walaupun panggilan telefon. | whoosh, pop | #5 Kurangkan skrol |
 | 10 | 67.89–76.53 | bantuan | Grid "DAPATKAN BANTUAN JIKA": Sedih berpanjangan · Putus asa · Fikiran cederakan diri · Jumpa doktor segera (tanpa nombor talian). | whoosh | — |
 | 11 | 76.53–83.49 | pulih | "Sertai kelab larian", "Telefon ibu setiap malam", "Hujung minggu lebih bermakna"; Aina melambai, kumpulan, konfeti. | whoosh, chime | — |
-| 12 | 83.49–90.12 | penutup | "Rasa sunyi?", "Hubungi seseorang hari ini", "Satu mesej kecil boleh mengubah hari anda", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 83.49–90.64 | penutup | "Rasa sunyi?", "Hubungi seseorang hari ini", "Satu mesej kecil boleh mengubah hari anda", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (90.08 s, generation `MD1I7b2fkMEIqbjkgCIu`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `uRmpxHWL3rAD7Rw2BPFz`.

@@ -1,4 +1,4 @@
-# Storyboard — "Kutu Kepala: Bukan Kerana Kotor" (91.40 s, 1080×1920, 30 fps)
+# Storyboard — "Kutu Kepala: Bukan Kerana Kotor" (91.95 s, 1080×1920, 30 fps)
 Animasi SVG (Remotion, `animasi/`, topik `kutu-kepala`), gaya Violet Flat, avatar `dr-azren`, kit kongsi `src/topics/_kit/kit.tsx`. Watak cerita (rekaan): **Adik Mira** (7 tahun, reben merah jambu) dan **ibunya** (tudung kuning, baju kurung hijau). Tiada CTA klinik; papan tanda "KLINIK" generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N".
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -15,7 +15,7 @@ Animasi SVG (Remotion, `animasi/`, topik `kutu-kepala`), gaya Violet Flat, avata
 | 9 | 64.86–71.74 | keluarga | Kumpulan. Kad: Periksa semua ahli keluarga · Rawat pada hari yang sama · Tak perlu cukur kepala (pisau cukur dipangkah). | whoosh, pop | #5 Periksa seisi rumah |
 | 10 | 71.74–78.58 | doktor | Hospital. Kad "JUMPA DOKTOR JIKA": Kulit kepala luka bernanah · Ruam teruk · Kutu masih ada selepas rawatan. | whoosh | — |
 | 11 | 78.58–85.42 | pulih | "2 minggu sikat basah", "Bersih daripada kutu!", "Tidur lena semula"; ibu & Mira, konfeti. | whoosh, chime | — |
-| 12 | 85.42–91.40 | penutup | "Anak selalu garu kepala?", "Periksa rambutnya malam ini", "Jangan malu, jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
+| 12 | 85.42–91.95 | penutup | "Anak selalu garu kepala?", "Periksa rambutnya malam ini", "Jangan malu, jangan tunggu", Dr. Azren melambai, penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (91.36 s, generation `aTsz8LxOVd9PrMVtKs0i`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `uRmpxHWL3rAD7Rw2BPFz`.
