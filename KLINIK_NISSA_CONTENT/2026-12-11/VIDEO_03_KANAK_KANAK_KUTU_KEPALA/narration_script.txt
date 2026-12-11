@@ -1,0 +1,29 @@
+# Kutu Kepala: Bukan Kerana Kotor — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tujuh tahun" -> "7 tahun", "dua minggu" -> "2 minggu", "tiga hingga empat hari" -> "3–4 hari", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[curious] Anak selalu garu kepala, terutama waktu malam? Mungkin ada kutu.
+
+[storytelling] Adik Mira, tujuh tahun. Sejak dua minggu lalu, dia asyik menggaru kepala, sampai susah tidur.
+
+[worried] Ibunya menyelak rambut Mira, dan terkejut. Ada telur putih kecil melekat pada rambut, dan sesuatu yang bergerak.
+
+[serious] Doktor memeriksa, dan sahkan... Mira ada kutu kepala.
+
+[warmly] Kutu kepala boleh dirawat di rumah. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Kutu kepala biasa pada kanak-kanak sekolah. Ia merebak bila kepala bersentuhan, bukan kerana kotor.
+
+Dua. Tandanya: kepala gatal, dan telur putih melekat pada rambut, terutama di belakang telinga dan tengkuk. Rawat hanya jika nampak kutu hidup.
+
+Tiga. Sikat basah. Sapu perapi rambut, dan sikat dengan sikat kutu bergigi halus, dari akar ke hujung. Ulang setiap tiga hingga empat hari, selama dua minggu.
+
+Empat. Ubat kutu dari farmasi juga boleh digunakan. Ikut arahan dengan betul, dan tanya ahli farmasi untuk anak kecil.
+
+Lima. Periksa semua ahli keluarga, dan rawat yang ada kutu pada hari yang sama. Tak perlu cukur kepala.
+
+[reassuring] Jumpa doktor jika kulit kepala luka bernanah, ruam teruk, atau kutu masih ada selepas rawatan.
+
+[relieved] Selepas dua minggu sikat basah, kepala Mira bersih daripada kutu. Dia kembali tidur dengan lena.
+
+[warmly] Anak selalu garu kepala? Periksa rambutnya malam ini. Jangan malu, jangan tunggu. Saya Doktor Azren.

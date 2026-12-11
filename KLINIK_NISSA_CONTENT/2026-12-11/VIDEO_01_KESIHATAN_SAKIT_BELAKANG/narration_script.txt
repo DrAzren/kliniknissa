@@ -1,0 +1,29 @@
+# Sakit Belakang: Rehat atau Bergerak? — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "empat puluh tahun" -> "40 tahun", "enam jam" -> "6 jam", "dua jam" -> "2 jam", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Sakit belakang selepas memandu jauh atau mengangkat barang? Ramai terus berbaring sepanjang hari. Itu mungkin melambatkan pemulihan.
+
+[storytelling] Encik Hafiz, empat puluh tahun. Cuti sekolah, dia memandu enam jam pulang ke kampung, kemudian mengangkat beg berat dari bonet kereta.
+
+[worried] Esok paginya, belakangnya sakit dan tegang. Dia hanya berbaring di katil, takut sakitnya makin teruk.
+
+[serious] Doktor memeriksa, dan sahkan... ini sakit belakang biasa akibat ketegangan otot. Tiada tanda bahaya.
+
+[warmly] Sakit belakang sangat biasa. Ini lima perkara yang perlu anda tahu.
+
+Satu. Kebanyakan sakit belakang bukan tanda penyakit serius, dan biasanya pulih dalam beberapa minggu.
+
+Dua. Terus bergerak. Berbaring terlalu lama melambatkan pemulihan. Berjalan perlahan, dan buat kerja ringan.
+
+Tiga. Ubat tahan sakit dan tuaman panas boleh melegakan. Tanya doktor atau ahli farmasi ubat yang sesuai.
+
+Empat. Bila sakit berkurang, senaman regangan dan menguatkan otot membantu mencegahnya berulang.
+
+Lima. Angkat barang dengan membengkokkan lutut, rapat ke badan, dan jangan memulas pinggang. Bila memandu jauh, berhenti rehat setiap dua jam.
+
+[serious] Pergi ke unit kecemasan segera jika kebas di celah kangkang, sukar mengawal kencing atau berak, kaki lemah, atau sakit selepas jatuh.
+
+[relieved] Encik Hafiz mula berjalan setiap pagi. Dua minggu kemudian, dia kembali bermain bola dengan anaknya.
+
+[warmly] Sakit belakang? Jangan terus baring. Bergerak perlahan-lahan. Saya Doktor Azren.

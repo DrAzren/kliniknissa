@@ -1,0 +1,29 @@
+# Kesunyian: Bila Sunyi Jadi Bahaya — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua puluh tujuh tahun" -> "27 tahun", "satu daripada enam" -> "1 daripada 6", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[gently] Dikelilingi ramai orang, tapi tetap rasa sunyi? Anda tidak seorang.
+
+[storytelling] Cik Aina, dua puluh tujuh tahun, bekerja di bandar, jauh dari keluarga. Dia tinggal seorang diri, dan bekerja dari rumah.
+
+[sad] Hujung minggu, dia hanya skrol telefon hingga lewat malam. Mesej kawan jarang dibalas. Hatinya kosong, dan tidurnya terganggu.
+
+[serious] Doktor mendengar, dan menerangkan... Aina mengalami kesunyian yang berpanjangan.
+
+[warmly] Kesunyian boleh diatasi. Ini lima perkara yang perlu anda tahu.
+
+Satu. Sunyi bukan sekadar bersendirian. Ia rasa terputus daripada orang lain, walaupun dikelilingi ramai.
+
+Dua. Ia sangat biasa. Menurut WHO, satu daripada enam orang mengalami kesunyian, paling ramai dalam kalangan orang muda.
+
+Tiga. Kesunyian yang berpanjangan meningkatkan risiko kemurungan, penyakit jantung, strok, dan kematian awal.
+
+Empat. Mulakan dengan langkah kecil. Hubungi seorang kawan atau keluarga hari ini, sertai kelas, atau jadi sukarelawan.
+
+Lima. Kurangkan skrol tanpa henti. Gantikan dengan perbualan sebenar, walaupun hanya panggilan telefon.
+
+[reassuring] Jika rasa sunyi disertai sedih yang berpanjangan, putus asa, atau fikiran untuk mencederakan diri, jumpa doktor, dan dapatkan bantuan segera.
+
+[relieved] Aina menyertai kelab larian hujung minggu, dan menelefon ibunya setiap malam. Kini, hujung minggunya lebih bermakna.
+
+[warmly] Rasa sunyi? Hubungi seseorang hari ini. Satu mesej kecil boleh mengubah hari anda. Saya Doktor Azren.
