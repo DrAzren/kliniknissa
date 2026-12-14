@@ -1,0 +1,29 @@
+# Kencing Malam: Bukan Salah Anak — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tujuh tahun" -> "7 tahun", "lima tahun" -> "5 tahun", "enam hingga lapan cawan" -> "6–8 cawan", "enam bulan" -> "6 bulan", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[curious] Anak masih kencing malam, walaupun sudah besar? Jangan marah dulu.
+
+[storytelling] Adik Amir, tujuh tahun. Cuti sekolah ini, dia tak mahu tidur di rumah nenek. Rupanya, dia malu, kerana masih kencing malam.
+
+[worried] Hampir setiap pagi, tilamnya basah. Ayahnya pernah memarahinya, dan Amir semakin murung.
+
+[serious] Doktor memeriksa, dan menerangkan... Amir sihat. Ini kencing malam biasa.
+
+[warmly] Kencing malam boleh diatasi. Ini lima perkara yang ibu bapa perlu tahu.
+
+Satu. Kencing malam biasa pada kanak-kanak. Ia bukan kerana malas atau degil. Badan anak masih belum matang untuk menahan kencing ketika tidur nyenyak.
+
+Dua. Jangan marah atau menghukum. Ia boleh memburukkan keadaan. Puji usaha anak, bukan hanya malam yang kering.
+
+Tiga. Minum cukup air pada waktu siang, kira-kira enam hingga lapan cawan. Elakkan minuman berkafein, seperti teh, kopi, dan minuman bergas.
+
+Empat. Kencing sebelum tidur. Pastikan anak mudah ke tandas waktu malam, dengan lampu kecil di laluan.
+
+Lima. Selepas umur lima tahun, doktor boleh membantu, dengan alat penggera kencing malam, atau ubat jika sesuai.
+
+[reassuring] Jumpa doktor jika anak kembali kencing malam selepas enam bulan kering, rasa pedih ketika kencing, sering dahaga, atau siang pun basah.
+
+[relieved] Dengan alat penggera, Amir kering beberapa minggu kemudian. Akhirnya, dia tidur di rumah nenek dengan gembira.
+
+[warmly] Anak masih kencing malam? Bukan salah dia. Sabar, dan dapatkan bantuan. Saya Doktor Azren.

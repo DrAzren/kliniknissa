@@ -1,0 +1,29 @@
+# Kebimbangan Sosial: Lebih Daripada Pemalu — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "dua puluh empat tahun" -> "24 tahun", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[gently] Musim jamuan akhir tahun, tapi anda rasa takut untuk hadir? Mungkin ini lebih daripada sekadar pemalu.
+
+[storytelling] Encik Faris, dua puluh empat tahun, baru mula bekerja. Setiap kali bercakap dalam mesyuarat, jantungnya berdebar, dan tangannya berpeluh.
+
+[sad] Dia risau orang akan menilainya. Jemputan makan malam syarikat, dia tolak, dan dia semakin jauh dari rakan sekerja.
+
+[serious] Doktor mendengar, dan menerangkan... Faris mengalami kebimbangan sosial.
+
+[warmly] Kebimbangan sosial boleh dirawat. Ini lima perkara yang perlu anda tahu.
+
+Satu. Ia bukan sekadar pemalu. Ia rasa takut yang kuat dan berterusan, bahawa orang lain akan menilai anda.
+
+Dua. Tandanya: jantung berdebar, berpeluh, menggeletar, atau muka merah. Ramai juga risau berhari-hari sebelum sesuatu majlis.
+
+Tiga. Mengelak melegakan seketika, tapi lama-kelamaan, ketakutan menjadi semakin besar.
+
+Empat. Mulakan dengan langkah kecil. Bertegur sapa dengan seorang rakan, tarik nafas perlahan, dan fokus pada perbualan, bukan pada diri sendiri.
+
+Lima. Terapi bercakap, terutamanya terapi kognitif tingkah laku, adalah rawatan paling berkesan. Ubat kadang-kadang membantu.
+
+[reassuring] Jika kebimbangan mengganggu kerja atau pelajaran, atau anda juga rasa murung, jumpa doktor, dan dapatkan bantuan.
+
+[relieved] Selepas beberapa sesi terapi, Faris hadir ke jamuan akhir tahun. Masih gementar, tapi kini dia boleh berbual dan tersenyum.
+
+[warmly] Takut berdepan orang ramai? Anda tidak lemah, dan ia boleh dibantu. Saya Doktor Azren.

@@ -1,0 +1,29 @@
+# Kencing Pedih: Jangkitan Saluran Kencing — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga puluh lima tahun" -> "35 tahun", "lapan jam" -> "8 jam", "dua hari" -> "2 hari", "Doktor Azren" -> "Dr. Azren".
+# Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
+
+[concerned] Kencing terasa pedih, dan asyik nak ke tandas? Mungkin ada jangkitan saluran kencing.
+
+[storytelling] Puan Suraya, tiga puluh lima tahun. Cuti sekolah, dia memandu lapan jam pulang ke kampung. Sepanjang jalan, dia kurang minum, dan menahan kencing.
+
+[worried] Esoknya, setiap kali kencing terasa pedih dan panas. Dia asyik ke tandas, dan air kencingnya keruh.
+
+[serious] Doktor memeriksa air kencingnya, dan sahkan... Suraya ada jangkitan pundi kencing.
+
+[warmly] Jangkitan ini sangat biasa, terutama pada wanita. Ini lima perkara yang perlu anda tahu.
+
+Satu. Wanita lebih mudah dijangkiti, kerana saluran kencingnya lebih pendek.
+
+Dua. Tandanya: pedih atau panas ketika kencing, kerap rasa nak kencing, air kencing keruh atau berbau, dan sakit di bawah perut.
+
+Tiga. Minum air secukupnya, dan berehat. Parasetamol boleh melegakan sakit. Jangkitan yang ringan kadang-kadang pulih sendiri dalam beberapa hari.
+
+Empat. Antibiotik hanya jika doktor nasihatkan. Jika diberi, makan ikut arahan sehingga habis.
+
+Lima. Untuk mencegah, jangan tahan kencing, minum cukup air, cebok dari depan ke belakang, dan kencing selepas hubungan intim.
+
+[serious] Jumpa doktor segera jika demam, menggigil, sakit di pinggang, muntah, ada darah dalam air kencing, atau anda sedang hamil.
+
+[relieved] Dua hari kemudian, pedihnya hilang. Kini, Suraya tidak lagi menahan kencing.
+
+[warmly] Kencing pedih? Jangan tahan, jangan tunggu. Saya Doktor Azren.
