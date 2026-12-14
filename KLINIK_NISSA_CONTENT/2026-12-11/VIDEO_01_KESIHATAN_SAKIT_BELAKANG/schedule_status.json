@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-11_VIDEO_01_KESIHATAN_SAKIT_BELAKANG_sakit-belakang",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request (\"Jadualkan hari ini\", 2026-12-14). AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable (no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 466976865,
+      "publish_at": "2026-12-14T16:20:00+08:00",
+      "timezone": "Asia/Kuala_Lumpur",
+      "networks": {
+        "facebook": "REEL",
+        "instagram": "REEL (showReelOnFeed true, isAiGenerated false)",
+        "tiktok": "PUBLIC_TO_EVERYONE (isAigc false, commercial off, autoAddMusic false)"
+      },
+      "caption": "caption_instagram.txt",
+      "auto_publish": true,
+      "media": {
+        "higgsfield_video_media_id": "1862501d-d105-45db-b775-fb7694161be9",
+        "higgsfield_thumbnail_media_id": "67a4072a-19f0-4899-ba3b-6c4b676a3f68",
+        "higgsfield_credits": 0
+      }
+    }
+  ],
   "suggested_tiktok_title": "Sakit belakang: rehat atau bergerak?",
   "elevenlabs": {
     "flow_id": "uRmpxHWL3rAD7Rw2BPFz",

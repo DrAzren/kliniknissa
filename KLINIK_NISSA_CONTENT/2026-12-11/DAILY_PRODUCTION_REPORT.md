@@ -7,7 +7,7 @@ The user approved option **A** ("A, ~4,415: suara sahaja, 1 take setiap video.")
 - New voice, 1 take each, no retries.
 - Music reused from `jenis-nyamuk`; all SFX reused (no new SFX).
 
-Topics were checked against all 61 earlier topics on every branch; none repeat. No helpline number. **No clinic CTA.** **Not scheduled** (schedule only when the user asks).
+Topics were checked against all 61 earlier topics on every branch; none repeat. No helpline number. **No clinic CTA.** **Scheduled** on Metricool for Mon 14 Dec at the user's request (see below).
 
 Shared code: `animasi/src/topics/_kit/kit.tsx` gained 7 icons: comb, louse, nit, hot pack, squat lift, runner, group. Topics registered in `src/topics/index.ts`: `sakit-belakang`, `kesunyian`, `kutu-kepala`.
 
@@ -71,7 +71,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 7 icons: comb, louse, nit,
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈2,207.3 credits** (estimate before approval: ~4,415 for option A)
@@ -87,3 +87,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 7 icons: comb, louse, nit,
 - The render gain step brought all three to −14.0 to −14.5 LUFS; no separate voice leveling was needed.
 - Layout checks on stills led to small fixes before render: the video 1 thumbnail kicker was shortened so it fits on one line, and the diagnosis stamps in videos 1 and 2 were resized and moved below the 3-line captions.
 - Pronunciation could not be checked automatically. Please listen for: bonet, tuaman, kangkang, regangan, WHO, sukarelawan, perapi, tengkuk.
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-14 ~10:00: "Jadualkan hari ini". Scheduled for today, Monday 14 Dec. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Mon 14 Dec 12:20 | VIDEO_03 Kutu Kepala | 466976649 | TikTok 12:00 2nd-best hour, FB 12:00 2nd; parents at lunch (10:00, the top hour, had already started when the request came in) |
+| Mon 14 Dec 16:20 | VIDEO_01 Sakit Belakang | 466976865 | TikTok 16:00 strong, IG 16:00 among the top hours, FB steady; end of the work day |
+| Mon 14 Dec 18:50 | VIDEO_02 Kesunyian | 466977027 | TikTok 18:00 top hour, IG 19:00 top hour; quieter evening viewing for a reflective topic |
+
+Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits; sizes verified equal to local files); Metricool copied it to its own storage. Medical review is still pending: please check before 12:20.

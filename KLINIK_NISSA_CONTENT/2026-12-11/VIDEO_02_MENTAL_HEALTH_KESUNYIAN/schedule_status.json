@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-11_VIDEO_02_MENTAL_HEALTH_KESUNYIAN_kesunyian",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request (\"Jadualkan hari ini\", 2026-12-14). AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable (no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 466977027,
+      "publish_at": "2026-12-14T18:50:00+08:00",
+      "timezone": "Asia/Kuala_Lumpur",
+      "networks": {
+        "facebook": "REEL",
+        "instagram": "REEL (showReelOnFeed true, isAiGenerated false)",
+        "tiktok": "PUBLIC_TO_EVERYONE (isAigc false, commercial off, autoAddMusic false)"
+      },
+      "caption": "caption_instagram.txt",
+      "auto_publish": true,
+      "media": {
+        "higgsfield_video_media_id": "b2b76510-0add-47f0-a3d2-ab726e7ec9ee",
+        "higgsfield_thumbnail_media_id": "2a35c0b5-993f-4f86-87e8-c4475709482e",
+        "higgsfield_credits": 0
+      }
+    }
+  ],
   "suggested_tiktok_title": "Kesunyian: bila sunyi jadi bahaya",
   "elevenlabs": {
     "flow_id": "uRmpxHWL3rAD7Rw2BPFz",
