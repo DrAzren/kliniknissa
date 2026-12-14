@@ -146,7 +146,7 @@ export type KIconName =
   | 'tapemeasure' | 'belly' | 'plate' | 'wallet' | 'coins' | 'card' | 'dice' | 'lotion' | 'clipper' | 'pregnant'
   | 'colon' | 'sausage' | 'stooltube' | 'handwash' | 'door' | 'repeat' | 'toilet' | 'footstool' | 'fruit' | 'star'
   | 'mirror' | 'glucometer' | 'flower' | 'quran' | 'otoscope' | 'cottonbud'
-  | 'comb' | 'louse' | 'nit' | 'hotpack' | 'squat' | 'runner' | 'group';
+  | 'comb' | 'louse' | 'nit' | 'hotpack' | 'squat' | 'runner' | 'group' | 'bladder' | 'lamp' | 'sweat' | 'wetbed';
 
 export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?: string}> = ({name, size = 120, f = 0, text}) => {
   const w = '#fff', nv = C.navy, y = C.yellow;
@@ -1819,6 +1819,59 @@ export const KIcon: React.FC<{name: KIconName; size?: number; f?: number; text?:
                 <path d={`M ${(x as number) - 22} ${i === 2 ? 112 : 104} Q ${x} ${i === 2 ? 58 : 50} ${(x as number) + 22} ${i === 2 ? 112 : 104} Z`} fill={col as string} />
               </g>
             ))}
+          </g>
+        );
+      case 'bladder': {
+        const g = 0.5 + 0.5 * Math.abs(Math.sin(f / 5));
+        return (
+          <g>
+            <path d="M 30 14 Q 22 34 30 44" stroke="#F2CC8F" strokeWidth={7} fill="none" strokeLinecap="round" />
+            <path d="M 90 14 Q 98 34 90 44" stroke="#F2CC8F" strokeWidth={7} fill="none" strokeLinecap="round" />
+            <path d="M 60 40 Q 98 40 98 74 Q 98 100 66 102 L 54 102 Q 22 100 22 74 Q 22 40 60 40 Z" fill="#F29CBC" />
+            <path d="M 60 50 Q 86 52 88 74 Q 86 92 64 94" stroke="#fff" strokeWidth={5} fill="none" opacity={0.5} strokeLinecap="round" />
+            <rect x={54} y={100} width={12} height={18} rx={5} fill="#F29CBC" />
+            <g opacity={g}>
+              <path d="M 8 66 l 10 -6 M 6 82 l 12 0 M 8 98 l 10 6" stroke={RED} strokeWidth={5} strokeLinecap="round" />
+              <path d="M 112 66 l -10 -6 M 114 82 l -12 0 M 112 98 l -10 6" stroke={RED} strokeWidth={5} strokeLinecap="round" />
+            </g>
+          </g>
+        );
+      }
+      case 'lamp': {
+        const g = 0.75 + 0.25 * Math.sin(f / 7);
+        return (
+          <g>
+            <circle cx={60} cy={56} r={46} fill={y} opacity={0.22 * g} />
+            <rect x={36} y={74} width={48} height={40} rx={8} fill={w} />
+            <rect x={50} y={84} width={20} height={10} rx={4} fill="#B8C3D6" />
+            <path d="M 40 74 Q 34 34 60 26 Q 86 34 80 74 Z" fill={y} opacity={g} />
+            <circle cx={60} cy={56} r={10} fill="#fff" opacity={g} />
+          </g>
+        );
+      }
+      case 'sweat': {
+        const d = (f * 1.4) % 30;
+        return (
+          <g>
+            <circle cx={60} cy={60} r={42} fill={SKIN} />
+            <circle cx={46} cy={56} r={5} fill={nv} /><circle cx={74} cy={56} r={5} fill={nv} />
+            <path d="M 46 82 Q 52 76 60 82 Q 68 88 74 82" stroke={nv} strokeWidth={4} fill="none" strokeLinecap="round" />
+            <ellipse cx={34} cy={72} rx={8} ry={5} fill={RED} opacity={0.35} /><ellipse cx={86} cy={72} rx={8} ry={5} fill={RED} opacity={0.35} />
+            <path d={`M 96 ${22 + d} q 8 12 0 16 q -8 -4 0 -16 Z`} fill="#7FC8F8" opacity={1 - d / 34} />
+            <path d={`M 22 ${30 + ((d + 15) % 30)} q 7 10 0 14 q -7 -4 0 -14 Z`} fill="#7FC8F8" opacity={1 - ((d + 15) % 30) / 34} />
+          </g>
+        );
+      }
+      case 'wetbed':
+        return (
+          <g>
+            <rect x={8} y={34} width={14} height={76} rx={5} fill="#7A5236" />
+            <rect x={14} y={66} width={100} height={26} rx={8} fill={C.violet[3]} />
+            <rect x={22} y={52} width={34} height={18} rx={9} fill={w} />
+            <ellipse cx={78} cy={72} rx={22} ry={7} fill="#F6D54A" opacity={0.85} />
+            <path d="M 52 66 Q 70 56 112 60 L 112 66 Z" fill={C.violet[1]} />
+            <rect x={104} y={60} width={10} height={50} rx={4} fill="#7A5236" />
+            <path d="M 74 94 q 5 8 0 11 q -5 -3 0 -11 Z" fill="#F6D54A" />
           </g>
         );
       case 'lungs':

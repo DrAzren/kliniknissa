@@ -1,4 +1,4 @@
-# Kencing Pedih: Jangkitan Saluran Kencing — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Kencing Pedih: Jangkitan Saluran Kencing — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 85.68 s, generation r6w4c4bBHouqTQBsSvmA)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tiga puluh lima tahun" -> "35 tahun", "lapan jam" -> "8 jam", "dua hari" -> "2 hari", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 

@@ -1,4 +1,6 @@
-# 2026-12-14 — 3 video animasi — DRAF, MENUNGGU "OK jana" (0 kredit digunakan)
+# 2026-12-14 — 3 video animasi — SIAP (pilihan A; ≈2,219.3 kredit ElevenLabs, 0 Higgsfield)
+
+> Diluluskan: "OK jana, 1 take setiap video" (pilihan tidak dinyatakan, diambil sebagai **A**: suara sahaja, muzik & SFX diguna semula). Kredit sebenar TTS: 719.93 + 757.92 + 741.43 = **2,219.28**. Scribe 0. ElevenLabs Flow `y3XxMRvOrlk1sRvk86r3`. Lihat `DAILY_PRODUCTION_REPORT.md`.
 
 Konsep sama seperti batch sebelum ini:
 - Remotion `animasi/`, gaya Violet Flat SVG, avatar `dr-azren`, kit `src/topics/_kit/kit.tsx`.

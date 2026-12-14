@@ -1,0 +1,222 @@
+{
+ "id": "jangkitan-kencing",
+ "title": "Kencing Pedih: Jangkitan Saluran Kencing",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Kencing terasa pedih, dan asyik nak ke tandas? Mungkin ada jangkitan saluran kencing.\n\n[storytelling] Puan Suraya, tiga puluh lima tahun. Cuti sekolah, dia memandu lapan jam pulang ke kampung. Sepanjang jalan, dia kurang minum, dan menahan kencing.\n\n[worried] Esoknya, setiap kali kencing terasa pedih dan panas. Dia asyik ke tandas, dan air kencingnya keruh.\n\n[serious] Doktor memeriksa air kencingnya, dan sahkan... Suraya ada jangkitan pundi kencing.\n\n[warmly] Jangkitan ini sangat biasa, terutama pada wanita. Ini lima perkara yang perlu anda tahu.\n\nSatu. Wanita lebih mudah dijangkiti, kerana saluran kencingnya lebih pendek.\n\nDua. Tandanya: pedih atau panas ketika kencing, kerap rasa nak kencing, air kencing keruh atau berbau, dan sakit di bawah perut.\n\nTiga. Minum air secukupnya, dan berehat. Parasetamol boleh melegakan sakit. Jangkitan yang ringan kadang-kadang pulih sendiri dalam beberapa hari.\n\nEmpat. Antibiotik hanya jika doktor nasihatkan. Jika diberi, makan ikut arahan sehingga habis.\n\nLima. Untuk mencegah, jangan tahan kencing, minum cukup air, cebok dari depan ke belakang, dan kencing selepas hubungan intim.\n\n[serious] Jumpa doktor segera jika demam, menggigil, sakit di pinggang, muntah, ada darah dalam air kencing, atau anda sedang hamil.\n\n[relieved] Dua hari kemudian, pedihnya hilang. Kini, Suraya tidak lagi menahan kencing.\n\n[warmly] Kencing pedih? Jangan tahan, jangan tunggu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow y3XxMRvOrlk1sRvk86r3, generation r6w4c4bBHouqTQBsSvmA, 85.68 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "suraya",
+   "marker": "Puan Suraya"
+  },
+  {
+   "id": "pedih",
+   "marker": "Esoknya setiap"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor memeriksa"
+  },
+  {
+   "id": "lima",
+   "marker": "Jangkitan ini sangat"
+  },
+  {
+   "id": "wanita",
+   "marker": "Satu Wanita",
+   "n": 1,
+   "label": "Wanita lebih mudah"
+  },
+  {
+   "id": "tanda",
+   "marker": "Dua Tandanya",
+   "n": 2,
+   "label": "Tanda jangkitan"
+  },
+  {
+   "id": "rawat",
+   "marker": "Tiga Minum",
+   "n": 3,
+   "label": "Minum air & rehat"
+  },
+  {
+   "id": "antibiotik",
+   "marker": "Empat Antibiotik",
+   "n": 4,
+   "label": "Antibiotik ikut doktor"
+  },
+  {
+   "id": "cegah",
+   "marker": "Lima Untuk",
+   "n": 5,
+   "label": "Cara mencegah"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jumpa doktor segera"
+  },
+  {
+   "id": "pulih",
+   "marker": "Dua hari kemudian"
+  },
+  {
+   "id": "penutup",
+   "marker": "Kencing pedih Jangan"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Kencing terasa pedih",
+  "tandas",
+  "jangkitan saluran kencing",
+  "Puan Suraya",
+  "35 tahun",
+  "Cuti sekolah",
+  "8 jam",
+  "kampung",
+  "kurang minum",
+  "menahan kencing",
+  "pedih dan panas",
+  "keruh",
+  "jangkitan pundi kencing",
+  "sangat biasa",
+  "wanita",
+  "5 perkara",
+  "lebih pendek",
+  "pedih atau panas",
+  "kerap",
+  "berbau",
+  "bawah perut",
+  "Minum air",
+  "berehat",
+  "Parasetamol",
+  "pulih sendiri",
+  "beberapa hari",
+  "Antibiotik",
+  "doktor nasihatkan",
+  "sehingga habis",
+  "jangan tahan kencing",
+  "cukup air",
+  "depan ke belakang",
+  "hubungan intim",
+  "demam",
+  "menggigil",
+  "pinggang",
+  "muntah",
+  "darah",
+  "hamil",
+  "2 hari",
+  "hilang",
+  "Jangan tahan",
+  "jangan tunggu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga puluh lima tahun": "35 tahun",
+  "lapan jam": "8 jam",
+  "dua hari": "2 hari",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "keys.mp3",
+    "at": "memandu lapan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pour.mp3",
+    "at": "kurang minum",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "flush.mp3",
+    "at": "asyik ke tandas",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "sting.mp3",
+    "at": "jangkitan pundi",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Wanita",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Tandanya",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Minum",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Antibiotik",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Untuk",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pour.mp3",
+    "at": "Minum air secukupnya",
+    "offset": 0.3,
+    "volume": 0.4
+   },
+   {
+    "file": "chime.mp3",
+    "at": "pedihnya hilang",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "KENCING TERASA PEDIH?",
+  "headline": [
+   "JANGKITAN",
+   "KENCING"
+  ],
+  "highlight": "Jangan tahan, jangan tunggu",
+  "sub": "5 perkara yang perlu anda tahu",
+  "tags": []
+ }
+}

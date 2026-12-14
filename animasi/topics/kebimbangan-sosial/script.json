@@ -1,0 +1,215 @@
+{
+ "id": "kebimbangan-sosial",
+ "title": "Kebimbangan Sosial: Lebih Daripada Pemalu",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[gently] Musim jamuan akhir tahun, tapi anda rasa takut untuk hadir? Mungkin ini lebih daripada sekadar pemalu.\n\n[storytelling] Encik Faris, dua puluh empat tahun, baru mula bekerja. Setiap kali bercakap dalam mesyuarat, jantungnya berdebar, dan tangannya berpeluh.\n\n[sad] Dia risau orang akan menilainya. Jemputan makan malam syarikat, dia tolak, dan dia semakin jauh dari rakan sekerja.\n\n[serious] Doktor mendengar, dan menerangkan... Faris mengalami kebimbangan sosial.\n\n[warmly] Kebimbangan sosial boleh dirawat. Ini lima perkara yang perlu anda tahu.\n\nSatu. Ia bukan sekadar pemalu. Ia rasa takut yang kuat dan berterusan, bahawa orang lain akan menilai anda.\n\nDua. Tandanya: jantung berdebar, berpeluh, menggeletar, atau muka merah. Ramai juga risau berhari-hari sebelum sesuatu majlis.\n\nTiga. Mengelak melegakan seketika, tapi lama-kelamaan, ketakutan menjadi semakin besar.\n\nEmpat. Mulakan dengan langkah kecil. Bertegur sapa dengan seorang rakan, tarik nafas perlahan, dan fokus pada perbualan, bukan pada diri sendiri.\n\nLima. Terapi bercakap, terutamanya terapi kognitif tingkah laku, adalah rawatan paling berkesan. Ubat kadang-kadang membantu.\n\n[reassuring] Jika kebimbangan mengganggu kerja atau pelajaran, atau anda juga rasa murung, jumpa doktor, dan dapatkan bantuan.\n\n[relieved] Selepas beberapa sesi terapi, Faris hadir ke jamuan akhir tahun. Masih gementar, tapi kini dia boleh berbual dan tersenyum.\n\n[warmly] Takut berdepan orang ramai? Anda tidak lemah, dan ia boleh dibantu. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow y3XxMRvOrlk1sRvk86r3, generation 1GA6iO9t9IhuubXZobI1, 91.36 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "faris",
+   "marker": "Encik Faris"
+  },
+  {
+   "id": "tolak",
+   "marker": "Dia risau orang"
+  },
+  {
+   "id": "diagnosis",
+   "marker": "Doktor mendengar"
+  },
+  {
+   "id": "lima",
+   "marker": "Kebimbangan sosial boleh"
+  },
+  {
+   "id": "bukan",
+   "marker": "Satu Ia",
+   "n": 1,
+   "label": "Bukan sekadar pemalu"
+  },
+  {
+   "id": "tanda",
+   "marker": "Dua Tandanya",
+   "n": 2,
+   "label": "Tanda kebimbangan"
+  },
+  {
+   "id": "elak",
+   "marker": "Tiga Mengelak",
+   "n": 3,
+   "label": "Mengelak memburukkan"
+  },
+  {
+   "id": "langkah",
+   "marker": "Empat Mulakan",
+   "n": 4,
+   "label": "Langkah kecil"
+  },
+  {
+   "id": "terapi",
+   "marker": "Lima Terapi",
+   "n": 5,
+   "label": "Terapi bercakap"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jika kebimbangan mengganggu"
+  },
+  {
+   "id": "pulih",
+   "marker": "Selepas beberapa sesi"
+  },
+  {
+   "id": "penutup",
+   "marker": "Takut berdepan"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "jamuan akhir tahun",
+  "takut",
+  "pemalu",
+  "Encik Faris",
+  "24 tahun",
+  "baru mula bekerja",
+  "mesyuarat",
+  "berdebar",
+  "berpeluh",
+  "menilainya",
+  "makan malam",
+  "tolak",
+  "semakin jauh",
+  "kebimbangan sosial",
+  "boleh dirawat",
+  "5 perkara",
+  "bukan sekadar pemalu",
+  "kuat dan berterusan",
+  "menilai anda",
+  "jantung berdebar",
+  "menggeletar",
+  "muka merah",
+  "berhari-hari",
+  "Mengelak",
+  "seketika",
+  "semakin besar",
+  "langkah kecil",
+  "Bertegur sapa",
+  "tarik nafas",
+  "perbualan",
+  "Terapi bercakap",
+  "terapi kognitif tingkah laku",
+  "paling berkesan",
+  "Ubat",
+  "kerja atau pelajaran",
+  "murung",
+  "jumpa doktor",
+  "bantuan",
+  "beberapa sesi terapi",
+  "gementar",
+  "tersenyum",
+  "orang ramai",
+  "tidak lemah",
+  "dibantu",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "dua puluh empat tahun": "24 tahun",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "heart.mp3",
+    "at": "jantungnya berdebar",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "phone.mp3",
+    "at": "Jemputan makan",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "sting.mp3",
+    "at": "mengalami kebimbangan",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Ia",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Tandanya",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Mengelak",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Mulakan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Terapi",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "heart.mp3",
+    "at": "jantung berdebar berpeluh",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "chime.mp3",
+    "at": "berbual dan tersenyum",
+    "offset": 0,
+    "volume": 0.8
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "TAKUT KE MAJLIS?",
+  "headline": [
+   "KEBIMBANGAN",
+   "SOSIAL"
+  ],
+  "highlight": "Lebih daripada pemalu",
+  "sub": "5 perkara yang perlu anda tahu",
+  "tags": []
+ }
+}

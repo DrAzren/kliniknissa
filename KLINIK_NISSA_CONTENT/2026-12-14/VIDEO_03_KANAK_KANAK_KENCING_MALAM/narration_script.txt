@@ -1,4 +1,4 @@
-# Kencing Malam: Bukan Salah Anak — narration DRAF (Dr Azren, ElevenLabs eleven_v4, belum dijana)
+# Kencing Malam: Bukan Salah Anak — narration (Dr Azren, ElevenLabs eleven_v4, 1 take, 89.92 s, generation WR7dMjnUHSwZZtooiWwb)
 # Tag [ ] ialah arahan emosi (tidak dibaca). Kapsyen: "tujuh tahun" -> "7 tahun", "lima tahun" -> "5 tahun", "enam hingga lapan cawan" -> "6–8 cawan", "enam bulan" -> "6 bulan", "Doktor Azren" -> "Dr. Azren".
 # Penutup pada skrin: "Video ini untuk pendidikan, bukan diagnosis."
 
