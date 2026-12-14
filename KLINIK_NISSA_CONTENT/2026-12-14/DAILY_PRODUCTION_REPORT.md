@@ -21,7 +21,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 4 icons: bladder, night la
   - #4 antibiotics only if a doctor advises; if given, finish the course as instructed
   - #5 prevention: don't hold urine, drink enough, wipe front to back, pee after sex
 - **Extra:** see a doctor urgently for fever, shivering, flank pain, vomiting, blood in urine, or pregnancy. Pain gone 2 days later.
-- **Voice:** 1 take, 85.68 s (generation `r6w4c4bBHouqTQBsSvmA`).
+- **Voice:** 1 take, 85.68 s (generation `r6w4c4bBHouqTQBsSvmA`), −14.7 LUFS.
 - **Duration / tech:** 86.25 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (71 MB), AAC 48 kHz, **−14.0 LUFS**, TP −1.1 dB.
 - **SFX (all reused):** keys ("memandu lapan jam"), pour ("kurang minum", "Minum air"), flush ("asyik ke tandas"), sting, pop on #1–#5, chime, whoosh.
 - **Medical review:** PENDING.
@@ -38,7 +38,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 4 icons: bladder, night la
   - #4 small steps: greet one friend, slow breathing, focus on the conversation, not yourself
   - #5 talking therapy, especially CBT, works best; medicine sometimes helps
 - **Extra:** see a doctor if it disrupts work or study, or if you also feel low (no helpline number, per the user). Faris attends the year-end dinner after a few therapy sessions.
-- **Voice:** 1 take, 91.36 s (generation `1GA6iO9t9IhuubXZobI1`).
+- **Voice:** 1 take, 91.36 s (generation `1GA6iO9t9IhuubXZobI1`), −17.1 LUFS (a quieter take than usual).
 - **Duration / tech:** 92.00 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (76 MB), AAC 48 kHz, **−14.0 LUFS**, TP −0.9 dB.
 - **Audio fix:** the render's gain step stopped at −15.3 LUFS (true-peak limit), so the final audio was re-normalized with two-pass `loudnorm` (I −14, TP −1.0, linear); video stream copied unchanged.
 - **SFX (all reused):** heart ("jantungnya berdebar", "jantung berdebar"), phone ("Jemputan"), sting, pop on #1–#5, chime, whoosh.
@@ -56,7 +56,7 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 4 icons: bladder, night la
   - #4 pee before bed; easy night access to the toilet with a small night light
   - #5 after age 5 a doctor can help with a bedwetting alarm, or medicine if suitable
 - **Extra:** see a doctor if wetting returns after 6 dry months, pain when peeing, constant thirst, or daytime wetting. Amir is dry a few weeks after using the alarm and sleeps at his grandmother's.
-- **Voice:** 1 take, 89.92 s (generation `WR7dMjnUHSwZZtooiWwb`).
+- **Voice:** 1 take, 89.92 s (generation `WR7dMjnUHSwZZtooiWwb`), −13.6 LUFS.
 - **Duration / tech:** 90.47 s, 1080×1920, 30 fps, H.264 2-pass 6.4 Mbps (75 MB), AAC 48 kHz, **−14.0 LUFS**, TP −1.5 dB.
 - **SFX (all reused):** tick ("Hampir setiap pagi"), sting, pop on #1–#5, alarm ("alat penggera"), chime, whoosh.
 - **Medical review:** PENDING.
