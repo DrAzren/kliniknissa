@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-14_VIDEO_02_MENTAL_HEALTH_KEBIMBANGAN_SOSIAL_kebimbangan-sosial",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Not scheduled. Schedule on Metricool only when the user asks (AI-generated label OFF, commercial content OFF, made for kids OFF)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request on 2026-12-22 (AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable, no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 480119998,
+      "uuid": "5567656573784771270",
+      "publish_at": "2026-12-22T19:50:00+08:00",
+      "networks": [
+        "facebook REEL",
+        "instagram REEL (shown on feed)",
+        "tiktok PUBLIC_TO_EVERYONE"
+      ],
+      "higgsfield_media": {
+        "video": "f90c6a78-fce9-4e6f-aea2-35ba6eecbe5b",
+        "thumbnail": "e0c96b10-d82b-4013-bc25-ee993c5962bf"
+      },
+      "is_ai_generated": false,
+      "commercial_content": false,
+      "auto_add_music": false
+    }
+  ],
   "suggested_tiktok_title": "Kebimbangan sosial: lebih daripada pemalu",
   "elevenlabs": {
     "flow_id": "y3XxMRvOrlk1sRvk86r3",
@@ -23,5 +42,5 @@
     "scribe_credits": 0
   },
   "higgsfield_credits": 0,
-  "notes": "Medical review still pending."
+  "notes": "Scheduled 2026-12-22. Medical review still pending."
 }

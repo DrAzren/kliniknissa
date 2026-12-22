@@ -88,3 +88,14 @@ Shared code: `animasi/src/topics/_kit/kit.tsx` gained 4 icons: bladder, night la
 - This container's Chromium path differs from earlier sessions; renders used `REMOTION_BROWSER=/opt/pw-browsers/chromium_headless_shell` (no code change).
 - Layout checks on stills led to small fixes before render: the diagnosis stamps were moved below the 2-line captions and resized, the "Wanita lebih mudah" title was moved down under a 3-line caption, small grid labels were enlarged, and a red heart icon on a red tile was moved to a navy tile so it shows.
 - Pronunciation could not be checked automatically. Please listen for: pundi, cebok, menggigil, parasetamol, menggeletar, kognitif, gementar, tilam, kafein, penggera, degil.
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-22 ~17:15: "Jadualkan hari ini". These videos had not been scheduled before (status was READY_NOT_SCHEDULED; no Metricool post for these topics existed). Scheduled for today, Tuesday 22 Dec. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Tue 22 Dec 18:20 | VIDEO_01 Jangkitan Kencing | 480119460 | TikTok 18:00 best hour left today, FB 18:00 still strong; after work |
+| Tue 22 Dec 19:50 | VIDEO_02 Kebimbangan Sosial | 480119998 | IG 19:00 top hour of the day, FB and TikTok 19:00 still good; quieter evening viewing |
+| Tue 22 Dec 20:50 | VIDEO_03 Kencing Malam | 480120325 | TikTok and FB 20:00 still solid; parents at home around the children's bedtime |
+
+The day's top hours (10:00, 12:00) had already passed when the request came in. Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits); sizes on Higgsfield and on Metricool's own storage verified equal to the local files. Medical review is still pending: please check before 18:20.
