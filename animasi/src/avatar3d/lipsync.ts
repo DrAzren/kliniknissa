@@ -93,7 +93,7 @@ export const mouthAt = (wf: WordsFile, t: number): {s: Shape; talk: number} => {
 };
 
 /** Campurkan gerak bibir ke dalam mood semasa: senyum/sedih masih kelihatan pada hujung bibir. */
-export const speak = (f: FaceParams, m: {s: Shape; talk: number}, gain = 1): FaceParams => {
+export const speak = (f: FaceParams, m: {s: Shape; talk: number}, gain = 1.25): FaceParams => {
   const [u, l, w, r] = m.s;
   const k = Math.min(1, (u + l) * 9) * m.talk;
   const closed = m.talk * (1 - Math.min(1, (u + l) * 30));

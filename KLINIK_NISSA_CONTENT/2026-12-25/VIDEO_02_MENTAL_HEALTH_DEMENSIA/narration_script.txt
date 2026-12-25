@@ -2,13 +2,13 @@
 # Suara: klon "Dr Azren" (lN6exnzhuXDOyNQfsVSR), eleven_v4, 1 take
 [concerned] Mak asyik tanya soalan yang sama? Jangan terus kata, "Biasalah, dah tua."
 
-[storytelling] Nenek Rokiah, tujuh puluh dua tahun. Cuti sekolah ini, anaknya Aida pulang ke kampung, dan perasan sesuatu. Periuk hangus di dapur. Nama cucu tertukar. Suatu petang, Mak pergi ke kedai... dan tak jumpa jalan pulang.
+[storytelling] Mak Rokiah, tujuh puluh dua tahun. Cuti sekolah ini, anaknya Aida pulang ke kampung, dan perasan sesuatu. Periuk hangus di dapur. Nama cucu tertukar. Suatu petang, dia pergi ke kedai... dan tak jumpa jalan pulang.
 
-[serious] Aida bawa Mak jumpa doktor. Selepas beberapa pemeriksaan, doktor sahkan... Nenek Rokiah ada demensia. Di Malaysia, kira-kira satu daripada sepuluh warga emas mengalaminya.
+[serious] Aida membawanya jumpa doktor. Selepas beberapa pemeriksaan, doktor sahkan... Mak Rokiah ada demensia. Di Malaysia, kira-kira satu daripada sepuluh warga emas mengalaminya.
 
 Ini lima perkara yang keluarga perlu tahu.
 
-Satu. Demensia bukan proses tua yang biasa. Sekali-sekala lupa letak kunci, itu biasa. Sesat di jalan yang biasa dilalui, itu petanda.
+Satu. Demensia bukan proses penuaan biasa. Sekali-sekala lupa di mana letak kunci, itu biasa. Sesat di jalan yang biasa dilalui, itu petanda.
 
 Dua. Bukan ingatan sahaja. Susah cari perkataan, keliru masa dan tempat, atau perangai berubah.
 
@@ -20,6 +20,6 @@ Lima. Jaga penjaga juga. Bergilir dengan adik-beradik. Penjaga yang letih mudah 
 
 [urgent] Kalau warga emas tiba-tiba keliru, itu kecemasan. Bawa ke hospital segera.
 
-[hopeful] Demensia belum ada penawar, tapi rawatan dan sokongan boleh membantu. Aida labelkan almari, dan memasak bersama Mak setiap petang. Mak mungkin lupa nama... tapi dia tahu dia disayangi.
+[hopeful] Demensia belum ada penawar, tapi rawatan dan sokongan boleh membantu. Aida labelkan almari, dan memasak bersama ibunya setiap petang. Mak Rokiah mungkin lupa nama... tapi dia tahu dia disayangi.
 
 [warmly] Lupa yang mengganggu hidup, jangan dibiarkan. Bawa mereka jumpa doktor. Saya Doktor Azren.

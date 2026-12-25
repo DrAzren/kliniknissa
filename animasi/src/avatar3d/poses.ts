@@ -36,6 +36,8 @@ export const POSES3D = {
   hug: pose(arm([0.72, 5.2, 0.9], [-0.94, 0.2, 0.12], [0, 0, -1], 'flat', [1, -0.4, 0]), arm([0.62, 4.85, 0.94], [-0.94, 0.1, 0.12], [0, 0, -1], 'flat', [1, -0.4, 0]), [0.05, 0, 0], [0.12, 0, 0]),
   /** tangan terletak di bahu orang di sebelah (kanan penonton) */
   shoulder: pose(arm([1.95, 5.1, 0.45], [0.85, -0.35, 0.2], [-0.3, -0.92, 0.1], 'flat', [0.1, -1, -0.5]), DOWN, [0, 0.05, -0.06], [0.06, 0.2, -0.05]),
+  /** tangan di bahu kanak-kanak yang berdiri di sebelah */
+  childShoulder: pose(arm([1.72, 4.5, 0.42], [0.72, -0.62, 0.22], [-0.45, -0.85, 0.1], 'flat', [0.3, -0.4, -1]), DOWN, [0, 0.04, -0.05], [0.12, 0.28, -0.06]),
 } satisfies Record<string, PoseDef>;
 export type Pose3D = keyof typeof POSES3D;
 

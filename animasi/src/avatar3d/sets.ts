@@ -160,12 +160,12 @@ const room = (wall: string, wallTop: string, floor: string, skirting = '#ffffff'
 const klinik = (): Set3D => {
   const g = room('#CDBFF0', '#E9E2FB', '#D9B99A');
   const w = windowGroup(3.4, 4.2);
-  w.position.set(3.1, 9.2, -5.35);
+  w.position.set(3.1, 7.75, -5.35);
   g.add(w);
   // papan tanda palang hijau generik
-  put(g, rbox(2.1, 2.1, 0.16, 0.4), mat('#ffffff', 0.7), [-3.2, 10.6, -5.3]);
-  put(g, rbox(0.46, 1.35, 0.14, 0.1), mat(C.green, 0.6), [-3.2, 10.6, -5.17]);
-  put(g, rbox(1.35, 0.46, 0.14, 0.1), mat(C.green, 0.6), [-3.2, 10.6, -5.16]);
+  put(g, rbox(2.1, 2.1, 0.16, 0.4), mat('#ffffff', 0.7), [-3.2, 8.7, -5.3]);
+  put(g, rbox(0.46, 1.35, 0.14, 0.1), mat(C.green, 0.6), [-3.2, 8.7, -5.17]);
+  put(g, rbox(1.35, 0.46, 0.14, 0.1), mat(C.green, 0.6), [-3.2, 8.7, -5.16]);
   // almari & rak
   const wood = mat('#B98663', 0.75);
   put(g, rbox(3.2, 3.6, 1.2, 0.14), mat('#ffffff', 0.75), [-3.9, 1.8, -4.6]);

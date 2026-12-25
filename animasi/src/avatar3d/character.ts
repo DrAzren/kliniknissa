@@ -85,6 +85,9 @@ export class Character {
   private neckY: number;
   private skinMat: THREE.MeshStandardMaterial;
   private mouthY: number;
+  /** bucu baju di bawah pinggang: kekal menegak walaupun badan membongkok, supaya kain sarung tidak tertembus */
+  private hems: {pos: THREE.BufferAttribute; base: Float32Array; idx: number[]; w: number[]}[] = [];
+  private hemKey = '';
 
   constructor(readonly preset: Preset3D, ref = 1) {
     const kind = (this.kind = kindOf(preset));
@@ -152,8 +155,18 @@ export class Character {
       o.position.y = -b.hip[1];
       return o;
     };
-    t.main.forEach((m) => inBody(m, top));
-    t.trim.forEach((m) => inBody(m, trim, false));
+    const withHem = (o: THREE.Mesh) => {
+      const pos = o.geometry.getAttribute('position') as THREE.BufferAttribute;
+      const base = (pos.array as Float32Array).slice();
+      const idx: number[] = [], w: number[] = [];
+      for (let i = 0; i < base.length; i += 3) {
+        const k = smooth(b.hip[1] + 0.15, b.hip[1] - 0.9, base[i + 1]);
+        if (k > 0) idx.push(i), w.push(k);
+      }
+      if (idx.length) this.hems.push({pos, base, idx, w});
+    };
+    t.main.forEach((m) => withHem(inBody(m, top)));
+    t.trim.forEach((m) => withHem(inBody(m, trim, false)));
     t.inner.forEach((m) => inBody(m, std('#F4F1EC', 0.9)));
     t.skin.forEach((m) => inBody(m, skin));
     if (preset.stethoscope) {
@@ -290,11 +303,32 @@ export class Character {
     if (color && amount) this.skinMat.color.lerp(new THREE.Color(color), amount);
   }
 
+  private straightenHem(L: V3) {
+    const key = L.map((v) => v.toFixed(3)).join();
+    if (!this.hems.length || key === this.hemKey) return;
+    this.hemKey = key;
+    const m = new THREE.Matrix4().makeRotationFromEuler(this.spine.rotation).invert();
+    const v = new THREE.Vector3();
+    const oy = this.body.hip[1];
+    for (const h of this.hems) {
+      const a = h.pos.array as Float32Array;
+      h.idx.forEach((i, j) => {
+        const x = h.base[i], y = h.base[i + 1] - oy, z = h.base[i + 2];
+        v.set(x, y, z).applyMatrix4(m);
+        a[i] = mix(x, v.x, h.w[j]);
+        a[i + 1] = mix(y, v.y, h.w[j]) + oy;
+        a[i + 2] = mix(z, v.z, h.w[j]);
+      });
+      h.pos.needsUpdate = true;
+    }
+  }
+
   update(st: CharState) {
     const {face, pose} = st;
     const L = add(st.lean, pose.lean);
     this.spine.rotation.set(L[0], L[1], L[2]);
     this.spine.scale.set(1, 1, 1 + st.breath * 0.012);
+    this.straightenHem(L);
     const H = add(st.head, pose.head);
     this.headPivot.rotation.set(H[0] - L[0] * 0.5, H[1], H[2] - L[2] * 0.6, 'YXZ');
     this.headPivot.position.y = this.neckY - this.body.hip[1] + st.breath * 0.012;

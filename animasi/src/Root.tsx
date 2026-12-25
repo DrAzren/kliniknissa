@@ -1,4 +1,5 @@
 import React from 'react';
+import {Idea1, Idea2, Idea3} from './avatar3d/Ideas25';
 import {Composition, Still, CalculateMetadataFunction} from 'remotion';
 import {Video, CoverStill, VideoProps, COVER_INTRO, TAIL} from './Video';
 import {AvatarSheet} from './AvatarSheet';
@@ -23,6 +24,9 @@ export const Root: React.FC = () => (
     <Still id="Cover" component={CoverStill} width={W} height={H} defaultProps={{topic: 'dunia-tanpa-kesihatan-mental', avatar: 'dr-azren'}} />
     <Composition id="Demo3D" component={Demo3D} width={W} height={H} fps={FPS} durationInFrames={DEMO_FRAMES} />
     <Still id="Cast3D" component={Cast3D} width={1920} height={1080} />
+    <Still id="Idea1" component={Idea1} width={W} height={H} />
+    <Still id="Idea2" component={Idea2} width={W} height={H} />
+    <Still id="Idea3" component={Idea3} width={W} height={H} />
     <Still id="AvatarSheet" component={AvatarSheet} width={1080} height={1920} defaultProps={{avatar: 'dr-azren'}} />
   </>
 );

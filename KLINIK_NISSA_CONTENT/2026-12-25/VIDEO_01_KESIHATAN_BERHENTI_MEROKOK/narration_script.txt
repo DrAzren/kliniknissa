@@ -2,9 +2,9 @@
 # Suara: klon "Dr Azren" (lN6exnzhuXDOyNQfsVSR), eleven_v4, 1 take
 [concerned] Azam berhenti merokok, tapi hari ketiga dah tewas? Itu bukan sebab anda lemah.
 
-[storytelling] Encik Hafiz, tiga puluh lapan tahun. Setiap tahun baharu, dia berazam berhenti merokok. Dia tukar ke vape, tapi tetap tak lepas. Suatu malam, anaknya bertanya, "Ayah, kenapa ayah selalu batuk?" Hafiz terdiam.
+[storytelling] Encik Zaki, tiga puluh lapan tahun. Setiap tahun baharu, dia berazam berhenti merokok. Dia tukar ke vape, tapi tetap tak lepas. Suatu malam, anaknya bertanya, "Ayah, kenapa ayah selalu batuk?" Zaki terdiam.
 
-[curious] Dia jumpa doktor, dan baru faham... Hafiz ketagih nikotin. Ada dalam rokok, dan dalam kebanyakan vape.
+[curious] Dia jumpa doktor, dan baru faham... Zaki ketagih nikotin. Ada dalam rokok, dan dalam kebanyakan vape.
 
 [serious] Ini lima perkara yang perlu anda tahu.
 
@@ -20,6 +20,6 @@ Lima. Tergelincir sebatang tak bermakna gagal. Ramai orang mencuba beberapa kali
 
 [urgent] Tapi kalau sakit dada, sesak nafas, atau batuk berdarah, dapatkan rawatan segera.
 
-[hopeful] Selepas setahun berhenti, risiko serangan jantung turun kira-kira separuh berbanding perokok. Hafiz pilih tarikh, dan minta bantuan doktor. Tiga bulan kemudian, dia berlari di padang bersama anaknya.
+[hopeful] Selepas setahun berhenti, risiko serangan jantung turun kira-kira separuh berbanding perokok. Zaki pilih tarikh, dan minta bantuan doktor. Tiga bulan kemudian, dia berlari di padang bersama anaknya.
 
 [warmly] Tahun baharu ini, jangan berhenti seorang diri. Minta bantuan. Saya Doktor Azren.

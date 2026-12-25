@@ -91,7 +91,7 @@ export const Demo3D: React.FC = () => {
 };
 
 /** Bayang lembut di atas supaya kapsyen mudah dibaca di atas set 3D yang cerah. */
-export const TopShade: React.FC<{h?: number; a?: number}> = ({h = 720, a = 0.62}) => (
+export const TopShade: React.FC<{h?: number; a?: number}> = ({h = 760, a = 0.8}) => (
   <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: h, background: `linear-gradient(180deg, rgba(25,16,70,${a}) 0%, rgba(25,16,70,${a * 0.75}) 45%, rgba(25,16,70,0) 100%)`}} />
 );
 
