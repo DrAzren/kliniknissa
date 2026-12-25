@@ -384,7 +384,7 @@ const Doktor: React.FC<SceneProps> = (p) => {
         push={1.02}
         cam={{x: 0, y: 7.5, h: 12.9, pitch: 1}}
         actors={[{preset: CAST.azren, x: -1.95, yaw: 12, talk: true, mood: [[0, 'smile'], [aLebih - 8, 'serious'], [aMakan, 'worried']], pose: [[0, 'explain2'], [aLebih - 4, 'present']]}]}
-        extra={(k) => G(r(k, 0, () => K.monthCard('#E4629F', 23, 2.1, 1.9), 'Lebih\n4 minggu', aLebih - 2, 0.5), r(k, 1, () => K.plate3(), 'Susah\nmakan', aMakan - 3, 0.56), r(k, 2, () => K.bedMoon(), 'Susah\ntidur', aTidur - 1, 0.54))}
+        extra={(k) => G(r(k, 0, () => K.monthCard('#E4629F', 23, 2.1, 1.9), 'Lebih\n4 minggu', aLebih - 2, 0.42), r(k, 1, () => K.plate3(), 'Susah\nmakan', aMakan - 3, 0.56), r(k, 2, () => K.bedMoon(), 'Susah\ntidur', aTidur - 1, 0.54))}
       />
     );
   }
@@ -445,15 +445,15 @@ const Melambai: React.FC<SceneProps> = (p) => {
     <Shot
       p={p}
       set="pagar"
-      push={1.05}
-      cam={{x: 0, y: 5.75, h: 11.4, pitch: 2}}
+      push={1.03}
+      cam={{x: 0, y: 6.5, h: 13, pitch: 2}}
       actors={[
         {preset: CAST.murid, x: -2.65, z: -3.0, yaw: 24, mood: 'happy', pose: 'wave', carry: [once('bp2', () => backpack('#4F8FE8', '#2F6BC2'))], seed: 4},
         {preset: CAST.muridP, x: 2.7, z: -3.2, yaw: -22, mood: 'happy', pose: 'cheer', seed: 9},
         {preset: CAST.damia, x: -0.1, z: 1.3, yaw: 0, mood: [[0, 'smile'], [aLambai, 'joy']], pose: [[0, 'clasp'], [aLambai - 5, 'wave']], carry: [beg()], hold: {R: f > aLambai - 3 ? palmHeart('lam') : null}},
       ]}
       extra={(k) => G(
-        show(once('mg3', () => K.dayCard('3', 'MINGGU', '#2BB3A3', 1.55, 1.7)), k, 2, [-2.0, 7.9, 0.8], 0.95, {rot: [0, 0.1, 0.05]}),
+        show(once('mg3', () => K.dayCard('3', 'MINGGU', '#2BB3A3', 1.55, 1.7)), k, 2, [-2.25, 8.0, 0.8], 0.95, {rot: [0, 0.1, 0.05]}),
         confetti('mel', k, aLambai + 6, [0, 8.2, -0.4], 46),
       )}
     />
@@ -467,7 +467,7 @@ const Penutup: React.FC<SceneProps> = (p) => {
       p={p}
       set="studio"
       aSaya={aSaya}
-      azPose={[[0, 'explain2'], [aSaya - 4, 'heart']]}
+      azPose={[[0, 'clasp'], [aSaya - 4, 'heart']]}
       lines={[
         {a: at(p, 'bukan mengada', 0.6), node: <Pill text="Takut bukan mengada" bg="#ffffff" color={C.navy} size={52} />},
         {a: at(p, 'anak belajar', 2.6), node: <Pill text="Sokongan buat anak berani" bg={C.yellow} color={C.navy} size={52} />},

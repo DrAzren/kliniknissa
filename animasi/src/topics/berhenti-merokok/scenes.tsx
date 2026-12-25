@@ -178,7 +178,7 @@ const Satu: React.FC<SceneProps> = (p) => {
           put(g, rbox(6.3, 1.75, 0.28, 0.36), K.M('#ffffff', 0.6));
           const cal = K.monthCard('#2BB3A3', 20);
           still(cal, [-2.2, 0.02, 0.3], 0.72);
-          const t = text3('3–4 minggu', 0.82, GREEN, {flat: true, depth: 0.04, maxW: 3.9});
+          const t = text3('3–4 minggu', 0.74, GREEN, {flat: true, depth: 0.04, maxW: 3.5});
           t.position.set(0.95, 0, 0.16);
           g.add(cal, t);
           return g;

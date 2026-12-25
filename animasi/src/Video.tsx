@@ -7,7 +7,7 @@ import {AvatarPreset} from './components/Avatar';
 import avatars from '../config/avatars.json';
 import {C} from './theme';
 
-export type VideoProps = {topic: string; avatar: string; coverIntro: boolean; silent?: boolean};
+export type VideoProps = {topic: string; avatar: string; coverIntro: boolean; silent?: boolean; audioOnly?: boolean}; // audioOnly: tanpa gambar, untuk render bunyi yang cepat
 export const COVER_INTRO = 0.5;
 export const TAIL = 0.5;
 
@@ -17,7 +17,7 @@ export const getPreset = (id: string): AvatarPreset => {
   return p;
 };
 
-export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent}) => {
+export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent, audioOnly}) => {
   const {fps} = useVideoConfig();
   const T = TOPICS[topic];
   const preset = getPreset(avatar);
@@ -27,7 +27,7 @@ export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent})
   const offF = Math.round(off * fps);
   return (
     <AbsoluteFill style={{background: C.night[0]}}>
-      {scenes.map((s, i) => {
+      {audioOnly ? null : scenes.map((s, i) => {
         const from = offF + Math.round(s.start * fps);
         const isLast = i === scenes.length - 1;
         const to = isLast ? offF + Math.round((T.words.duration + (coverIntro ? 0 : TAIL)) * fps) : offF + Math.round(s.end * fps);
@@ -40,8 +40,8 @@ export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent})
           </Sequence>
         );
       })}
-      <Captions phrases={ph} offset={off} />
-      {coverIntro ? (
+      {audioOnly ? null : <Captions phrases={ph} offset={off} />}
+      {coverIntro && !audioOnly ? (
         <Sequence from={0} durationInFrames={offF} name="cover">
           <T.Cover preset={preset} script={T.script} />
         </Sequence>

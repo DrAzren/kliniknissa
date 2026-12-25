@@ -204,7 +204,7 @@ const Satu: React.FC<SceneProps> = (p) => {
         actors={[{preset: CAST.azren, x: -1.9, yaw: 10, talk: true, mood: [[0, 'smile'], [aBukan, 'serious']], pose: [[0, 'explain2'], [aBukan, 'stop']]}]}
         extra={(k) => G(
           show(once('br1', () => K.brain3()), k, 10, [1.7, 9.05, 0.4], 1.1, {rot: [0, -0.25 + 0.15 * Math.sin(k / 16), 0]}),
-          show(plaque('d1', () => K.hourglass3(), 'Penuaan biasa', {w: 2.9, h: 2.3, s: 0.72, at: [0, 0.32, 0.45], em: 0.4}), k, aBukan - 4, [1.75, 6.55, 0.6], 1, {rot: [0, -0.08, 0]}),
+          show(plaque('d1', () => K.hourglass3(), 'Penuaan biasa', {w: 2.9, h: 2.3, s: 0.72, at: [0, 0.32, 0.45], em: 0.36}), k, aBukan - 4, [1.75, 6.55, 0.6], 1, {rot: [0, -0.08, 0]}),
           show(once('br1x', () => K.cross3()), k, aBukan + 10, [2.68, 7.5, 1.5], 1.0, {bob: 0}),
         )}
       />
@@ -218,7 +218,7 @@ const Satu: React.FC<SceneProps> = (p) => {
         actors={[{preset: CAST.atok, x: -0.9, z: 0.7, yaw: [[0, -14], [aKunci, 16]], mood: [[0, 'curious'], [aKunci + 6, 'shock'], [aItu, 'joy']], pose: [[0, 'chin'], [aKunci - 4, 'shrug'], [aItu, 'thumbs']], look: [[0, [-0.04, 0]], [aKunci, [0.05, 0.02]]]}]}
         extra={(k) => G(
           show(once('ky', () => K.keys3()), k, aKunci - 6, [2.15, 7.9, 0.8], 1.55, {rot: [0, 0, 0.12 * Math.sin(k / 5)]}),
-          show(tag3('BIASA', '#1E9E8C', 0.62), k, aItu, [1.9, 5.95, 1.4], 1), tick3('biasa', k, aItu + 4, [2.95, 9.15, 1.4], true, 1.05),
+          show(tag3('BIASA', '#1E9E8C', 0.54), k, aItu, [1.92, 5.95, 1.4], 1), tick3('biasa', k, aItu + 4, [2.6, 9.2, 1.4], true, 0.95),
         )}
       />
     );
@@ -370,7 +370,7 @@ const Harapan: React.FC<SceneProps> = (p) => {
       actors={[
         {preset: CAST.rokiah, x: -2.6, z: 0.1, yaw: 14, mood: [[0, 'neutral'], [aBantu, 'smile']], pose: 'clasp'},
         {preset: CAST.aida, x: 2.6, z: 0, yaw: -14, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'clasp'], [aBantu, 'heart']]},
-        {preset: CAST.azren, x: 0, z: 1.2, talk: true, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'explain2'], [aTapi, 'explain']]},
+        {preset: CAST.azren, x: 0, z: 1.2, talk: true, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'clasp'], [aTapi, 'heart']]},
       ]}
       extra={(k) => G(
         show(plaque('hr', () => K.capsule3(), 'Rawatan', {w: 2.9, h: 2.0, s: 0.72, at: [0, 0.32, 0.45], em: 0.46}), k, aTapi + 4, [-1.75, 11.35, 0.5], 1, {seed: 1}),
@@ -464,7 +464,7 @@ const Penutup: React.FC<SceneProps> = (p) => (
     p={p}
     set="studio"
     aSaya={at(p, 'Saya Doktor Azren', 4)}
-    azPose={[[0, 'explain2'], [at(p, 'Saya Doktor Azren', 4) - 4, 'heart'], [at(p, 'Saya Doktor Azren', 4) + 26, 'thumbs']]}
+    azPose={[[0, 'clasp'], [at(p, 'Saya Doktor Azren', 4) - 4, 'heart'], [at(p, 'Saya Doktor Azren', 4) + 26, 'thumbs']]}
     lines={[
       {a: at(p, 'jangan dibiarkan', 1.8), node: <Pill text="Lupa mengganggu hidup?" bg="#ffffff" color={C.navy} size={52} />},
       {a: at(p, 'Bawa mereka', 2.8), node: <Pill text="Bawa mereka jumpa doktor" bg={C.yellow} color={C.navy} size={52} />},

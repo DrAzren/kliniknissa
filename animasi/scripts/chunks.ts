@@ -67,15 +67,22 @@ const parent = async () => {
       console.log(`${done}/${total} ${path.relative(path.join(ROOT, 'out'), job.out)} · ${((Date.now() - t0) / 60000).toFixed(1)} min`);
     }
   };
-  await Promise.all(Array.from({length: Number(arg('procs', '4'))}, worker));
+  // Bunyi dirender sekali untuk seluruh video (audioOnly: tanpa babak 3D), serentak dengan bahagian gambar.
+  const audio = async () => {
+    for (const {topic, dir} of info) {
+      const props = {...propsOf(topic), audioOnly: true};
+      const comp = await selectComposition({serveUrl, id: 'Video', inputProps: props, browserExecutable, chromiumOptions});
+      await renderMedia({serveUrl, composition: comp, inputProps: props, outputLocation: path.join(dir, 'audio.wav'), codec: 'wav', concurrency: 1, browserExecutable, chromiumOptions});
+      console.log(`bunyi ${topic} siap · ${((Date.now() - t0) / 60000).toFixed(1)} min`);
+    }
+  };
+  await Promise.all([...Array.from({length: Number(arg('procs', '4'))}, worker), audio()]);
   for (const {topic, dir, frames} of info) {
     const list = path.join(dir, 'list.txt');
     const files = fs.readdirSync(dir).filter((f) => /^\d+\.mp4$/.test(f)).sort();
     fs.writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
     const vid = path.join(dir, 'video.mp4'), wav = path.join(dir, 'audio.wav'), final = path.join(ROOT, 'out', topic, 'dr-azren.mp4');
     execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', vid]);
-    const comp = await selectComposition({serveUrl, id: 'Video', inputProps: propsOf(topic), browserExecutable, chromiumOptions});
-    await renderMedia({serveUrl, composition: comp, inputProps: propsOf(topic), outputLocation: wav, codec: 'wav', browserExecutable, chromiumOptions});
     const m = loudness(wav);
     // Naikkan ke -14 LUFS; limiter hanya menyentuh puncak yang melepasi kira-kira -1.4 dB (contohnya bila suara asal perlahan).
     const gain = -14 - m.I + (-14 - m.I > -1.05 - m.tp ? 0.2 : 0);

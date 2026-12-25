@@ -68,7 +68,7 @@ export const Five3D: React.FC<{p: SceneProps; word: string; aFive: number; set?:
       five.position.set(1.66, 7.95, 0.2);
       five.scale.setScalar(Math.max(0.001, k));
       five.rotation.y = (1 - Math.min(1, k)) * 2.2 - 0.16 + 0.05 * Math.sin(f / 14);
-      return G(five, show(once(`five|${word}`, () => text3(word, 0.86, '#ffffff', {depth: 0.16, bevel: 0.03, maxW: 3.0})), f, aFive + 6, [1.66, 5.65, 0.5], 1, {rot: [0, -0.12, 0]}));
+      return G(five, show(once(`five|${word}`, () => text3(word, 0.86, '#ffffff', {depth: 0.16, bevel: 0.03, maxW: 3.0})), f, aFive + 6, [1.66, 4.3, 0.5], 1, {rot: [0, -0.12, 0]}));
     }}
   />
 );
