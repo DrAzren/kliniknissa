@@ -257,10 +257,10 @@ const Tiga: React.FC<SceneProps> = (p) => {
         (bat.userData.set as (v: number) => void)(lvl);
         (bat.userData.label as (u: boolean) => void)(k >= aPeluang - 2);
         return G(
-          show(bat, k, 8, [1.7, 9.6, 0.5], 0.9, {rot: [0, -0.1, 0.03 * Math.sin(k * 0.9) * (drain < 0.4 && k < aKaun ? 1 : 0)]}),
-          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.5, h: 1.18, s: 0.54, em: 0.265}), k, aKaun, [1.6, 8.25, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.5, h: 1.18, s: 0.54, em: 0.265}), k, aTamp, [1.6, 6.95, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.5, h: 1.18, s: 0.5, em: 0.265}), k, aGula, [1.6, 5.65, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
+          show(bat, k, 8, [1.7, 9.78, 0.5], 0.88, {rot: [0, -0.1, 0.03 * Math.sin(k * 0.9) * (drain < 0.4 && k < aKaun ? 1 : 0)]}),
+          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.5, h: 1.12, s: 0.52, em: 0.265}), k, aKaun, [1.6, 8.17, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.5, h: 1.12, s: 0.52, em: 0.265}), k, aTamp, [1.6, 6.86, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.5, h: 1.12, s: 0.48, em: 0.265}), k, aGula, [1.6, 5.55, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
         );
       }}
     />
@@ -314,7 +314,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
   const X = [-2.35, 0, 2.35], Y = [5.6, 6.18, 6.76];
   const hop = (a: number, i: number): [number, number] => {
     const u = clamp01((f - a) / 14);
-    return [lerp(X[i], X[i + 1], ease(u)), lerp(Y[i], Y[i + 1], u) + 1.3 * Math.sin(Math.PI * u)];
+    return [lerp(X[i], X[i + 1], ease(u)), lerp(Y[i], Y[i + 1], u) + 0.64 * Math.sin(Math.PI * u)];
   };
   const fall = ramp(f, aTer + 2, 9) * (1 - ramp(f, aTak + 8, 12));
   const [x, y] = f < aRamai + 4 ? [X[0], Y[0]] : f < aKali + 4 ? hop(aRamai + 4, 0) : hop(aKali + 4, 1);
@@ -391,13 +391,13 @@ const Setahun: React.FC<SceneProps> = (p) => {
         const half = lerp(full, 2.7, ramp(k, aSep - 6, 18));
         const beat = 1 + 0.09 * Math.max(0, Math.sin(k / 3.2));
         return G(
-          show(once('stT', () => { const g = new THREE.Group(); const t = text3('Risiko serangan\njantung', 0.42, '#ffffff', {flat: true, depth: 0.05}); g.add(t); return g; }), k, aRisiko - 10, [1.52, 9.6, 0.3], 1, {bob: 0}),
-          bar3('rokok', full, [0.72, 2.5, -0.9], '#E5404B', 1.3), bar3('henti', half, [2.5, 2.5, -0.9], '#3FD0A8', 1.3),
-          show(once('sh1', () => heart('#FF6B7F')), k, aRisiko, [0.72, 2.5 + full + 0.62, 0.2], 0.62 * beat, {bob: 0}),
-          show(once('sh2', () => heart('#7BE7C4')), k, aRisiko + 4, [2.5, 2.5 + half + 0.62, 0.2], 0.62, {bob: 0}),
-          show(once('sl1', () => text3('Perokok', 0.37, '#ffffff', {flat: true, depth: 0.05})), k, aRisiko - 6, [0.72, 2.05, 0.5], 1, {bob: 0}),
-          show(once('sl2', () => text3('1 tahun\nberhenti', 0.37, '#ffffff', {flat: true, depth: 0.05})), k, aRisiko - 2, [2.5, 1.85, 0.5], 1, {bob: 0}),
-          show(once('ssep', () => text3('½', 1.3, '#1E1A4A', {depth: 0.12, bevel: 0.02, maxW: 1.1})), k, aSep + 4, [2.5, 3.85, -0.35], 1, {bob: 0}),
+          show(once('stT', () => { const g = new THREE.Group(); const t = text3('Risiko serangan\njantung', 0.4, '#ffffff', {flat: true, depth: 0.05}); g.add(t); return g; }), k, aRisiko - 10, [1.44, 9.6, 0.3], 1, {bob: 0}),
+          bar3('rokok', full, [0.62, 2.5, -0.9], '#E5404B', 1.3), bar3('henti', half, [2.36, 2.5, -0.9], '#3FD0A8', 1.3),
+          show(once('sh1', () => heart('#FF6B7F')), k, aRisiko, [0.62, 2.5 + full + 0.62, 0.2], 0.62 * beat, {bob: 0}),
+          show(once('sh2', () => heart('#7BE7C4')), k, aRisiko + 4, [2.36, 2.5 + half + 0.62, 0.2], 0.62, {bob: 0}),
+          show(once('sl1', () => text3('Perokok', 0.34, '#ffffff', {flat: true, depth: 0.05})), k, aRisiko - 6, [0.6, 2.05, 0.5], 1, {bob: 0}),
+          show(once('sl2', () => text3('1 tahun\nberhenti', 0.34, '#ffffff', {flat: true, depth: 0.05})), k, aRisiko - 2, [2.36, 1.87, 0.5], 1, {bob: 0}),
+          show(once('ssep', () => text3('½', 1.3, '#1E1A4A', {depth: 0.12, bevel: 0.02, maxW: 1.1})), k, aSep + 4, [2.36, 3.85, -0.35], 1, {bob: 0}),
         );
       }}
     />

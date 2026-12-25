@@ -12,7 +12,7 @@ Status: **PENDING doctor review.** Baris bertanda **Semak** perlu disahkan oleh 
 | 7 | Tanya dengan lembut: mungkin dibuli, takut ke tandas, tak faham pelajaran | AAP *School avoidance* | **Semak:** kes buli yang serius atau kecederaan tidak dihurai. |
 | 8 | Jumpa doktor kalau berlarutan lebih 4 minggu, atau mengganggu makan dan tidur | MSD Manual (kriteria sekurang-kurangnya 4 minggu); NHS | **Semak:** sebahagian sumber menasihatkan lebih awal (2–3 minggu). |
 | 9 | Sakit perut disertai demam atau muntah = periksa segera | Nasihat keselamatan umum | **Semak:** senarai dipermudahkan. |
-| 10 | Kulit video: "Sekolah buka 4 Januari" | RTM / KPM (sesi persekolahan 2027) | — |
+| 10 | Kulit video: "Sekolah buka 4 Januari" | RTM / KPM (sesi persekolahan 2027; Kumpulan A dan B mula pada tarikh yang sama) | — |
 | 11 | Cerita: lukis hati di tapak tangan; minggu ketiga Damia melambai sendiri | — | Cerita rekaan. |
 
 Panduan KKM khusus untuk topik ini belum dijumpai atau disemak. Cerita adalah rekaan. Kad penutup: "Video ini untuk pendidikan, bukan diagnosis." Tiada CTA klinik.
