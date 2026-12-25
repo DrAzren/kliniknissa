@@ -1,0 +1,28 @@
+{
+  "video_id": "2026-12-25_VIDEO_02_MENTAL_HEALTH_DEMENSIA_demensia",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, made for kids OFF, TikTok auto-music OFF."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Demensia: bukan sekadar pelupa",
+  "elevenlabs": {
+    "flow_id": "K1rduiLagavMzCVsMyIs",
+    "tts_generation_id": "dPbiRjAcUD2DSkbDuGfd",
+    "tts_credits": 751.92,
+    "tts_duration_s": 90.28,
+    "sfx": {
+      "file": "fry, sting, pop, keys, tick, siren, heart, chime diguna semula sahaja (0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
+  "notes": "Medical review still pending."
+}

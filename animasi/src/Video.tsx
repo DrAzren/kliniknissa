@@ -18,7 +18,7 @@ export const getPreset = (id: string): AvatarPreset => {
 };
 
 export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent, audioOnly}) => {
-  const {fps} = useVideoConfig();
+  const {fps, durationInFrames} = useVideoConfig();
   const T = TOPICS[topic];
   const preset = getPreset(avatar);
   const scenes = sceneTimings(T.script, T.words);
@@ -30,7 +30,8 @@ export const Video: React.FC<VideoProps> = ({topic, avatar, coverIntro, silent, 
       {audioOnly ? null : scenes.map((s, i) => {
         const from = offF + Math.round(s.start * fps);
         const isLast = i === scenes.length - 1;
-        const to = isLast ? offF + Math.round((T.words.duration + (coverIntro ? 0 : TAIL)) * fps) : offF + Math.round(s.end * fps);
+        // babak akhir sampai ke bingkai terakhir (tempoh video dibundarkan ke atas), supaya tiada bingkai kosong di hujung
+        const to = isLast ? durationInFrames : offF + Math.round(s.end * fps);
         const Comp = T.scenes[s.id];
         if (!Comp) throw new Error(`Babak "${s.id}" tiada komponen`);
         return (

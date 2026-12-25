@@ -11,8 +11,8 @@ export const Cover: React.FC = () => (
     stage={{
       cam: {x: 0, y: 9.95, h: 13.6, pitch: 1},
       actors: [
-        {preset: CAST.zaki, x: -1.85, z: -0.1, yaw: 14, mood: 'worried', pose: 'cough', flip: true},
-        {preset: CAST.azren, x: 1.85, z: -0.1, yaw: -10, mood: 'smile', pose: 'heart'},
+        {preset: CAST.zaki, x: -1.85, z: -0.1, yaw: 14, mood: 'worried', pose: 'chin', flip: true},
+        {preset: CAST.azren, x: 1.85, z: -0.1, yaw: -10, mood: 'smile', pose: 'clasp'},
       ],
       extra: () => G(still(cigarette(), [0, 5.75, 1.7], 0.6, [0, 0, 0.55]), still(banSign(), [0, 5.75, 2.0], 1.0)),
     }}

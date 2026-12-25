@@ -84,9 +84,9 @@ const parent = async () => {
     const vid = path.join(dir, 'video.mp4'), wav = path.join(dir, 'audio.wav'), final = path.join(ROOT, 'out', topic, 'dr-azren.mp4');
     execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', vid]);
     const m = loudness(wav);
-    // Naikkan ke -14 LUFS; limiter hanya menyentuh puncak yang melepasi kira-kira -1.4 dB (contohnya bila suara asal perlahan).
+    // Naikkan ke -14 LUFS; limiter hanya menyentuh puncak yang melepasi kira-kira -1.9 dB (contohnya bila suara asal perlahan).
     const gain = -14 - m.I + (-14 - m.I > -1.05 - m.tp ? 0.2 : 0);
-    const af = `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=level=false:limit=0.85:attack=3:release=60,aresample=48000`;
+    const af = `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=level=false:limit=0.80:attack=3:release=60,aresample=48000`;
     execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', final]);
     const a = loudness(final);
     const n = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets,width,height,r_frame_rate:format=duration', '-of', 'csv=p=0', final]).toString().trim().replace(/\n/g, ' ');

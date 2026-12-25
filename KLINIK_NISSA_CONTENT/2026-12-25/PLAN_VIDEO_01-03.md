@@ -1,6 +1,6 @@
-# 2026-12-25 — 3 idea video animasi (gaya baharu: avatar 3D) — DRAF
+# 2026-12-25 — 3 video animasi (gaya baharu: avatar 3D)
 
-> Status: menunggu "OK jana". Belum ada kredit digunakan (ElevenLabs 0, Higgsfield 0).
+> Status: SIAP, belum dijadualkan. Pilihan A+ diluluskan pada 25 Dis 2026. Kredit sebenar: ElevenLabs ≈2,231.9, Higgsfield 0. Butiran dalam `DAILY_PRODUCTION_REPORT.md`.
 
 ## Gaya baharu: avatar 3D daripada kod
 - Semua muka manusia (Dr. Azren dan setiap watak cerita) ialah avatar 3D yang dibina dengan kod (`three.js` dalam Remotion, folder `animasi/src/avatar3d/`). Tiada imej AI dan tiada kredit Higgsfield.
@@ -29,7 +29,7 @@
 
 Skrip penuh: `VIDEO_0N_*/narration_script.txt`.
 
-## Babak 3D (dibina selepas "OK jana")
+## Babak 3D
 - **01:** ruang tamu waktu malam (Zaki batuk, anaknya bertanya) → klinik → studio untuk #1–#5 dengan prop 3D (kalendar 3 hari, ombak, tampalan dan gula-gula getah, cawan kopi, sebatang rokok patah) → padang (berlari bersama anak).
 - **02:** dapur kampung (periuk hangus) → jalan kampung waktu senja → klinik → studio untuk #1–#5 (kunci, tanda soal, botol ubat, belon dialog, dua tangan bergilir) → dapur dengan almari berlabel.
 - **03:** bilik tidur waktu pagi → pintu pagar sekolah → klinik → studio untuk #1–#5 (perut, uniform dan beg, pelukan, kalendar, belon dialog) → pintu pagar, Damia melambai dengan hati kecil di tapak tangan.

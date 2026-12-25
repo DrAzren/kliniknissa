@@ -1,0 +1,28 @@
+{
+  "video_id": "2026-12-25_VIDEO_03_KANAK_KANAK_TAKUT_KE_SEKOLAH_takut-ke-sekolah",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, made for kids OFF, TikTok auto-music OFF."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Anak takut ke sekolah: bukan mengada",
+  "elevenlabs": {
+    "flow_id": "K1rduiLagavMzCVsMyIs",
+    "tts_generation_id": "R8RxYIQvRNyJ8mmacql3",
+    "tts_credits": 727.43,
+    "tts_duration_s": 85.79,
+    "sfx": {
+      "file": "bell.mp3 (loceng sekolah, baharu, 2 s); alarm, pop, sting, footsteps, tick, brush, heart, chime diguna semula (0 kredit)",
+      "generation_id": "7yTapFvTK2VRzaii2mVy",
+      "credits": 3.33
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
+  "notes": "Medical review still pending."
+}
