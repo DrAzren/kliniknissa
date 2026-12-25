@@ -300,8 +300,8 @@ const Empat: React.FC<SceneProps> = (p) => {
       ]}
       extra={(k) => G(
         show(once('bolt4', () => K.cloud3('#5A5580', true)), k, 4, [0, 10.1, 0.4], 0.7, {out: aAyat - 8}), show(once('ban4', () => banSign()), k, 9, [0, 9.9, 1.6], 1.0, {out: aAyat - 8, bob: 0}),
-        show(once('teh', () => K.say3('Nak teh?', {tail: 'left', em: 0.62})), k, aAyat, [-1.1, 10.35, 1.2], 1, {out: aMasa - 3}),
-        show(plaque('e4d', () => K.hourglass3(), 'Beri masa', {w: 2.5, h: 2.1, s: 0.66, at: [0, 0.3, 0.45], em: 0.4}), k, aMasa, [0, 10.2, 1.0], 1, {out: aRutin - 3}),
+        show(once('teh', () => K.say3('Nak teh?', {tail: 'left', em: 0.62})), k, aAyat, [-1.1, 10.35, 1.2], 1, {out: aMasa - 9}),
+        show(plaque('e4d', () => K.hourglass3(), 'Beri masa', {w: 2.5, h: 2.1, s: 0.66, at: [0, 0.3, 0.45], em: 0.4}), k, aMasa, [0, 10.2, 1.0], 1, {out: aRutin - 9}),
         show(once('rut4', () => {
           const g = new THREE.Group();
           put(g, rbox(6.2, 1.75, 0.26, 0.34), K.M('#ffffff', 0.6));
