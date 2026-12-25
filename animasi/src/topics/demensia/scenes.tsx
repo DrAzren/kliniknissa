@@ -18,18 +18,18 @@ const q3 = (key: string, c: string, f: number, a: number, pos: P3, s: number, rz
 
 const Intro: React.FC<SceneProps> = (p) => {
   const aSoal = at(p, 'soalan', 1), aSama = at(p, 'yang sama', 1.5), aJangan = at(p, 'Jangan terus', 2.4), aBiasa = at(p, 'Biasalah', 3.6);
-  const say = (i: number, a: number, x: number, y: number, k: number) => show(once(`dm${i}`, () => K.say3('Dah makan?', {tail: 'left', em: 0.5, bg: i === 1 ? '#F6C945' : i === 2 ? '#FFB3CF' : '#ffffff'})), k, a, [x, y, 0.9 + i * 0.25], 1, {seed: i, out: aJangan - 3, rot: [0, 0, 0.03 * (i - 1)]});
+  const say = (i: number, a: number, x: number, y: number, k: number) => show(once(`dm${i}`, () => K.say3('Dah makan?', {tail: 'left', em: 0.44, bg: i === 1 ? '#F6C945' : i === 2 ? '#FFB3CF' : '#ffffff'})), k, a, [x, y, 1.4 - i * 0.25], 1, {seed: i, out: aJangan - 3, rot: [0, 0, 0.02 * (i - 1)]});
   return (
     <Shot
       p={p}
       set="studioPink"
       cam={{x: 0, y: 8.3, h: 14.4, pitch: 2}}
       actors={[
-        {preset: CAST.rokiah, x: -1.9, yaw: [[0, 8], [aJangan, 16]], mood: [[0, 'curious'], [aSama, 'worried']], pose: [[0, 'shrug'], [aSama, 'chin'], [aJangan, 'clasp']], talk: [[0, aJangan - 6]]},
+        {preset: CAST.rokiah, x: -1.9, yaw: [[0, 8], [aJangan, 16]], mood: [[0, 'curious'], [aSama, 'worried']], pose: [[0, 'explain2'], [aSama, 'chin'], [aJangan, 'clasp']], talk: [[0, aJangan - 6]]},
         {preset: CAST.azren, x: 1.85, yaw: -10, talk: [[aJangan - 2, 999]], mood: [[0, 'worried'], [aJangan, 'serious'], [aBiasa, 'worried']], pose: [[0, 'chin'], [aJangan, 'stop'], [aBiasa + 6, 'explain']], flip: true},
       ]}
       extra={(k) => G(
-        say(0, 2, -1.3, 11.45, k), say(1, aSoal - 2, 0.35, 10.75, k), say(2, aSama, 1.7, 11.75, k),
+        say(0, 2, -1.5, 10.1, k), say(1, aSoal - 2, -0.8, 11.05, k), say(2, aSama, -0.1, 12.0, k),
         show(once('biasa', () => K.say3('Biasalah, dah tua', {tail: 'right', em: 0.52, w: 5.4})), k, aBiasa - 2, [0, 11.25, 0.8], 1),
         show(once('biasaX', () => K.cross3()), k, aBiasa + 16, [2.75, 10.65, 1.5], 1.1, {bob: 0}),
       )}
