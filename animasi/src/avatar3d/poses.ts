@@ -48,7 +48,7 @@ export const POSES3D = {
   /** memegang gelas/objek di depan dada */
   offer: pose(arm([1.02, 5.3, 1.45], [-0.35, 0.72, 0.5], [-0.75, 0.1, -0.6], 'hold', [0.8, -1, 0]), DOWN, [0, 0, 0], [0, 0, 0]),
   /** mengacau periuk */
-  stir: pose(arm([0.72, 5.15, 1.75], [-0.45, 0.1, 0.9], [-0.7, 0.1, -0.7], 'hold', [0.9, -0.8, 0]), arm([1.35, 4.55, 1.0], [-0.1, -0.1, 1], [-0.2, -1, 0], 'relax'), [0.05, 0, 0], [0.12, 0, 0]),
+  stir: pose(arm([0.72, 5.7, 1.75], [-0.45, 0.1, 0.9], [-0.7, 0.1, -0.7], 'hold', [0.9, -0.8, 0]), arm([1.35, 4.55, 1.0], [-0.1, -0.1, 1], [-0.2, -1, 0], 'relax'), [0.05, 0, 0], [0.12, 0, 0]),
   /** menjinjing beg */
   carry: pose(arm([1.42, 3.95, 0.3], [0, -1, 0.05], [-1, 0, 0], 'fist', [0.6, 0, -1]), DOWN),
   /** memeluk orang di sebelah (kanan penonton): satu tangan di belakang, satu di lengan */

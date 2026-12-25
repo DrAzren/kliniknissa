@@ -10,6 +10,8 @@ const line = (s: string, depth: number, bevel: number) => {
   const k = `${s}|${depth}|${bevel}`;
   let g = cache.get(k);
   if (!g) {
+    const miss = [...s].filter((c) => !(json as {glyphs: Record<string, unknown>}).glyphs[c]);
+    if (miss.length) throw new Error(`text3: tiada bentuk huruf untuk ${JSON.stringify(miss.join(''))} dalam ${JSON.stringify(s)}`);
     // 0.72: TTFLoader menskalakan glif 100/72, jadi ini mengembalikan 1 = saiz em sebenar
     g = new TextGeometry(s, {font, size: 0.72, depth, curveSegments: 7, bevelEnabled: bevel > 0, bevelThickness: bevel, bevelSize: bevel * 0.7, bevelSegments: 3});
     g.computeBoundingBox();

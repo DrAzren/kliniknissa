@@ -217,6 +217,10 @@ import {SCENES as S54} from './demensia/scenes';
 import {Cover as Cover54} from './demensia/Cover';
 import script54 from '../../topics/demensia/script.json';
 import words54 from '../../topics/demensia/words.json';
+import {SCENES as S55} from './takut-ke-sekolah/scenes';
+import {Cover as Cover55} from './takut-ke-sekolah/Cover';
+import script55 from '../../topics/takut-ke-sekolah/script.json';
+import words55 from '../../topics/takut-ke-sekolah/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -280,5 +284,6 @@ export const TOPICS: Record<string, Topic> = {
   'kencing-malam': {script: script52 as ScriptFile, words: words52 as WordsFile, scenes: S52, Cover: Cover52},
   'berhenti-merokok': {script: script53 as ScriptFile, words: words53 as WordsFile, scenes: S53, Cover: Cover53},
   'demensia': {script: script54 as ScriptFile, words: words54 as WordsFile, scenes: S54, Cover: Cover54},
+  'takut-ke-sekolah': {script: script55 as ScriptFile, words: words55 as WordsFile, scenes: S55, Cover: Cover55},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };

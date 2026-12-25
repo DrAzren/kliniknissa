@@ -94,7 +94,7 @@ export const Stamp: React.FC<{f: number; a: number; top: string; big: string; su
     <div style={{position: 'absolute', left: 40, top: y, width: 1000, display: 'flex', justifyContent: 'center', transform: `scale(${s}) rotate(-5deg)`, opacity: interpolate(f - a + 6, [0, 3], [0, 1], clamp)}}>
       <div style={{background: C.navy, border: `10px solid ${C.labelPink}`, borderRadius: 40, padding: '24px 54px', textAlign: 'center', boxShadow: '0 30px 70px rgba(18,11,51,.6)'}}>
         <Txt size={38} color={C.violet[4]}>{top}</Txt>
-        <Txt size={bigSize} color={C.yellow} style={{lineHeight: 1.02, whiteSpace: 'nowrap'}}>{big}</Txt>
+        <Txt size={bigSize} color={C.yellow} style={{lineHeight: 1.02, whiteSpace: 'pre'}}>{big}</Txt>
         {sub ? <Txt size={44} color="#fff" style={{marginTop: 8}}>{sub}</Txt> : null}
       </div>
     </div>

@@ -219,10 +219,10 @@ const Dua: React.FC<SceneProps> = (p) => {
           water('front', k, lvl - 0.5, 2.3, {color: '#58B9FF', alpha: 0.42, amp: 0.3}),
           show(clk, k, aLalu + 2, [2.3, 9.45, 1.0], 1.05, {out: aTang - 5}),
           show(tag3('3–5 minit', '#1E1A4A', 0.46), k, aMin, [2.12, 7.8, 1.6], 0.94, {out: aTang - 5}),
-          pq(k, 'tangguh', () => K.hourglass3(), 'Tangguhkan', aTang, -2.38, 9.0, 0.68),
-          pq(k, 'air', () => K.glass3(), 'Minum air', aAir, 2.38, 9.0, 0.82),
-          pq(k, 'nafas', () => K.wind3(), 'Tarik nafas', aNafas, -2.38, 6.7, 0.8),
-          pq(k, 'lain', () => K.ball3(), 'Perkara lain', aLain, 2.38, 6.7, 0.95),
+          pq(k, 'tangguh', () => K.hourglass3(), 'Tangguhkan', aTang, -2.3, 9.0, 0.68),
+          pq(k, 'air', () => K.glass3(), 'Minum air', aAir, 2.3, 9.0, 0.82),
+          pq(k, 'nafas', () => K.wind3(), 'Tarik nafas', aNafas, -2.3, 6.7, 0.8),
+          pq(k, 'lain', () => K.ball3(), 'Perkara lain', aLain, 2.3, 6.7, 0.95),
         );
       }}
     />
@@ -235,7 +235,8 @@ const Tiga: React.FC<SceneProps> = (p) => {
     <Shot
       p={p}
       set="studioTeal"
-      cam={{x: 0, y: 7.45, h: 12.5, pitch: 1}}
+      push={1.02}
+      cam={{x: 0, y: 7.5, h: 12.8, pitch: 1}}
       actors={[{preset: CAST.azren, x: -1.95, yaw: 12, talk: true, mood: [[0, 'smile'], [aJangan, 'worried'], [aKaun, 'smile'], [aPeluang, 'happy']], pose: [[0, 'explain2'], [aJangan, 'stop'], [aKaun, 'present'], [aPeluang, 'thumbs']]}]}
       extra={(k) => {
         const bat = once('batT', () => {
@@ -244,7 +245,7 @@ const Tiga: React.FC<SceneProps> = (p) => {
           b.rotation.z = -Math.PI / 2;
           b.scale.setScalar(1.18);
           b.position.y = -0.18;
-          const [t, t2] = ['SEMANGAT', 'PELUANG ANDA'].map((s) => text3(s, 0.46, '#ffffff', {flat: true, depth: 0.05}));
+          const [t, t2] = ['SEMANGAT', 'PELUANG ANDA'].map((s) => text3(s, 0.46, '#ffffff', {flat: true, depth: 0.05, maxW: 3.1}));
           for (const o of [t, t2]) o.position.set(0, 0.86, 0.1);
           g.add(b, t, t2);
           g.userData.label = (up: boolean) => ((t.visible = !up), (t2.visible = up));
@@ -257,9 +258,9 @@ const Tiga: React.FC<SceneProps> = (p) => {
         (bat.userData.label as (u: boolean) => void)(k >= aPeluang - 2);
         return G(
           show(bat, k, 8, [1.7, 9.6, 0.5], 0.9, {rot: [0, -0.1, 0.03 * Math.sin(k * 0.9) * (drain < 0.4 && k < aKaun ? 1 : 0)]}),
-          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.3, h: 1.18, s: 0.54}), k, aKaun, [1.68, 8.25, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.3, h: 1.18, s: 0.54, em: 0.42}), k, aTamp, [1.68, 6.95, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.3, h: 1.18, s: 0.5, em: 0.42}), k, aGula, [1.68, 5.65, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.3, h: 1.18, s: 0.54}), k, aKaun, [1.64, 8.25, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.3, h: 1.18, s: 0.54, em: 0.42}), k, aTamp, [1.64, 6.95, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.3, h: 1.18, s: 0.5, em: 0.42}), k, aGula, [1.64, 5.65, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
         );
       }}
     />
@@ -281,8 +282,8 @@ const Empat: React.FC<SceneProps> = (p) => {
           {preset: CAST.kawan, x: lerp(6.6, 2.6, u), z: 0.2, yaw: -20, mood: 'smile', pose: 'offer', hold: {R: cigHand('kawan')}, wear: cigMouth('kawan', f), hide: f < aKawan - 12},
         ]}
         extra={(k) => G(
-          show(plaque('e4', () => K.coffee3(), 'Kopi', {w: 2.2, h: 2.15, s: 0.85, at: [0, 0.32, 0.45], em: 0.44}), k, aKopi, [-2.4, 9.15, 0.8], 1, {seed: 1, rot: [0, 0.12, 0], out: aKawan - 12}),
-          show(plaque('e4', () => K.cloud3(), 'Stres', {w: 2.2, h: 2.15, s: 0.72, at: [0, 0.42, 0.45], em: 0.44}), k, aStres, [2.4, 9.15, 0.8], 1, {seed: 2, rot: [0, -0.12, 0], out: aKawan - 12}),
+          show(plaque('e4', () => K.coffee3(), 'Kopi', {w: 2.1, h: 2.15, s: 0.85, at: [0, 0.32, 0.45], em: 0.44}), k, aKopi, [-2.28, 9.15, 0.8], 1, {seed: 1, rot: [0, 0.12, 0], out: aKawan - 12}),
+          show(plaque('e4', () => K.cloud3(), 'Stres', {w: 2.1, h: 2.15, s: 0.72, at: [0, 0.42, 0.45], em: 0.44}), k, aStres, [2.28, 9.15, 0.8], 1, {seed: 2, rot: [0, -0.12, 0], out: aKawan - 12}),
           show(once('e4ban', () => banSign()), k, aKawan + 12, [1.15, 6.7, 2.4], 0.72, {seed: 3}),
         )}
       />
@@ -327,7 +328,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
       cam={{x: 0, y: 7.7, h: 13.4, pitch: 1}}
       actors={[
         {
-          preset: CAST.zaki, scale: 0.42, x: x - 0.1 * fall, y: y + hopY + 0.5 * Math.sin(Math.PI * clamp01((f - aTer - 2) / 9)), z: 0.9, noShadow: true, tilt: [-20 * fall, 0],
+          preset: CAST.zaki, scale: 0.42, x: x - 0.1 * fall, y: y + hopY + 0.45 * Math.sin(Math.PI * clamp01((f - aTer - 1) / 8)) - 1.36 * fall, z: 0.9, noShadow: true, tilt: [-12 * fall, 0],
           yaw: [[0, 12], [aTer - 2, 48], [aTak + 14, 22], [aJaya - 4, 0]],
           mood: [[0, 'smile'], [aTer, 'shock'], [aTak - 4, 'pain'], [aTak + 10, 'serious'], [aJaya - 4, 'joy']],
           pose: [[0, 'down'], [aTer, 'headBoth'], [aTak + 10, 'azam'], [aJaya - 4, 'cheer']],
@@ -439,8 +440,8 @@ const Pulih: React.FC<SceneProps> = (p) => {
           const u = ((k + i * 9) % 24) / 24;
           return still(once(`dust${i}`, () => { const g = new THREE.Group(); put(g, K.sph(0.3), K.F('#EAF6D8', 0.7), [0, 0, 0], [0, 0, 0], false); return g; }), [x - 2.0 - 2.2 * u, 0.25 + 0.7 * u, 0.3 * (i % 2)], 0.35 + 0.8 * u * (1 - u) * 2);
         }),
-        show(once('ph1', () => heart('#FF5C86')), k, aAnak, [x + 0.35, 10.0, 0.4], 0.85, {rot: [0, 0, 0.1]}),
-        show(once('ph2', () => heart('#ffffff')), k, aAnak + 7, [x + 1.65, 9.2, 0.4], 0.5, {rot: [0, 0, -0.15], seed: 2}),
+        show(once('ph1', () => heart('#FF5C86')), k, aAnak, [x + 1.0, 9.1, 0.4], 0.8, {rot: [0, 0, 0.1]}),
+        show(once('ph2', () => heart('#ffffff')), k, aAnak + 7, [x + 2.35, 8.7, 0.4], 0.5, {rot: [0, 0, -0.15], seed: 2}),
       )}
     />
   );
@@ -452,7 +453,7 @@ const Penutup: React.FC<SceneProps> = (p) => (
     set="studio"
     aSaya={at(p, 'Saya Doktor Azren', 3.4)}
     lines={[
-      {a: at(p, 'jangan berhenti', 1.2), node: <Pill text="Jangan berhenti seorang diri" bg={C.navy} size={50} />},
+      {a: at(p, 'jangan berhenti', 1.2), node: <Pill text="Jangan berhenti seorang diri" bg="#ffffff" color={C.navy} size={50} />},
       {a: at(p, 'Minta bantuan', 2.6), node: <Pill text="Minta bantuan" bg={C.yellow} color={C.navy} size={58} />},
     ]}
     friends={[

@@ -3,7 +3,7 @@ import React from 'react';
 import * as THREE from 'three';
 import {Actor} from '../../avatar3d/actor';
 import {CAST} from '../../avatar3d/cast';
-import {clamp01, confetti, ease, G, lerp, once, P3, plaque, pop, pulse, ramp, show, Shot, smoke, still, sweat, tears} from '../../avatar3d/kit3d';
+import {clamp01, ease, G, lerp, once, P3, plaque, pop, pulse, ramp, show, Shot, smoke, still, sweat} from '../../avatar3d/kit3d';
 import {banSign, heart, qmark} from '../../avatar3d/props';
 import * as K from '../../avatar3d/props3';
 import {put, rbox} from '../../avatar3d/sets';
@@ -12,9 +12,7 @@ import {CUPBOARDS, stoveCounter} from '../../avatar3d/world';
 import {Stamp} from '../_kit/kit';
 import {at, C, Closing3D, driveIn, Five3D, Mid, Name, Pill, row3, SceneProps, tag3, tick3, useCurrentFrame} from '../_kit3d/shared';
 
-const SIT: Actor['legs'] = {R: {hip: 1.5, knee: 1.5, out: 0.1, foot: 0}, L: {hip: 1.5, knee: 1.5, out: 0.1, foot: 0}};
-void SIT;
-const clip = (key: string) => still(once(`clip|${key}`, () => K.clipboard3()), [0, -0.75, 0.32], 0.62, [Math.PI * 0.62, Math.PI, 0]);
+const clip = (key: string) => still(once(`clip|${key}`, () => K.clipboard3()), [0, -0.45, 0.45], 0.62, [Math.PI * 0.62, Math.PI, 0]);
 const bagHand = (key: string) => still(once(`bag|${key}`, () => K.shopBag()), [0, -0.62, 0.02], 0.8, [Math.PI, 0, 0]);
 const q3 = (key: string, c: string, f: number, a: number, pos: P3, s: number, rz: number, seed: number, out?: number) => show(once(`q|${key}`, () => qmark(c)), f, a, pos, s, {rot: [0, 0, rz], seed, bob: 0.1, out});
 
@@ -56,8 +54,8 @@ const Rokiah: React.FC<SceneProps> = (p) => {
         {preset: CAST.aida, x: lerp(6.6, 1.75, u), y: walk, z: 0.2, yaw: [[0, -34], [aPulang + 10, -18]], mood: [[0, 'happy'], [aSesuatu, 'worried']], pose: [[0, 'wave'], [aSesuatu - 4, 'heart']], hide: f < aAida - 14},
       ]}
       extra={(k) => G(
-        f >= aAida - 14 && still(once('lug', () => K.luggage3()), [lerp(8.5, 3.45, u), 0.02, 0.6], 0.72, [0, -0.35, 0.02 * Math.sin(k * 0.7) * (1 - u)]),
-        q3('r1', '#F6C945', k, aSesuatu, [-1.05, 9.7, 0.6], 0.6, -0.15, 1),
+        f >= aAida - 14 && still(once('lug', () => K.luggage3()), [lerp(8.3, 3.3, u), 0.02, 1.1], 0.78, [0, -0.35, 0.02 * Math.sin(k * 0.7) * (1 - u)]),
+        q3('r1', '#F6C945', k, aSesuatu, [0.15, 9.35, 0.6], 0.55, -0.15, 1),
       )}
     >
       <Name a={4} text="Mak Rokiah, 72 tahun" out={aSesuatu - 8} />
@@ -87,12 +85,12 @@ const Hangus: React.FC<SceneProps> = (p) => {
       p={p}
       set="ruangSiang"
       push={1.0}
-      cam={{x: 0, y: 6.6, h: 13.6, pitch: 3}}
+      cam={{x: 0, y: 7.2, h: 14.2, pitch: 3}}
       actors={[
         {preset: CAST.rokiah, x: -1.7, z: 0.5, yaw: 24, mood: [[0, 'curious']], pose: 'point', talk: true, look: [0.04, -0.03], flip: false},
         {preset: CAST.cucu, x: 1.9, z: 1.0, yaw: -22, mood: [[0, 'curious'], [aTukar, 'sad']], pose: [[0, 'down'], [aTukar, 'shrug']], look: [-0.04, 0.04]},
       ]}
-      extra={(k) => G(show(once('nama', () => K.say3('Ali? Amir? Adam?', {tail: 'left', em: 0.56})), k, aNama - 1, [0.6, 9.15, 1.4], 1))}
+      extra={(k) => G(show(once('nama', () => K.say3('Ali? Amir? Adam?', {tail: 'left', em: 0.52})), k, aNama - 1, [0.35, 10.1, 1.4], 1))}
     />
   );
 };
@@ -109,7 +107,7 @@ const Sesat: React.FC<SceneProps> = (p) => {
       set="jalanSenja"
       camFrames={26}
       push={1.0}
-      cam={[[0, {x: 0.3, y: 6.9, h: 13.2, pitch: 3}], [aTak - 6, {x: 0.15, y: 7.1, h: 11.4, pitch: 3}]]}
+      cam={[[0, {x: 0.3, y: 6.9, h: 13.2, pitch: 3}], [aTak - 6, {x: 0.15, y: 7.45, h: 12.4, pitch: 3}]]}
       actors={[
         {
           preset: CAST.rokiah, x: lerp(-3.6, 0, u), y: go ? 0.07 * Math.abs(Math.sin(f * 0.42)) : 0, z: 0.6, tilt: [0, go ? 1.6 * Math.sin(f * 0.42) : 0],
@@ -120,7 +118,7 @@ const Sesat: React.FC<SceneProps> = (p) => {
       ]}
       extra={(k) => G(
         show(once('sp', () => K.signpost3()), k, 0, [2.55, 0, -0.6], 0.9, {bob: 0}),
-        q3('s1', '#F6C945', k, aTak, [-1.75, 9.1, 0.6], 0.66, 0.2, 1), q3('s2', '#ffffff', k, aPulang, [1.35, 9.75, 0.4], 0.56, -0.2, 2), q3('s3', '#FF9FC2', k, aPulang + 7, [-0.35, 10.0, 0.2], 0.5, 0.06, 3),
+        q3('s1', '#F6C945', k, aTak, [-1.85, 9.35, 0.6], 0.66, 0.2, 1), q3('s2', '#ffffff', k, aPulang, [1.55, 9.75, 0.4], 0.56, -0.2, 2), q3('s3', '#FF9FC2', k, aPulang + 7, [-2.75, 7.6, 0.2], 0.5, 0.12, 3),
       )}
     />
   );
@@ -136,14 +134,14 @@ const Klinik: React.FC<SceneProps> = (p) => {
       push={1.03}
       cam={{x: 0, y: 8.75, h: 14.6, pitch: 2}}
       actors={[
-        {preset: CAST.aida, x: -2.75, z: -0.5, yaw: 20, mood: [[0, 'worried'], [aCop, 'sad']], pose: [[0, 'shoulder'], [aCop + 4, 'heart']]},
-        {preset: CAST.rokiah, x: -0.55, z: 0.7, yaw: 10, mood: [[0, 'neutral'], [aBeberapa, 'curious'], [aCop, 'worried']], pose: [[0, 'clasp']]},
-        {preset: CAST.azren, x: 2.3, z: 0.2, yaw: -16, talk: true, mood: [[0, 'smile'], [aSah, 'serious'], [aCop, 'worried']], pose: [[0, 'read'], [aSah, 'explain2']], hold: {L: f < aSah + 2 ? clip('klin') : null}},
+        {preset: CAST.aida, x: -2.78, z: 0.1, yaw: 13, mood: [[0, 'worried'], [aCop, 'sad']], pose: [[0, 'clasp'], [aCop + 4, 'heart']]},
+        {preset: CAST.rokiah, x: -0.08, z: 0.5, yaw: 6, mood: [[0, 'neutral'], [aBeberapa, 'curious'], [aCop, 'worried']], pose: [[0, 'clasp']]},
+        {preset: CAST.azren, x: 2.58, z: 0.1, yaw: -14, talk: true, mood: [[0, 'smile'], [aSah, 'serious'], [aCop, 'worried']], pose: [[0, 'read'], [aSah, 'explain2']], hold: {L: f < aSah + 2 ? clip('klin') : null}},
       ]}
       extra={(k) => {
         const c = once('chk5', () => K.clipboard3(4));
         (c.userData.checks as THREE.Object3D[] | undefined)?.forEach((o, i) => o.scale.setScalar(Math.max(0.001, pop(k, aBeberapa + 8 + i * 9))));
-        return G(show(c, k, aBeberapa - 4, [0.5, 11.2, 0.9], 1.0, {out: aSah + 4, rot: [0, 0, -0.04]}));
+        return G(show(c, k, aBeberapa - 4, [-0.05, 11.05, 0.9], 0.95, {out: aSah + 4, rot: [0, 0, -0.04]}));
       }}
     >
       <Stamp f={f} a={aCop} top="DIAGNOSIS" big="DEMENSIA" bigSize={130} y={490} />
@@ -154,16 +152,15 @@ const Klinik: React.FC<SceneProps> = (p) => {
 const CROWD = [CAST.atok, CAST.nenek2, CAST.atok2, CAST.nenek3, CAST.atok3, CAST.nenek, CAST.atok2, CAST.rokiah, CAST.atok, CAST.nenek2];
 const Statistik: React.FC<SceneProps> = (p) => {
   const f = useCurrentFrame();
-  const aSatu = at(p, 'satu daripada sepuluh', 1), aWarga = at(p, 'warga emas', 2);
+  const aSatu = at(p, 'satu daripada sepuluh', 1);
   const hi = 7;
   const k1 = ramp(f, aSatu, 12);
   const actors: Actor[] = CROWD.map((c, i) => {
     const row = i < 5 ? 0 : 1, col = i % 5;
     const on = i === hi;
     return {
-      preset: c, scale: on ? lerp(0.5, 0.6, k1) : 0.5, x: (col - 2) * 1.62 + (row ? 0.0 : 0.0), y: row ? 0 : 5.35, z: row ? 0.4 + (on ? 0.8 * k1 : 0) : -0.6, seed: i * 3,
+      preset: c, scale: on ? lerp(0.5, 0.58, k1) : 0.5, x: (col - 2) * 1.62, y: row ? 0 : 5.15, z: row ? 0.4 + (on ? 0.8 * k1 : 0) : -0.6, seed: i * 3,
       mood: on ? [[0, 'smile'], [aSatu, 'worried']] : i % 3 ? 'smile' : 'happy', pose: on ? [[0, 'down'], [aSatu, 'chin']] : 'down', noShadow: !row,
-      flush: on ? undefined : {color: '#5B4FA8', amount: 0.0},
     };
   });
   return (
@@ -171,12 +168,12 @@ const Statistik: React.FC<SceneProps> = (p) => {
       p={p}
       set="studio"
       push={1.0}
-      cam={{x: 0, y: 6.6, h: 15.4, pitch: 2}}
+      cam={{x: 0, y: 6.85, h: 15.4, pitch: 2}}
       actors={actors}
       extra={(k) => {
         const plat = once('platS', () => {
           const g = new THREE.Group();
-          put(g, rbox(8.6, 0.26, 2.2, 0.12), new THREE.MeshStandardMaterial({color: '#7A5BD6', roughness: 0.6}), [0, 5.2, -0.6]);
+          put(g, rbox(8.6, 0.26, 2.2, 0.12), new THREE.MeshStandardMaterial({color: '#7A5BD6', roughness: 0.6}), [0, 5.0, -0.6]);
           put(g, rbox(8.6, 0.26, 2.6, 0.12), new THREE.MeshStandardMaterial({color: '#7A5BD6', roughness: 0.6}), [0, -0.15, 0.5]);
           return g;
         });
@@ -185,11 +182,10 @@ const Statistik: React.FC<SceneProps> = (p) => {
           put(g, new THREE.TorusGeometry(1.0, 0.07, 14, 60), new THREE.MeshBasicMaterial({color: '#F6C945'}), [0, 0, 0], [Math.PI / 2, 0, 0], false);
           return g;
         });
-        return G(plat, show(ring, k, aSatu, [0, 0.14, 1.2], 1.05 + 0.05 * Math.sin(k / 5), {bob: 0}), show(once('exS', () => K.arrowUp3('#F6C945')), k, aSatu + 6, [0, 5.05, 1.6], 0.001, {}));
+        return G(plat, show(ring, k, aSatu, [0, 0.14, 1.2], 1.05 + 0.05 * Math.sin(k / 5), {bob: 0}));
       }}
     >
-      <Mid a={aSatu - 2} y={478}><Pill text="1 daripada 10" bg={C.yellow} color={C.navy} size={84} /></Mid>
-      <Mid a={aWarga} y={1560}><Pill text="warga emas di Malaysia" bg={C.navy} size={52} /></Mid>
+      <Mid a={aSatu - 2} y={1500}><Pill text="1 daripada 10" bg={C.yellow} color={C.navy} size={92} /></Mid>
     </Shot>
   );
 };
@@ -207,9 +203,9 @@ const Satu: React.FC<SceneProps> = (p) => {
         cam={{x: 0, y: 7.6, h: 12.8, pitch: 1}}
         actors={[{preset: CAST.azren, x: -1.9, yaw: 10, talk: true, mood: [[0, 'smile'], [aBukan, 'serious']], pose: [[0, 'explain2'], [aBukan, 'stop']]}]}
         extra={(k) => G(
-          show(once('br1', () => K.brain3()), k, 10, [1.7, 8.0, 0.4], 1.35, {rot: [0, -0.25 + 0.15 * Math.sin(k / 16), 0]}),
-          show(tag3('Penuaan biasa', '#1E1A4A', 0.46), k, aBukan - 4, [1.62, 6.05, 0.9], 0.95),
-          show(once('br1x', () => banSign()), k, aBukan + 8, [1.7, 7.75, 1.7], 1.35, {bob: 0}),
+          show(once('br1', () => K.brain3()), k, 10, [1.7, 9.05, 0.4], 1.1, {rot: [0, -0.25 + 0.15 * Math.sin(k / 16), 0]}),
+          show(plaque('d1', () => K.hourglass3(), 'Penuaan biasa', {w: 2.9, h: 2.3, s: 0.72, at: [0, 0.32, 0.45], em: 0.4}), k, aBukan - 4, [1.75, 6.55, 0.6], 1, {rot: [0, -0.08, 0]}),
+          show(once('br1x', () => K.cross3()), k, aBukan + 10, [2.85, 7.5, 1.5], 1.05, {bob: 0}),
         )}
       />
     );
@@ -234,8 +230,8 @@ const Satu: React.FC<SceneProps> = (p) => {
       actors={[{preset: CAST.rokiah, x: -1.0, z: 0.7, yaw: [[0, 0], [aSesat + 8, -26], [aSesat + 30, 26], [aPet, 6]], mood: [[0, 'worried'], [aPet, 'sad']], pose: [[0, 'chin']], look: [[0, [0, 0]], [aSesat + 8, [-0.05, 0]], [aSesat + 30, [0.05, 0]]]}]}
       extra={(k) => G(
         show(once('sp2', () => K.signpost3()), k, aSesat - 4, [2.35, 0, 0.2], 0.92, {bob: 0}),
-        q3('p1', '#F6C945', k, aSesat + 10, [-2.4, 9.2, 0.6], 0.62, 0.2, 1), q3('p2', '#ffffff', k, aSesat + 20, [0.6, 9.8, 0.4], 0.56, -0.15, 2),
-        show(tag3('PETANDA', '#E5404B', 0.62), k, aPet, [1.75, 5.95, 1.6], 1),
+        q3('p1', '#F6C945', k, aSesat + 10, [-2.4, 9.2, 0.6], 0.62, 0.2, 1), q3('p2', '#ffffff', k, aSesat + 20, [1.0, 10.05, 0.4], 0.56, -0.15, 2, aPet),
+        show(tag3('PETANDA', '#E5404B', 0.46), k, aPet, [1.68, 8.6, 1.5], 1),
       )}
     />
   );
@@ -243,11 +239,11 @@ const Satu: React.FC<SceneProps> = (p) => {
 
 const Dua: React.FC<SceneProps> = (p) => {
   const f = useCurrentFrame();
-  const aIngat = at(p, 'ingatan sahaja', 0.8), aKata = at(p, 'Susah cari', 2), aMasa = at(p, 'keliru masa', 3.4), aAngai = at(p, 'perangai berubah', 5);
+  const aKata = at(p, 'Susah cari', 2), aMasa = at(p, 'keliru masa', 3.4), aAngai = at(p, 'perangai berubah', 5);
   const an = ramp(f, aAngai, 8);
-  const pq = (k: number, key: string, icon: () => THREE.Object3D, label: string, a: number, x: number, y: number, s: number) => show(plaque(`dd-${key}`, icon, label, {w: 2.2, h: 2.35, s, at: [0, 0.42, 0.45], em: 0.35}), k, a, [x, y, 0.8], 1, {seed: x + y, rot: [0, x > 0 ? -0.1 : 0.1, 0]});
+  const pq = (k: number, key: string, icon: () => THREE.Object3D, label: string, a: number, x: number, y: number, s: number) => show(plaque(`dd-${key}`, icon, label, {w: 2.1, h: 2.35, s, at: [0, 0.46, 0.45], em: 0.35}), k, a, [x, y, 0.8], 1, {seed: x + y, rot: [0, x > 0 ? -0.1 : 0.1, 0]});
   const cp = () => { const g = new THREE.Group(); const c = K.setClock(K.clock3('#6157C5'), 9.75) as THREE.Object3D; still(c, [-0.3, 0.12, 0], 0.66); const n = K.pin3(); still(n, [0.55, -0.1, 0.2], 0.62); g.add(c, n); return g; };
-  const talkIcon = () => { const g = new THREE.Group(); const s = K.say3('. . .', {em: 0.72, bg: '#6157C5', fg: '#ffffff'}); s.position.y = 0.12; g.add(s); return g; };
+  const talkIcon = () => { const g = new THREE.Group(); const s = K.say3('. . .', {em: 0.6, bg: '#6157C5', fg: '#ffffff'}); s.position.y = 0.12; g.add(s); return g; };
   const mask = () => { const g = new THREE.Group(); const mk = (c: string, up: boolean) => { const q = new THREE.Group(); put(q, K.sph(0.62), K.M(c, 0.5)).scale.z = 0.4; for (const s of [-1, 1]) put(q, K.sph(0.09), K.M('#1E1A4A', 0.4), [0.22 * s, 0.14, 0.24], [0, 0, 0], false); const t = put(q, new THREE.TorusGeometry(0.24, 0.045, 10, 30, Math.PI), K.M('#1E1A4A', 0.4), [0, up ? -0.06 : -0.3, 0.25], [0, 0, up ? Math.PI : 0], false); void t; return q; }; g.add(still(mk('#F6C945', true), [-0.42, 0.14, 0], 0.8, [0, 0, 0.1]), still(mk('#E5604B', false), [0.42, -0.06, 0.22], 0.8, [0, 0, -0.1])); return g; };
   return (
     <Shot
@@ -261,9 +257,9 @@ const Dua: React.FC<SceneProps> = (p) => {
         },
       ]}
       extra={(k) => G(
-        show(once('dbr', () => K.brain3()), k, 8, [0, 10.35, 0.3], 0.72, {out: aKata - 4}), tick3('dbr', k, aIngat, [0.75, 9.95, 0.9], true, 0.001),
-        pq(k, 'kata', talkIcon, 'Susah cari\nperkataan', aKata, -2.42, 8.7, 0.8), pq(k, 'masa', cp, 'Keliru masa\n& tempat', aMasa, 2.42, 8.7, 0.95),
-        pq(k, 'angai', mask, 'Perangai\nberubah', aAngai, -2.42, 6.1, 0.9),
+        show(once('dbr', () => K.brain3()), k, 8, [0, 10.35, 0.3], 0.72, {out: aKata - 4}),
+        pq(k, 'kata', talkIcon, 'Susah cari\nperkataan', aKata, -2.32, 8.7, 0.74), pq(k, 'masa', cp, 'Keliru masa\ndan tempat', aMasa, 2.32, 8.7, 0.92),
+        pq(k, 'angai', mask, 'Perangai\nberubah', aAngai, -2.32, 6.1, 0.9),
       )}
     />
   );
@@ -271,12 +267,13 @@ const Dua: React.FC<SceneProps> = (p) => {
 
 const Tiga: React.FC<SceneProps> = (p) => {
   const aTeka = at(p, 'Jangan teka', 0.6), aMur = at(p, 'Kemurungan', 1.8), aTir = at(p, 'masalah tiroid', 2.8), aB = at(p, 'kurang vitamin', 3.9), aUbat = at(p, 'kesan ubat', 5.6), aNampak = at(p, 'boleh nampak', 6.4), aRawat = at(p, 'boleh dirawat', 8.4);
-  const r = (k: number, i: number, icon: () => THREE.Object3D, label: string, a: number, s: number) => show(row3('dt', icon, label, {w: 3.35, h: 1.12, s, em: 0.42}), k, a, [1.7, 9.95 - i * 1.29, 0.4], 1, {seed: i, rot: [0, -0.08, 0]});
+  const r = (k: number, i: number, icon: () => THREE.Object3D, label: string, a: number, s: number) => show(row3('dt', icon, label, {w: 3.25, h: 1.12, s, em: 0.31}), k, a, [1.66, 10.0 - i * 1.29, 0.4], 1, {seed: i, rot: [0, -0.08, 0]});
   return (
     <Shot
       p={p}
       set="studioTeal"
-      cam={{x: 0, y: 7.55, h: 12.7, pitch: 1}}
+      push={1.02}
+      cam={{x: 0, y: 7.6, h: 12.9, pitch: 1}}
       actors={[{preset: CAST.azren, x: -1.95, yaw: 12, talk: true, mood: [[0, 'smile'], [aTeka, 'serious'], [aMur, 'neutral'], [aNampak, 'worried'], [aRawat, 'happy']], pose: [[0, 'explain2'], [aTeka, 'stop'], [aMur, 'present'], [aNampak, 'chin'], [aRawat - 4, 'thumbs']]}]}
       extra={(k) => G(
         r(k, 0, () => K.cloud3('#7D8BB8', false, true), 'Kemurungan', aMur, 0.42), r(k, 1, () => K.thyroid3(), 'Masalah\ntiroid', aTir, 0.44),
@@ -302,7 +299,7 @@ const Empat: React.FC<SceneProps> = (p) => {
         {preset: CAST.rokiah, x: 1.75, z: 0.6, yaw: -20, mood: [[0, 'angry'], [aAyat - 4, 'curious'], [aMasa, 'curious'], [aRutin, 'smile']], pose: [[0, 'hips'], [aAyat - 4, 'clasp'], [aMasa, 'chin'], [aRutin, 'clasp']], tilt: [0, calm ? 0 : 1.1 * Math.sin(f * 1.6)]},
       ]}
       extra={(k) => G(
-        show(once('bolt4', () => K.cloud3('#5A5580', true)), k, 4, [0, 10.1, 0.4], 0.7, {out: aAyat - 8}), show(once('ban4', () => banSign()), k, 14, [0, 9.9, 1.6], 1.0, {out: aAyat - 8, bob: 0}),
+        show(once('bolt4', () => K.cloud3('#5A5580', true)), k, 4, [0, 10.1, 0.4], 0.7, {out: aAyat - 8}), show(once('ban4', () => banSign()), k, 9, [0, 9.9, 1.6], 1.0, {out: aAyat - 8, bob: 0}),
         show(once('teh', () => K.say3('Nak teh?', {tail: 'left', em: 0.62})), k, aAyat, [-1.1, 10.35, 1.2], 1, {out: aMasa - 3}),
         show(plaque('e4d', () => K.hourglass3(), 'Beri masa', {w: 2.5, h: 2.1, s: 0.66, at: [0, 0.3, 0.45], em: 0.4}), k, aMasa, [0, 10.2, 1.0], 1, {out: aRutin - 3}),
         show(once('rut4', () => {
@@ -311,12 +308,10 @@ const Empat: React.FC<SceneProps> = (p) => {
           const sun = new THREE.Group();
           put(sun, K.sph(0.34), K.M('#F6C945', 0.4));
           for (let i = 0; i < 8; i++) put(sun, K.caps(0.055, 0.16), K.M('#F6C945', 0.4), [Math.cos((i * Math.PI) / 4) * 0.56, Math.sin((i * Math.PI) / 4) * 0.56, 0], [0, 0, (i * Math.PI) / 4 + Math.PI / 2]);
-          const arr = (x: number) => { const a = text3('›', 1.0, '#8E74E8', {flat: true, depth: 0.04}); a.position.set(x, 0, 0.16); return a; };
           g.add(still(sun, [-2.2, 0, 0.4], 0.9), still(K.plate3(), [0, 0, 0.35], 0.68), still(K.bed3(), [2.15, -0.1, 0.35], 0.62));
-          void arr;
           for (const x of [-1.1, 1.05]) put(g, K.extrude([[-0.16, 0.24], [0.2, 0], [-0.16, -0.24]], 0.06, 0.02), K.M('#8E74E8', 0.5), [x, 0, 0.18]);
           return g;
-        }), k, aRutin, [0, 10.35, 0.9], 0.98),
+        }), k, aRutin, [0, 10.15, 0.9], 0.96),
       )}
     />
   );
@@ -337,8 +332,8 @@ const Lima5: React.FC<SceneProps> = (p) => {
         {preset: CAST.abang, x: lerp(6.8, 1.85, u), z: 0.4, yaw: -16, mood: [[0, 'smile'], [aLetih, 'worried']], pose: [[0, 'wave'], [aGilir + 16, 'clasp'], [aLetih, 'shoulder']], flip: true, hide: f < aGilir - 10},
       ]}
       extra={(k) => G(
-        show(once('cyc5', () => K.cycle3()), k, aGilir + 4, [0.25, 10.3, 0.9], 0.78, {rot: [0, 0, -k * 0.045], out: aLetih - 4}),
-        show(once('rc5', () => K.cloud3('#6C7AA8', false, true)), k, aMur - 2, [-1.45, 10.75, 0.6], 0.62),
+        show(once('cyc5', () => K.cycle3()), k, aGilir + 4, [-0.12, 10.1, 0.9], 0.74, {rot: [0, 0, -k * 0.045], out: aLetih - 4}),
+        show(once('rc5', () => K.cloud3('#6C7AA8', false, true)), k, aMur - 2, [-1.6, 10.35, 0.6], 0.62),
       )}
     />
   );
@@ -356,8 +351,8 @@ const Segera: React.FC<SceneProps> = (p) => {
       actors={[{preset: CAST.rokiah, x: -0.9 + 0.05 * sh * Math.sin(f * 2), yaw: [[0, 6], [aTiba, -10], [aKec, 8]], mood: [[0, 'neutral'], [aTiba, 'shock'], [aKec, 'worried']], pose: [[0, 'clasp'], [aTiba - 3, 'headBoth']], tilt: [0, 2 * sh * Math.sin(f * 0.8)]}]}
       extra={(k) => G(
         pulse('kpl', k, [-0.9, 8.0, -0.6], {r: 2.9, color: '#FFC2CC', k: ramp(k, aTiba, 8)}),
-        q3('k1', '#F6C945', k, aTiba, [1.55, 9.6, 0.8], 0.85, -0.18, 1), q3('k2', '#ffffff', k, aTiba + 5, [2.6, 8.1, 0.6], 0.62, 0.15, 2), q3('k3', '#FF9FC2', k, aTiba + 9, [-3.0, 9.4, 0.4], 0.6, 0.2, 3),
-        driveIn(k, aBawa - 5, once('ambD', () => K.ambulance3()), [1.15, 3.5, 2.2], 0.82),
+        q3('k1', '#F6C945', k, aTiba, [1.6, 9.2, 0.8], 0.78, -0.18, 1), q3('k2', '#ffffff', k, aTiba + 5, [2.6, 8.1, 0.6], 0.62, 0.15, 2), q3('k3', '#FF9FC2', k, aTiba + 9, [-3.0, 9.4, 0.4], 0.6, 0.2, 3),
+        driveIn(k, aBawa - 5, once('ambD', () => K.ambulance3()), [1.12, 3.5, 2.2], 0.78),
       )}
     >
       <Mid a={aBawa} y={1540}><Pill text="BAWA KE HOSPITAL SEGERA" bg={C.yellow} color={C.navy} size={56} /></Mid>
@@ -371,27 +366,33 @@ const Harapan: React.FC<SceneProps> = (p) => {
     <Shot
       p={p}
       set="studio"
-      cam={{x: 0, y: 8.3, h: 14.2, pitch: 2}}
+      cam={{x: 0, y: 8.7, h: 14.9, pitch: 2}}
       actors={[
-        {preset: CAST.rokiah, x: -2.45, z: 0.1, yaw: 14, mood: [[0, 'neutral'], [aBantu, 'smile']], pose: 'clasp'},
-        {preset: CAST.aida, x: 2.45, z: 0, yaw: -14, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'clasp'], [aBantu, 'heart']]},
+        {preset: CAST.rokiah, x: -2.6, z: 0.1, yaw: 14, mood: [[0, 'neutral'], [aBantu, 'smile']], pose: 'clasp'},
+        {preset: CAST.aida, x: 2.6, z: 0, yaw: -14, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'clasp'], [aBantu, 'heart']]},
         {preset: CAST.azren, x: 0, z: 1.2, talk: true, mood: [[0, 'worried'], [aTapi, 'smile'], [aBantu, 'happy']], pose: [[0, 'explain2'], [aTapi, 'explain']]},
       ]}
       extra={(k) => G(
-        show(plaque('hr', () => K.capsule3(), 'Rawatan', {w: 2.9, h: 2.0, s: 0.72, at: [0, 0.32, 0.45], em: 0.46}), k, aTapi + 4, [-1.75, 11.15, 0.5], 1, {seed: 1}),
-        show(plaque('hr', () => heart(), 'Sokongan', {w: 2.9, h: 2.0, s: 0.92, at: [0, 0.32, 0.45], em: 0.46}), k, aSok, [1.75, 11.15, 0.5], 1, {seed: 2}),
+        show(plaque('hr', () => K.capsule3(), 'Rawatan', {w: 2.9, h: 2.0, s: 0.72, at: [0, 0.32, 0.45], em: 0.46}), k, aTapi + 4, [-1.75, 11.35, 0.5], 1, {seed: 1}),
+        show(plaque('hr', () => heart(), 'Sokongan', {w: 2.9, h: 2.0, s: 0.74, at: [0, 0.32, 0.45], em: 0.46}), k, aSok, [1.75, 11.35, 0.5], 1, {seed: 2}),
       )}
     />
   );
 };
 
+const ladleAt = (bowl: P3, hand: P3, s = 0.95) => {
+  const l = once('ladle', () => K.ladle3());
+  const b = new THREE.Vector3(...bowl), d = b.clone().sub(new THREE.Vector3(...hand)).normalize();
+  l.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d);
+  l.position.copy(b).addScaledVector(d, -1.45 * s);
+  l.scale.setScalar(s);
+  return l;
+};
 const LABELS = ['GULA', 'CAWAN', 'BERAS', 'PINGGAN'];
 const Dapur: React.FC<SceneProps> = (p) => {
   const f = useCurrentFrame();
   const aLabel = at(p, 'labelkan almari', 0.6), aMasak = at(p, 'memasak bersama', 1.8), aLupa = at(p, 'mungkin lupa nama', 4), aTahu = at(p, 'tapi dia tahu', 5.4), aSayang = at(p, 'disayangi', 6.6);
   const hug = f >= aLupa - 4;
-  const st = f / 7;
-  const stirPos = (k: number): P3 => [0.55 + 0.32 * Math.cos(k / 7), 5.05, 1.75 + 0.2 * Math.sin(k / 7)];
   const labels = (k: number) => CUPBOARDS.map(([x, y, z], i) => {
     const t = once(`lab${i}`, () => {
       const g = new THREE.Group();
@@ -403,7 +404,17 @@ const Dapur: React.FC<SceneProps> = (p) => {
     });
     return show(t, k, aLabel + i * 5, [x, y + 0.45, z + 0.02], 1, {bob: 0, rot: [0, 0, 0.03 * (i % 2 ? 1 : -1)]});
   });
-  void st;
+  if (f < aMasak - 5)
+    return (
+      <Shot
+        p={p}
+        set="dapur"
+        push={1.03}
+        cam={{x: 1.35, y: 8.0, h: 11.8, pitch: 2}}
+        actors={[{preset: CAST.aida, x: -0.35, z: 0.4, yaw: 24, mood: [[0, 'smile'], [aLabel + 8, 'happy']], pose: [[0, 'chin'], [aLabel - 3, 'present']], look: [0.04, 0.04]}]}
+        extra={(k) => G(...labels(k + 5))}
+      />
+    );
   if (!hug)
     return (
       <Shot
@@ -412,14 +423,14 @@ const Dapur: React.FC<SceneProps> = (p) => {
         push={1.04}
         cam={{x: 0, y: 7.4, h: 13.2, pitch: 4}}
         actors={[
-          {preset: CAST.rokiah, x: 1.55, z: -0.7, yaw: [[0, -14], [aMasak, -8]], mood: [[0, 'curious'], [aMasak - 6, 'happy']], pose: [[0, 'clasp'], [aMasak - 4, 'stir']], flip: true, look: [[0, [-0.03, 0.04]], [aMasak, [-0.02, -0.03]]]},
-          {preset: CAST.aida, x: -1.6, z: -0.7, yaw: [[0, -10], [aMasak - 6, 14]], mood: [[0, 'smile'], [aMasak, 'happy']], pose: [[0, 'point'], [aMasak - 6, 'explain2']], flip: true},
+          {preset: CAST.rokiah, x: 1.6, z: -0.7, yaw: -8, mood: 'happy', pose: 'stir', flip: true, look: [-0.02, -0.03]},
+          {preset: CAST.aida, x: -1.6, z: -0.7, yaw: 14, mood: 'happy', pose: 'explain2', flip: true},
         ]}
         extra={(k) => G(
           ...labels(k),
           still(once('stv2', () => stoveCounter(0.35)), [0, 0, 1.75]), still(once('cpot', () => K.pot3()), [0.35, 4.42, 1.75], 1.0),
-          k > aMasak - 6 && still(once('ldl', () => K.ladle3()), [0.78 + 0.16 * Math.cos(k / 6), 6.0, 1.95 + 0.1 * Math.sin(k / 6)], 0.85, [0.15, 0, -0.32 + 0.12 * Math.cos(k / 6)]),
-          smoke('stm', k, stirPos(0).map((v, i) => (i === 1 ? 5.2 : v)) as P3, {n: 7, rise: 2.6, size: 0.26, color: '#ffffff', alpha: 0.75, drift: 0.5}),
+          ladleAt([0.3 + 0.24 * Math.cos(k / 6), 4.95, 1.75 + 0.16 * Math.sin(k / 6)], [1.0, 6.05, 1.45]),
+          smoke('stm', k, [-0.1, 5.3, 1.8], {n: 7, rise: 2.6, size: 0.26, color: '#ffffff', alpha: 0.75, drift: 0.5}),
         )}
       />
     );
@@ -428,10 +439,10 @@ const Dapur: React.FC<SceneProps> = (p) => {
       p={p}
       set="dapur"
       push={1.06}
-      cam={{x: 0, y: 7.3, h: 11.4, pitch: 3}}
+      cam={{x: 0, y: 7.65, h: 12.4, pitch: 3}}
       actors={[
-        {preset: CAST.aida, x: -1.15, z: 0.8, yaw: 8, mood: [[0, 'smile'], [aTahu, 'joy']], pose: [[0, 'shoulder'], [aTahu - 6, 'sideHug']]},
-        {preset: CAST.rokiah, x: 1.05, z: 0.9, yaw: -6, mood: [[0, 'curious'], [aTahu, 'smile'], [aSayang - 4, 'joy']], pose: [[0, 'chin'], [aTahu - 6, 'clasp']], head: [0, 0, f > aTahu ? 0.12 * ramp(f, aTahu, 12) : 0]},
+        {preset: CAST.aida, x: -1.32, z: 0.8, yaw: 8, mood: [[0, 'smile'], [aTahu, 'joy']], pose: [[0, 'shoulder'], [aTahu - 6, 'sideHug']]},
+        {preset: CAST.rokiah, x: 1.12, z: 0.9, yaw: -6, mood: [[0, 'curious'], [aTahu, 'smile'], [aSayang - 4, 'joy']], pose: [[0, 'chin'], [aTahu - 6, 'clasp']], head: [0, 0, f > aTahu ? 0.12 * ramp(f, aTahu, 12) : 0]},
       ]}
       extra={(k) => G(
         ...labels(k + 200),
@@ -441,7 +452,7 @@ const Dapur: React.FC<SceneProps> = (p) => {
           const on = k > aTahu + i * 11;
           const o = once(`dh${i}`, () => heart(['#EC4B77', '#FF9FC2', '#F6C945'][i % 3]));
           o.visible = on;
-          return on ? still(o, [(i - 2) * 1.25 + 0.2 * Math.sin(k / 9 + i), 8.7 + 2.1 * u, 0.6 + 0.3 * (i % 2)], 0.42 * Math.min(1, u * 6) * Math.min(1, (1 - u) * 5), [0, 0, 0.2 * Math.sin(k / 8 + i)]) : null;
+          return on ? still(o, [(i - 2) * 1.25 + 0.2 * Math.sin(k / 9 + i), 8.7 + 1.85 * u, 0.6 + 0.3 * (i % 2)], 0.42 * Math.min(1, u * 6) * Math.min(1, (1 - u) * 5), [0, 0, 0.2 * Math.sin(k / 8 + i)]) : null;
         }),
       )}
     />
@@ -453,17 +464,16 @@ const Penutup: React.FC<SceneProps> = (p) => (
     p={p}
     set="studio"
     aSaya={at(p, 'Saya Doktor Azren', 4)}
+    azPose={[[0, 'explain2'], [at(p, 'Saya Doktor Azren', 4) - 4, 'heart'], [at(p, 'Saya Doktor Azren', 4) + 26, 'thumbs']]}
     lines={[
-      {a: at(p, 'jangan dibiarkan', 1.8), node: <Pill text="Lupa mengganggu hidup?" bg={C.navy} size={52} />},
+      {a: at(p, 'jangan dibiarkan', 1.8), node: <Pill text="Lupa mengganggu hidup?" bg="#ffffff" color={C.navy} size={52} />},
       {a: at(p, 'Bawa mereka', 2.8), node: <Pill text="Bawa mereka jumpa doktor" bg={C.yellow} color={C.navy} size={52} />},
     ]}
     friends={[
-      {preset: CAST.rokiah, x: -2.5, z: 0, yaw: 12, mood: 'happy', pose: [[0, 'clasp'], [at(p, 'Saya Doktor Azren', 4), 'wave']], flip: true},
+      {preset: CAST.rokiah, x: -2.5, z: 0, yaw: 12, mood: 'happy', pose: 'clasp'},
       {preset: CAST.aida, x: 2.55, z: -0.1, yaw: -12, mood: 'happy', pose: 'heart'},
     ]}
   />
 );
 
 export const SCENES: Record<string, React.FC<SceneProps>> = {intro: Intro, rokiah: Rokiah, hangus: Hangus, sesat: Sesat, klinik: Klinik, statistik: Statistik, lima: Lima, satu: Satu, dua: Dua, tiga: Tiga, empat: Empat, lima5: Lima5, segera: Segera, harapan: Harapan, dapur: Dapur, penutup: Penutup};
-void confetti;
-void tears;
