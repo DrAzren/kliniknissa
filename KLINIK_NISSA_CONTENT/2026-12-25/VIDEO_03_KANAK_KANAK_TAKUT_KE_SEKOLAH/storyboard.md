@@ -21,21 +21,21 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `takut-ke-sekolah`
 
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (85.79 s, generation `R8RxYIQvRNyJ8mmacql3`, −17.0 LUFS), masa perkataan Scribe (0 kredit). ElevenLabs Flow `K1rduiLagavMzCVsMyIs`.
-- Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
-- SFX baharu: `bell.mp3` (loceng sekolah, 2 s, 3.33 kredit, generation `7yTapFvTK2VRzaii2mVy`). SFX lain diguna semula (0 kredit). Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: ? LUFS.
-- `alarm.mp3` pada "Setiap pagi perutnya" (8.62 s), volume 0.3
-- `bell.mp3` pada "Di pintu pagar" (10.75 s), volume 0.7
-- `pop.mp3` pada "hilang Doktor" (16.68 s), volume 0.4
-- `sting.mp3` pada "kebimbangan berpisah" (22.64 s), volume 0.45
-- `pop.mp3` pada "Satu Sakit" (29.20 s), volume 0.5
-- `pop.mp3` pada "Dua Berlatih" (35.12 s), volume 0.5
-- `pop.mp3` pada "Tiga Ucap" (40.40 s), volume 0.5
-- `footsteps.mp3` pada "kemudian pergi" (46.00 s), volume 0.4
-- `pop.mp3` pada "Empat Jangan" (48.56 s), volume 0.5
-- `pop.mp3` pada "Lima Tanya" (56.72 s), volume 0.5
-- `tick.mp3` pada "lebih empat minggu" (65.84 s), volume 0.35
-- `brush.mp3` pada "mereka lukis hati" (75.23 s), volume 0.5
-- `heart.mp3` pada "hati kecil" (75.94 s), volume 0.4
-- `bell.mp3` pada "Minggu ketiga" (77.34 s), volume 0.6
-- `chime.mp3` pada "dia melambai" (78.29 s), volume 0.75
+- Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.113, fadeIn 0.4, fadeOut 2.5, endVolume 0.21. Suara take ini ≈3 dB lebih perlahan daripada biasa, jadi muzik dan SFX diturunkan 3 dB supaya imbangan kekal sama.
+- SFX baharu: `bell.mp3` (loceng sekolah, 2 s, 3.33 kredit, generation `7yTapFvTK2VRzaii2mVy`). SFX lain diguna semula (0 kredit). Whoosh 0.25 pada setiap potongan.
+- Kekuatan bunyi akhir: ? LUFS (gain, dengan limiter untuk puncak sahaja).
+- `alarm.mp3` pada "Setiap pagi perutnya" (8.62 s), volume 0.21
+- `bell.mp3` pada "Di pintu pagar" (10.75 s), volume 0.5
+- `pop.mp3` pada "hilang Doktor" (16.68 s), volume 0.28
+- `sting.mp3` pada "kebimbangan berpisah" (22.64 s), volume 0.32
+- `pop.mp3` pada "Satu Sakit" (29.20 s), volume 0.35
+- `pop.mp3` pada "Dua Berlatih" (35.12 s), volume 0.35
+- `pop.mp3` pada "Tiga Ucap" (40.40 s), volume 0.35
+- `footsteps.mp3` pada "kemudian pergi" (46.00 s), volume 0.28
+- `pop.mp3` pada "Empat Jangan" (48.56 s), volume 0.35
+- `pop.mp3` pada "Lima Tanya" (56.72 s), volume 0.35
+- `tick.mp3` pada "lebih empat minggu" (65.84 s), volume 0.25
+- `brush.mp3` pada "mereka lukis hati" (75.23 s), volume 0.35
+- `heart.mp3` pada "hati kecil" (75.94 s), volume 0.28
+- `bell.mp3` pada "Minggu ketiga" (77.34 s), volume 0.42
+- `chime.mp3` pada "dia melambai" (78.29 s), volume 0.53

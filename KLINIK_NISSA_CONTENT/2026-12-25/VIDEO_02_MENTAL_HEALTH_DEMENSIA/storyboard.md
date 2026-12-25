@@ -23,8 +23,8 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `demensia`). Semua
 ## Audio
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (90.28 s, generation `dPbiRjAcUD2DSkbDuGfd`, −14.4 LUFS), masa perkataan Scribe (0 kredit). ElevenLabs Flow `K1rduiLagavMzCVsMyIs`.
 - Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
-- SFX baharu: Tiada (semua SFX diguna semula, 0 kredit). SFX lain diguna semula (0 kredit). Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: ? LUFS.
+- SFX: semua diguna semula (0 kredit), tiada yang baharu. Whoosh 0.35 pada setiap potongan.
+- Kekuatan bunyi akhir: ? LUFS (gain, dengan limiter untuk puncak sahaja).
 - `fry.mp3` pada "Periuk hangus" (12.33 s), volume 0.45
 - `sting.mp3` pada "tak jumpa jalan" (17.89 s), volume 0.45
 - `sting.mp3` pada "ada demensia" (25.12 s), volume 0.45

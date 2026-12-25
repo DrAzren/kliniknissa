@@ -22,7 +22,7 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `berhenti-merokok`
 - Suara: Dr Azren (`lN6exnzhuXDOyNQfsVSR`, `eleven_v4`), 1 take (91.17 s, generation `NWHB2zTtlKFSK2i2kS9y`, −14.0 LUFS), masa perkataan Scribe (0 kredit). ElevenLabs Flow `K1rduiLagavMzCVsMyIs`.
 - Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
 - SFX baharu: `lighter.mp3` (petik api, 2 s, 3.33 kredit, generation `wBQ0doI1INlNsrx27eK1`). SFX lain diguna semula (0 kredit). Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: ? LUFS.
+- Kekuatan bunyi akhir: ? LUFS (gain, dengan limiter untuk puncak sahaja).
 - `lighter.mp3` pada "Azam berhenti" (0.08 s), volume 0.9
 - `sting.mp3` pada "dah tewas" (2.36 s), volume 0.4
 - `cough.mp3` pada "anaknya bertanya" (14.66 s), volume 0.6

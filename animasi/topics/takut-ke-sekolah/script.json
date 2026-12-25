@@ -149,102 +149,102 @@
  "audio": {
   "music": {
    "file": "music.mp3",
-   "volume": 0.16,
+   "volume": 0.113,
    "fadeIn": 0.4,
    "fadeOut": 2.5,
-   "endVolume": 0.3
+   "endVolume": 0.21
   },
-  "whooshOnCuts": 0.35,
+  "whooshOnCuts": 0.25,
   "sfx": [
    {
     "file": "alarm.mp3",
     "at": "Setiap pagi perutnya",
     "offset": -0.1,
-    "volume": 0.3
+    "volume": 0.21
    },
    {
     "file": "bell.mp3",
     "at": "Di pintu pagar",
     "offset": -0.1,
-    "volume": 0.7
+    "volume": 0.5
    },
    {
     "file": "pop.mp3",
     "at": "hilang Doktor",
     "offset": 0,
-    "volume": 0.4
+    "volume": 0.28
    },
    {
     "file": "sting.mp3",
     "at": "kebimbangan berpisah",
     "offset": 0,
-    "volume": 0.45
+    "volume": 0.32
    },
    {
     "file": "pop.mp3",
     "at": "Satu Sakit",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "pop.mp3",
     "at": "Dua Berlatih",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "pop.mp3",
     "at": "Tiga Ucap",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "pop.mp3",
     "at": "Empat Jangan",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "pop.mp3",
     "at": "Lima Tanya",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "footsteps.mp3",
     "at": "kemudian pergi",
     "offset": 0,
-    "volume": 0.4
+    "volume": 0.28
    },
    {
     "file": "tick.mp3",
     "at": "lebih empat minggu",
     "offset": 0,
-    "volume": 0.35
+    "volume": 0.25
    },
    {
     "file": "brush.mp3",
     "at": "mereka lukis hati",
     "offset": 0,
-    "volume": 0.5
+    "volume": 0.35
    },
    {
     "file": "heart.mp3",
     "at": "hati kecil",
     "offset": 0.1,
-    "volume": 0.4
+    "volume": 0.28
    },
    {
     "file": "bell.mp3",
     "at": "Minggu ketiga",
     "offset": -0.1,
-    "volume": 0.6
+    "volume": 0.42
    },
    {
     "file": "chime.mp3",
     "at": "dia melambai",
     "offset": 0,
-    "volume": 0.75
+    "volume": 0.53
    }
   ]
  },

@@ -68,7 +68,7 @@ src/topics/_kit3d/shared.tsx    babak kongsi: Five3D ("5 perkara"), Closing3D, r
 | Arahan | Fungsi |
 |---|---|
 | `npx tsx scripts/shots.ts --topic=<id> [--at=3.2,7.5] [--n=3] [--scale=0.4]` | Helaian semakan pantas dalam `out/shots/` (24 gambar ≈ 40 s). |
-| `npx tsx scripts/chunks.ts --topics=<id>,<id>` | Render akhir: bahagian 8 saat dalam 4 proses serentak, dicantum dan diberi audio ke `out/<id>/dr-azren.mp4`. Tiga video ≈ 35 minit tanpa GPU. |
+| `npx tsx scripts/chunks.ts --topics=<id>,<id>` | Render akhir: bahagian 8 saat dalam 4 proses serentak, dicantum, kemudian bunyi diselaraskan ke −14 LUFS (limiter untuk puncak) ke `out/<id>/dr-azren.mp4`. Tiga video ≈ 35 minit tanpa GPU. |
 | `npm run cover -- --topic=<id>` | Thumbnail 3D. |
 
 - **Watak baharu:** tambah satu baris dalam `cast.ts` (salin watak yang hampir sama, tukar `id` dan warna).
