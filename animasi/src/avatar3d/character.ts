@@ -1,0 +1,349 @@
+// Himpunkan satu watak: kepala + muka + rambut/tudung + baju + tangan + kaki, dengan rangka dan IK lengan.
+import * as THREE from 'three';
+import type {AvatarPreset} from '../components/Avatar';
+import {BODIES, BodyShape, buildShoe, buildStethoscope, buildTop, buildWatch, limb, shortSleeve} from './body';
+import {FaceParams, FaceRig, JAW, jawWeight} from './face';
+import {add, cone, cross, dot, ell, len, MeshData, mix, mul, norm, occlusion, SDF, smax, smin, smooth, sub, surfaceNets, V3} from './geo';
+import {buildHair, HairStyle} from './hair';
+import {buildHand, HandPose} from './hand';
+import {buildHead, faceSDF, FaceMap, HEADS} from './head';
+import {buildHijab} from './hijab';
+import {Arm, PoseDef} from './poses';
+import {toGeo} from './three-util';
+
+export type Kind = 'man' | 'woman' | 'child' | 'elder' | 'elderWoman' | 'baby';
+export type Preset3D = AvatarPreset & {
+  /** jenis badan; jika tiada, diteka daripada rambut */
+  kind?: Kind;
+  girl?: boolean;
+  bottomColor?: string;
+  shoeColor?: string;
+  sleeve?: 'short' | 'long';
+  browColor?: string;
+};
+
+export const kindOf = (p: Preset3D): Kind => p.kind ?? (p.hair === 'hijab' ? 'woman' : p.hair === 'short-grey' ? 'elder' : 'man');
+
+const shift = (hex: string, f: number) => new THREE.Color(hex).multiplyScalar(f);
+const handCache = new Map<HandPose, THREE.BufferGeometry>();
+const handGeo = (p: HandPose) => {
+  let g = handCache.get(p);
+  if (!g) handCache.set(p, (g = toGeo(buildHand(p))));
+  return g;
+};
+
+const basis = (dir: V3, ref: V3): THREE.Quaternion => {
+  // -y tempatan -> dir, +z tempatan -> ref (dibetulkan supaya serenjang)
+  const Y = mul(norm(dir), -1);
+  let Z = sub(ref, mul(Y, dot(ref, Y)));
+  if (len(Z) < 1e-3) Z = Math.abs(Y[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];
+  Z = norm(sub(Z, mul(Y, dot(Z, Y))));
+  const X = cross(Y, Z);
+  return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(...X), new THREE.Vector3(...Y), new THREE.Vector3(...Z)));
+};
+
+export type CharState = {
+  face: FaceParams;
+  pose: PoseDef;
+  /** [angguk, toleh, senget] radian, tambahan kepada pose */
+  head: V3;
+  lean: V3;
+  breath: number;
+  /** goyangan tangan kanan penonton (lambai) radian */
+  wave?: number;
+};
+
+type ArmRig = {
+  side: 1 | -1;
+  upper: THREE.Group;
+  fore: THREE.Group;
+  hand: THREE.Group;
+  meshes: Map<HandPose, THREE.Mesh>;
+};
+
+const MAN = BODIES.man;
+/** Petakan tinggi pada badan lelaki rujukan kepada badan watak ini. */
+const mapY = (b: BodyShape, y: number) => {
+  const a = [0, MAN.hem, MAN.shoulder[1], MAN.chin, MAN.eye, 9.9];
+  const c = [0, Math.max(b.hem, b.hip[1]), b.shoulder[1], b.chin, b.eye, b.eye + 1.7];
+  for (let i = 1; i < a.length; i++) if (y <= a[i] || i === a.length - 1) return mix(c[i - 1], c[i], (y - a[i - 1]) / (a[i] - a[i - 1]));
+  return y;
+};
+
+export class Character {
+  root = new THREE.Group();
+  readonly body: BodyShape;
+  readonly kind: Kind;
+  private spine = new THREE.Group();
+  private headPivot = new THREE.Group();
+  private face: FaceRig;
+  private headMesh: THREE.Mesh;
+  private headBase: Float32Array;
+  private arms: ArmRig[] = [];
+  private neckY: number;
+  private mouthY: number;
+
+  constructor(readonly preset: Preset3D, ref = 1) {
+    const kind = (this.kind = kindOf(preset));
+    const h = HEADS[kind];
+    const b = (this.body = BODIES[kind]);
+    const hijab = preset.hair === 'hijab';
+    this.mouthY = h.mouthY;
+    this.neckY = b.chin + 0.12;
+
+    const std = (color: THREE.ColorRepresentation, roughness: number, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({color, roughness, vertexColors: true, ...extra});
+    const skin = std(preset.skin, 0.6);
+    const top = std(preset.topColor, 0.88);
+    const trim = new THREE.MeshStandardMaterial({color: shift(preset.topColor, 0.62), roughness: 0.9});
+    const put = (g: THREE.Object3D, m: MeshData, mat: THREE.Material, cast = true) => {
+      const o = new THREE.Mesh(toGeo(m), mat);
+      if (!m.col && (mat as THREE.MeshStandardMaterial).vertexColors) o.geometry.setAttribute('color', new THREE.BufferAttribute(new Float32Array(m.pos.length).fill(1), 3));
+      o.castShadow = cast;
+      o.receiveShadow = true;
+      g.add(o);
+      return o;
+    };
+
+    /* kepala */
+    const headG = new THREE.Group();
+    headG.position.y = b.eye - this.neckY;
+    this.headPivot.position.set(0, this.neckY - b.hip[1], 0);
+    this.headPivot.add(headG);
+    let occ: SDF;
+    if (hijab) {
+      const hj = buildHijab(h, b);
+      occ = hj.occluder;
+      const cm = std(preset.hijabColor ?? '#8E7CC3', 0.9);
+      put(headG, hj.hood, cm);
+      const dr = put(this.spine, hj.drape, cm);
+      dr.position.y = -b.hip[1];
+    } else {
+      const style: HairStyle = (['side-part', 'short', 'short-grey', 'boy', 'girl', 'baby'] as const).find((x) => x === preset.hair) ?? 'short';
+      const hair = buildHair(style, h);
+      occ = hair.occluder;
+      const hm = std(preset.hairColor, 0.48);
+      put(headG, hair.cap, std(new THREE.Color(preset.hairColor).multiplyScalar(0.55), 0.95, {envMapIntensity: 0.3}));
+      put(headG, hair.locks, hm);
+    }
+    const headData = buildHead(h, occ, 0.55, !hijab);
+    this.headBase = headData.pos.slice();
+    this.headMesh = put(headG, headData, skin);
+    this.headMesh.frustumCulled = false;
+    const brow = preset.browColor ?? (hijab ? '#2b1c18' : preset.hairColor);
+    this.face = new FaceRig(new FaceMap(faceSDF(h)), h, {
+      skin: preset.skin,
+      brow,
+      browThick: kind === 'woman' || kind === 'elderWoman' || preset.girl ? 0.62 : kind === 'child' ? 0.8 : 1,
+      lash: kind === 'woman' || kind === 'elderWoman' || !!preset.girl,
+      lip: kind === 'woman' || kind === 'elderWoman' ? '#C9605E' : undefined,
+      glasses: preset.accessory === 'glasses-round' ? 'round' : preset.accessory ? 'square' : null,
+      glassesColor: preset.glassesColor,
+      moustache: preset.moustache ? preset.hairColor : null,
+    }, ref);
+    headG.add(this.face.group);
+
+    /* badan */
+    const t = buildTop(preset.top, preset.top === 'kurung' ? longTop(b) : b, hijab ? (() => 9) : (x, y, z) => Math.min(faceSDF(h)(x, y, z), 9));
+    const inBody = (m: MeshData, mat: THREE.Material, cast = true) => {
+      const o = put(this.spine, m, mat, cast);
+      o.position.y = -b.hip[1];
+      return o;
+    };
+    t.main.forEach((m) => inBody(m, top));
+    t.trim.forEach((m) => inBody(m, trim, false));
+    t.inner.forEach((m) => inBody(m, std('#F4F1EC', 0.9)));
+    t.skin.forEach((m) => inBody(m, skin));
+    if (preset.stethoscope) {
+      const s = buildStethoscope(b, t.surf);
+      inBody(s.tube, new THREE.MeshStandardMaterial({color: '#25232b', roughness: 0.38}));
+      const metal = new THREE.MeshStandardMaterial({color: '#d6d9df', roughness: 0.25, metalness: 0.55});
+      inBody(s.metal, metal);
+      inBody(s.disc, metal);
+    }
+
+    /* lengan */
+    const long = preset.sleeve ? preset.sleeve === 'long' : preset.top === 'kurung' || preset.top === 'hoodie' || preset.top === 'blouse' || hijab;
+    const a = b.arm;
+    for (const side of [1, -1] as const) {
+      const upper = new THREE.Group(), fore = new THREE.Group(), hand = new THREE.Group();
+      if (long) {
+        put(upper, limb(a.upper, a.r * 1.3, a.r * 1.3, 'cloth'), top);
+        put(fore, limb(a.fore * 0.9, a.r * 1.24, a.r * 1.18, 'cloth'), top);
+        const cuff = shortSleeve(a.fore * 0.97, a.r * 1.24, a.r * 1.22);
+        put(fore, cuff.main, top);
+        put(fore, cuff.trim, trim, false);
+        put(fore, limb(a.fore, a.r * 0.8, a.wrist, 'skin'), skin);
+      } else {
+        put(upper, limb(a.upper, a.r, a.r * 0.96, 'skin'), skin);
+        const sl = shortSleeve(a.upper * 0.72, a.r * 1.3, a.r * 1.68);
+        put(upper, sl.main, top);
+        put(upper, sl.trim, trim, false);
+        put(fore, limb(a.fore, a.r * 0.9, a.wrist, 'skin', {bulge: 0.05}), skin);
+      }
+      if (preset.watch && side > 0) {
+        const w = buildWatch(a.wrist * 1.04);
+        const wg = new THREE.Group();
+        wg.position.y = -a.fore + 0.12;
+        put(wg, w.band, new THREE.MeshStandardMaterial({color: '#1d1c22', roughness: 0.55}));
+        put(wg, w.face, new THREE.MeshStandardMaterial({color: '#141318', roughness: 0.18}));
+        fore.add(wg);
+      }
+      const meshes = new Map<HandPose, THREE.Mesh>();
+      this.arms.push({side, upper, fore, hand, meshes});
+      this.spine.add(upper, fore, hand);
+      hand.scale.set(side * b.hand, b.hand, b.hand);
+      hand.userData.skin = skin;
+    }
+
+    /* pinggang, kaki, kasut */
+    const pants = std(preset.bottomColor ?? (preset.top === 'scrubs' ? preset.topColor : hijab ? shift(preset.topColor, 0.82) : '#3E4A6B'), 0.9);
+    const skirt = preset.top === 'kurung' && !preset.girl ? true : preset.top === 'kurung';
+    this.root.add(this.spine);
+    this.spine.position.y = b.hip[1];
+    const lower = skirt ? skirtMesh(b) : legsMesh(b);
+    put(this.root, lower, pants);
+    const shoe = buildShoe(b.shoe);
+    for (const s of [1, -1]) {
+      const g = new THREE.Group();
+      g.position.set(b.hip[0] * s * 1.1, 0, -0.06);
+      g.rotation.y = s * 0.12;
+      const c = preset.shoeColor ?? (hijab ? '#5B4A57' : '#F2F1F4');
+      put(g, shoe.upper, std(c, 0.6));
+      put(g, shoe.sole, std(hijab ? '#E9E2DC' : '#FFFFFF', 0.7));
+      put(g, shoe.lace, new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.7}));
+      this.root.add(g);
+    }
+    this.spine.add(this.headPivot);
+  }
+
+  private setHand(a: ArmRig, p: HandPose) {
+    for (const m of a.meshes.values()) m.visible = false;
+    let m = a.meshes.get(p);
+    if (!m) {
+      m = new THREE.Mesh(handGeo(p), a.hand.userData.skin);
+      m.castShadow = m.receiveShadow = true;
+      a.meshes.set(p, m);
+      a.hand.add(m);
+    }
+    m.visible = true;
+  }
+
+  private poseArm(a: ArmRig, d: Arm, breath: number, wave: number) {
+    const b = this.body;
+    const s = a.side;
+    const kx = b.shoulder[0] / MAN.shoulder[0];
+    const reach = (b.arm.upper + b.arm.fore) / (MAN.arm.upper + MAN.arm.fore);
+    const S: V3 = [b.shoulder[0], b.shoulder[1] + breath * 0.025, b.shoulder[2]];
+    // sasaran relatif bahu lelaki, diskalakan ikut panjang lengan; tinggi ikut tanda badan
+    let W: V3 = [mix(d.w[0] * kx, S[0] + (d.w[0] - MAN.shoulder[0]) * reach, 0.5), mapY(b, d.w[1]), d.w[2] * mix(1, kx, 0.6)];
+    if (d.w[1] < MAN.shoulder[1] - 1.9) W[1] = S[1] + (d.w[1] - MAN.shoulder[1]) * reach;
+    const lift = smooth(-0.1, 1, (W[1] - S[1]) / (b.arm.upper + b.arm.fore));
+    S[1] += 0.2 * lift;
+    S[0] += -0.05 * lift;
+    const {upper: L1, fore: L2} = b.arm;
+    let v = sub(W, S);
+    let D = len(v);
+    if (D > L1 + L2 - 0.02) {
+      W = add(S, mul(v, (L1 + L2 - 0.02) / D));
+      v = sub(W, S);
+      D = len(v);
+    }
+    const n = norm(v);
+    const q = (L1 * L1 - L2 * L2 + D * D) / (2 * D);
+    const hh = Math.sqrt(Math.max(0, L1 * L1 - q * q));
+    let pole = sub(d.pole, mul(n, dot(d.pole, n)));
+    pole = norm(pole);
+    const E = add(add(S, mul(n, q)), mul(pole, hh));
+    const fx = (p: V3): V3 => [p[0] * s, p[1], p[2]];
+    const oy = -b.hip[1];
+    const [s2, e2, w2] = [fx(S), fx(E), fx(W)];
+    a.upper.position.set(s2[0], s2[1] + oy, s2[2]);
+    a.upper.quaternion.copy(basis(sub(e2, s2), [0, 0, 1]));
+    a.fore.position.set(e2[0], e2[1] + oy, e2[2]);
+    const palm = fx(d.palm), dir = fx(d.dir);
+    a.fore.quaternion.copy(basis(sub(w2, e2), palm));
+    a.hand.position.set(w2[0], w2[1] + oy, w2[2]);
+    a.hand.quaternion.copy(basis(dir, palm));
+    if (wave && s > 0) a.hand.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), wave));
+    this.setHand(a, d.hand);
+  }
+
+  update(st: CharState) {
+    const {face, pose} = st;
+    const L = add(st.lean, pose.lean);
+    this.spine.rotation.set(L[0], L[1], L[2]);
+    this.spine.scale.set(1, 1, 1 + st.breath * 0.012);
+    const H = add(st.head, pose.head);
+    this.headPivot.rotation.set(H[0] - L[0] * 0.5, H[1], H[2] - L[2] * 0.6, 'YXZ');
+    this.headPivot.position.y = this.neckY - this.body.hip[1] + st.breath * 0.012;
+    this.face.update(face);
+    // rahang & pipi
+    const p = this.headMesh.geometry.getAttribute('position') as THREE.BufferAttribute;
+    const arr = p.array as Float32Array;
+    const B = this.headBase;
+    const jaw = face.mL * JAW;
+    for (let i = 0; i < B.length; i += 3) {
+      const x = B[i], y = B[i + 1], z = B[i + 2];
+      let dy = 0, dz = 0, dx = 0;
+      if (z > -0.4 && y < 0.1) {
+        const w = smooth(-0.35, 0.45, z);
+        if (jaw) dy -= jaw * jawWeight(y, this.mouthY) * w;
+        if (face.smile) {
+          const ax = Math.abs(x);
+          const g = Math.exp(-(((ax - 0.52) / 0.2) ** 2) - ((y + 0.42) / 0.17) ** 2) * w * face.smile;
+          dz += g * 0.05;
+          dx += Math.sign(x) * g * 0.035;
+          dy += g * 0.025;
+        }
+      }
+      arr[i] = x + dx;
+      arr[i + 1] = y + dy;
+      arr[i + 2] = z + dz;
+    }
+    p.needsUpdate = true;
+    for (const a of this.arms) this.poseArm(a, a.side > 0 ? pose.R : pose.L, st.breath, st.wave ?? 0);
+  }
+}
+
+/** Baju kurung: labuh ke lutut. */
+const longTop = (b: BodyShape): BodyShape => {
+  const l = b.torso[b.torso.length - 1];
+  const y = b.knee + 0.15;
+  return {...b, hem: y, torso: [...b.torso, [y, l[1] * 1.1, l[2] * 1.1, l[3]]]};
+};
+
+const shadeOf = (f: SDF, reach = 0.6, lo = 0.45) => (p: V3, n: V3): V3 => {
+  const v = mix(lo, 1, occlusion(f, p, n, reach));
+  return [v, v, v];
+};
+
+const legsMesh = (b: BodyShape): MeshData => {
+  const [hx, hy, hz] = b.hip;
+  const pel = ell([0, hy + 0.12, hz + 0.02], [b.torso[b.torso.length - 1][1] * 0.93, 0.62, b.torso[b.torso.length - 1][2] * 0.92], 2.4);
+  const leg = (s: number): SDF => {
+    const th = cone([hx * s, hy - 0.1, hz], [hx * s * 1.05, b.knee, hz + 0.05], b.leg, b.leg * 0.93);
+    const sh = cone([hx * s * 1.05, b.knee, hz + 0.05], [hx * s * 1.1, 0.1, hz], b.leg * 0.93, b.leg * 0.97);
+    return (x, y, z) => smin(th(x, y, z), sh(x, y, z), 0.15);
+  };
+  const r = leg(1), l = leg(-1);
+  const f: SDF = (x, y, z) => {
+    let d = Math.min(r(x, y, z), l(x, y, z));
+    d = smin(d, pel(x, y, z), 0.28);
+    d -= 0.014 * smooth(b.ankle + 1.1, b.ankle, y) * Math.sin(y * 13 + x * 3);
+    return smax(d, b.ankle - 0.02 - y, 0.07);
+  };
+  return surfaceNets(f, [-1.4, b.ankle - 0.2, -1], [1.4, hy + 0.85, 1], 0.065, shadeOf(f));
+};
+
+const skirtMesh = (b: BodyShape): MeshData => {
+  const last = b.torso[b.torso.length - 1];
+  const f: SDF = (x, y, z) => {
+    const t = Math.max(0, Math.min(1, (b.hem + 0.4 - y) / (b.hem + 0.1)));
+    const w = mix(last[1] * 0.9, last[1] * 1.02, t), d = mix(last[2] * 0.9, last[2] * 1.05, t);
+    const a = Math.atan2(x / w, (z + 0.05) / d);
+    const g = Math.hypot(x / w, (z + 0.05) / d);
+    const rr = (g - 1) * Math.min(w, d) - 0.03 * t * Math.sin(a * 8 + 0.5);
+    return smax(rr, Math.max(y - b.hem - 0.5, 0.32 - y), 0.08);
+  };
+  return surfaceNets(f, [-1.5, 0.1, -1.2], [1.5, b.hem + 0.7, 1.2], 0.07, shadeOf(f));
+};

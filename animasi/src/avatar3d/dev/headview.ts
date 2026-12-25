@@ -1,0 +1,67 @@
+import * as THREE from 'three';
+import {buildHair} from '../hair';
+import {buildHead, faceSDF, FaceMap, HEADS} from '../head';
+import {FaceParams, FaceRig, NEUTRAL} from '../face';
+import {studioEnv, toGeo} from '../three-util';
+
+(window as any).shot = (views: number[], w: number, h: number, faces: Partial<FaceParams>[] = []) => {
+  const t0 = performance.now();
+  const shape = HEADS.man;
+  const hair = buildHair('side-part', shape);
+  const t1 = performance.now();
+  const head = buildHead(shape, hair.occluder);
+  const map = new FaceMap(faceSDF(shape));
+  const t2 = performance.now();
+  const canvas = document.createElement('canvas');
+  const r = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true, stencil: true, preserveDrawingBuffer: true});
+  const cols = Math.min(views.length, 5), rows = Math.ceil(views.length / cols);
+  r.setSize(w * cols, h * rows, false);
+  r.toneMapping = THREE.NeutralToneMapping;
+  r.shadowMap.enabled = true;
+  r.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene();
+  scene.environment = studioEnv(r);
+  scene.environmentIntensity = 0.55;
+  const skin = new THREE.MeshStandardMaterial({color: '#EDB68C', vertexColors: true, roughness: 0.62});
+  const hm = new THREE.MeshStandardMaterial({color: '#1d1717', vertexColors: true, roughness: 0.45});
+  const g = new THREE.Group();
+  for (const [m, mat] of [[head, skin], [hair.cap, hm], [hair.locks, hm]] as const) {
+    const o = new THREE.Mesh(toGeo(m), mat);
+    o.castShadow = o.receiveShadow = true;
+    g.add(o);
+  }
+  const face = new FaceRig(map, shape, {skin: '#EDB68C', brow: '#1d1717', glasses: 'round', glassesColor: '#5a5862'}, 1);
+  g.add(face.group);
+  scene.add(g);
+  const key = new THREE.DirectionalLight('#fff3e4', 2.4);
+  key.position.set(-3, 4, 6);
+  key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, {left: -3, right: 3, top: 3, bottom: -3, near: 1, far: 16});
+  key.shadow.bias = -0.0015;
+  key.shadow.normalBias = 0.02;
+  key.shadow.radius = 5;
+  scene.add(key);
+  const hemi = new THREE.HemisphereLight('#ffe9d6', '#b07a8a', 0.9);
+  hemi.position.set(-0.4, 0.8, 0.5);
+  scene.add(hemi);
+  const rim = new THREE.DirectionalLight('#b79cff', 1.0);
+  rim.position.set(4, 2.5, -4);
+  scene.add(rim);
+  const cam = new THREE.PerspectiveCamera(20, w / h, 0.1, 60);
+  cam.position.set(0, 0.35, 10.5);
+  cam.lookAt(0, 0.25, 0);
+  r.setScissorTest(true);
+  r.autoClear = true;
+  views.forEach((a, i) => {
+    g.rotation.y = (a * Math.PI) / 180;
+    face.update({...NEUTRAL, ...(faces[i] ?? {})});
+    const x = (i % cols) * w, y = (rows - 1 - Math.floor(i / cols)) * h;
+    r.setViewport(x, y, w, h);
+    r.setScissor(x, y, w, h);
+    r.render(scene, cam);
+  });
+  document.body.innerHTML = '';
+  document.body.appendChild(canvas);
+  return {hairMs: Math.round(t1 - t0), headMs: Math.round(t2 - t1)};
+};
