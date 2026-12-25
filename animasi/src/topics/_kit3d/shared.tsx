@@ -17,8 +17,9 @@ export {at, C, Pill, Pop, Txt, useCurrentFrame, interpolate, clamp};
 /** Pil teks 2D di tengah pada ketinggian `y` piksel. */
 export const Mid: React.FC<{a: number; y: number; out?: number; children: React.ReactNode}> = ({a, y, out, children}) => {
   const f = useCurrentFrame();
-  if (out !== undefined && f >= out) return null;
-  return <Pop at={a} style={{left: 0, width: 1080, top: y, display: 'flex', justifyContent: 'center'}}>{children}</Pop>;
+  if (out !== undefined && f >= out + 6) return null;
+  const k = out === undefined || f < out ? 1 : 1 - (f - out) / 6;
+  return <Pop at={a} style={{left: 0, width: 1080, top: y + 14 * (1 - k), display: 'flex', justifyContent: 'center', ...(k < 1 ? {opacity: k} : {})}}>{children}</Pop>;
 };
 /** Label nama watak di bawah. */
 export const Name: React.FC<{a: number; text: string; out?: number}> = ({a, text, out}) => (
