@@ -19,4 +19,16 @@ export const CAST = {
   /* 25 Dis: takut ke sekolah */
   damia: {...base, id: 'damia', kind: 'child', girl: true, skin: '#EDBB93', hair: 'hijab', hairColor: '#2b1b17', hijabColor: '#F6F4F8', top: 'kurung', topColor: '#F6F4F8', bottomColor: '#2C93BD', shoeColor: '#26242B'},
   ibuDamia: {...base, id: 'ibuDamia', skin: '#E8B28A', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#E9AFC0', top: 'kurung', topColor: '#A83E72'},
+  kawan: {...base, id: 'kawan', skin: '#C9966B', hair: 'short', hairColor: '#2A1C16', top: 'tee', topColor: '#5E8C5A', accessory: null, bottomColor: '#3A3A44'},
+  abang: {...base, id: 'abang', skin: '#D9A277', hair: 'short', hairColor: '#1E1512', top: 'tee', topColor: '#4C74B8', accessory: 'glasses', glassesColor: '#2b2b33', bottomColor: '#45414F'},
+  cucu: {...base, id: 'cucu', kind: 'child', skin: '#E2AC83', hair: 'boy', hairColor: '#241813', top: 'tee', topColor: '#F2A03D', bottomColor: '#3F5AA8'},
+  damiaRumah: {...base, id: 'damiaRumah', kind: 'child', girl: true, skin: '#EDBB93', hair: 'hijab', hairColor: '#2b1b17', hijabColor: '#F2A7C3', top: 'tee', topColor: '#8C7BE0', bottomColor: '#4F5FB0'},
+  cikgu: {...base, id: 'cikgu', skin: '#D9A074', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#3E7C86', top: 'kurung', topColor: '#6FB3A8'},
+  murid: {...base, id: 'murid', kind: 'child', skin: '#D59F76', hair: 'boy', hairColor: '#1f1512', top: 'tee', topColor: '#F6F4F8', bottomColor: '#2E4A7A', shoeColor: '#26242B'},
+  muridP: {...base, id: 'muridP', kind: 'child', girl: true, skin: '#F0C39E', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F6F4F8', bottomColor: '#2C93BD', shoeColor: '#26242B'},
+  /* ramai warga emas (babak statistik) */
+  atok2: {...base, id: 'atok2', skin: '#D8A57C', hair: 'short-grey', hairColor: '#DAD8D8', top: 'tee', topColor: '#5C8FC2', accessory: null, moustache: true, bottomColor: '#4A4650'},
+  atok3: {...base, id: 'atok3', skin: '#B9845C', hair: 'short-grey', hairColor: '#BDBABA', top: 'tee', topColor: '#C97B4A', accessory: 'glasses', glassesColor: '#2f2a28', bottomColor: '#55504A'},
+  nenek2: {...base, id: 'nenek2', kind: 'elderWoman', skin: '#E0B08A', hair: 'hijab', hairColor: '#999999', browColor: '#7a6d66', hijabColor: '#A9C7E8', top: 'kurung', topColor: '#4F74A8'},
+  nenek3: {...base, id: 'nenek3', kind: 'elderWoman', skin: '#C9946B', hair: 'hijab', hairColor: '#999999', browColor: '#6b5f59', hijabColor: '#E9C2CF', top: 'kurung', topColor: '#B0567C', accessory: 'glasses-round', glassesColor: '#5a3a3a'},
 } satisfies Record<string, Preset3D>;

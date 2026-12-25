@@ -171,15 +171,10 @@ export const pulse = (key: string, f: number, at: P3, o: {r?: number; color?: st
   return g;
 };
 
-/** Bayang lembut di atas supaya kapsyen mudah dibaca di atas set 3D yang cerah. */
-export const TopShade: React.FC<{h?: number; a?: number}> = ({h = 760, a = 0.8}) => (
-  <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: h, background: `linear-gradient(180deg, rgba(25,16,70,${a}) 0%, rgba(25,16,70,${a * 0.75}) 45%, rgba(25,16,70,0) 100%)`}} />
-);
 /** Pentas satu babak: bibir ikut suara, kamera bergerak perlahan, kapsyen sentiasa boleh dibaca. */
-export const Shot: React.FC<Omit<StageProps, 'voice' | 'dur'> & {p: SceneProps; shade?: number; children?: React.ReactNode}> = ({p, shade = 0.8, children, push = 1.05, ...st}) => (
+export const Shot: React.FC<Omit<StageProps, 'voice' | 'dur'> & {p: SceneProps; children?: React.ReactNode}> = ({p, shade, children, push = 1.05, ...st}) => (
   <AbsoluteFill>
-    <Stage3D {...st} push={push} dur={p.dur} voice={{wf: p.wf, start: p.start}} />
-    <TopShade a={shade} />
+    <Stage3D {...st} push={push} dur={p.dur} voice={{wf: p.wf, start: p.start}} shade={shade ?? (st.set?.startsWith('studio') ? 0.35 : 0.8)} />
     {children}
   </AbsoluteFill>
 );

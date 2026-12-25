@@ -41,6 +41,26 @@ export const POSES3D = {
   shoulder: pose(arm([1.95, 5.1, 0.45], [0.85, -0.35, 0.2], [-0.3, -0.92, 0.1], 'flat', [0.1, -1, -0.5]), DOWN, [0, 0.05, -0.06], [0.06, 0.2, -0.05]),
   /** tangan di bahu kanak-kanak yang berdiri di sebelah */
   childShoulder: pose(arm([1.72, 4.5, 0.42], [0.72, -0.62, 0.22], [-0.45, -0.85, 0.1], 'flat', [0.3, -0.4, -1]), DOWN, [0, 0.04, -0.05], [0.12, 0.28, -0.06]),
+  /** penumbuk azam di depan bahu */
+  azam: pose(arm([1.2, 6.0, 1.1], [-0.08, 1, 0.05], [-0.75, 0, 0.65], 'fist', [0.8, -1, -0.1]), HIP, [0, -0.04, 0], [-0.02, 0, 0.03]),
+  /** memegang sesuatu di mulut (vape, gelas) */
+  sip: pose(arm([0.74, 6.52, 1.66], [-0.62, 0.78, -0.05], [-0.45, 0.05, -0.9], 'hold', [0.85, -1, 0]), DOWN, [0, 0, 0], [0.02, 0, 0]),
+  /** memegang gelas/objek di depan dada */
+  offer: pose(arm([1.02, 5.3, 1.45], [-0.35, 0.72, 0.5], [-0.75, 0.1, -0.6], 'hold', [0.8, -1, 0]), DOWN, [0, 0, 0], [0, 0, 0]),
+  /** mengacau periuk */
+  stir: pose(arm([0.72, 5.15, 1.75], [-0.45, 0.1, 0.9], [-0.7, 0.1, -0.7], 'hold', [0.9, -0.8, 0]), arm([1.35, 4.55, 1.0], [-0.1, -0.1, 1], [-0.2, -1, 0], 'relax'), [0.05, 0, 0], [0.12, 0, 0]),
+  /** menjinjing beg */
+  carry: pose(arm([1.42, 3.95, 0.3], [0, -1, 0.05], [-1, 0, 0], 'fist', [0.6, 0, -1]), DOWN),
+  /** memeluk orang di sebelah (kanan penonton): satu tangan di belakang, satu di lengan */
+  sideHug: pose(arm([2.3, 5.3, -0.45], [0.9, -0.1, -0.05], [0, 0, 1], 'flat', [0.2, -1, -0.6]), arm([-0.72, 4.95, 1.12], [-0.95, 0.2, 0.05], [0, 0, -1], 'flat', [0.9, -0.6, 0.2]), [0, 0.04, -0.07], [0.04, 0.12, -0.13]),
+  /** kanak-kanak memeluk pinggang orang di depannya */
+  hugFront: pose(arm([0.85, 5.35, 1.75], [-0.5, 0.1, 0.85], [-0.85, 0, -0.5], 'flat', [1, -0.4, 0]), arm([0.75, 5.0, 1.7], [-0.5, 0.05, 0.85], [-0.85, 0, -0.5], 'flat', [1, -0.4, 0]), [0.1, 0, 0], [0.1, 0, 0.1]),
+  /** membelek senarai / papan klip di depan dada */
+  read: pose(arm([0.8, 5.35, 1.55], [-0.55, 0.45, 0.35], [-0.2, 0.1, -1], 'point', [0.9, -0.8, 0]), arm([0.62, 4.85, 1.25], [-0.35, 0.2, 0.9], [-0.3, 0.9, 0], 'hold', [0.8, -0.8, -0.2]), [0.03, 0, 0], [0.16, -0.04, 0]),
+  /** tapak tangan diangkat ke depan muka/kamera (hati di tapak tangan) */
+  showPalm: pose(arm([1.35, 6.35, 1.25], [0.08, 1, 0.02], [-0.05, 0, 1], 'open', [0.7, -1, -0.1]), DOWN, [0, -0.04, 0], [0, 0, -0.06]),
+  /** menyerah / tidak tahu */
+  shrug: pose(arm([1.75, 5.35, 0.7], [0.72, 0.45, 0.35], [-0.1, 0.92, 0.35], 'open', [0.3, -1, -0.4]), arm([1.75, 5.35, 0.7], [0.72, 0.45, 0.35], [-0.1, 0.92, 0.35], 'open', [0.3, -1, -0.4]), [0, 0, 0], [0.02, 0, 0.12]),
 } satisfies Record<string, PoseDef>;
 export type Pose3D = keyof typeof POSES3D;
 

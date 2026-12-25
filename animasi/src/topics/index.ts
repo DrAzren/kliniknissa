@@ -209,6 +209,14 @@ import {SCENES as S52} from './kencing-malam/scenes';
 import {Cover as Cover52} from './kencing-malam/Cover';
 import script52 from '../../topics/kencing-malam/script.json';
 import words52 from '../../topics/kencing-malam/words.json';
+import {SCENES as S53} from './berhenti-merokok/scenes';
+import {Cover as Cover53} from './berhenti-merokok/Cover';
+import script53 from '../../topics/berhenti-merokok/script.json';
+import words53 from '../../topics/berhenti-merokok/words.json';
+import {SCENES as S54} from './demensia/scenes';
+import {Cover as Cover54} from './demensia/Cover';
+import script54 from '../../topics/demensia/script.json';
+import words54 from '../../topics/demensia/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -270,5 +278,7 @@ export const TOPICS: Record<string, Topic> = {
   'jangkitan-kencing': {script: script50 as ScriptFile, words: words50 as WordsFile, scenes: S50, Cover: Cover50},
   'kebimbangan-sosial': {script: script51 as ScriptFile, words: words51 as WordsFile, scenes: S51, Cover: Cover51},
   'kencing-malam': {script: script52 as ScriptFile, words: words52 as WordsFile, scenes: S52, Cover: Cover52},
+  'berhenti-merokok': {script: script53 as ScriptFile, words: words53 as WordsFile, scenes: S53, Cover: Cover53},
+  'demensia': {script: script54 as ScriptFile, words: words54 as WordsFile, scenes: S54, Cover: Cover54},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };

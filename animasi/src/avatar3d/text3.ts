@@ -44,5 +44,6 @@ export const text3 = (s: string, size = 1, color: THREE.ColorRepresentation = '#
   g.scale.setScalar(k);
   const out = new THREE.Group();
   out.add(g);
+  out.userData.w = w * k;
   return out;
 };

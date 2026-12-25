@@ -51,7 +51,7 @@ export const Captions: React.FC<{phrases: Phrase[]; offset: number}> = ({phrases
         const on = t >= tk.start - 0.02;
         return (
           <span key={i} style={{color: tk.key ? C.yellow : '#fff', opacity: on ? 1 : 0.28}}>
-            {displayText(tk.text)}
+            {displayText(tk.text).replace(/–/g, '\u2060–\u2060')}
             {i < p.tokens.length - 1 ? (/,$/.test(tk.text) ? ', ' : ' ') : ''}
           </span>
         );

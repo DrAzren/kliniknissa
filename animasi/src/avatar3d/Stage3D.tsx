@@ -35,6 +35,34 @@ const blob = (i: number) => {
   return blobs[i];
 };
 
+let shadeMesh: THREE.Mesh | null = null;
+/** Satah menghadap kamera, 2.6 unit di belakang titik tengah; legap di atas dan hilang pada ~36% tinggi bingkai. */
+const captionShade = (cam: THREE.PerspectiveCamera, dist: number, h: number, a: number) => {
+  if (!shadeMesh) {
+    const g = new THREE.BufferGeometry();
+    const N = 24, pos: number[] = [], col: number[] = [], idx: number[] = [];
+    const c = new THREE.Color('#191046');
+    for (let j = 0; j <= N; j++) {
+      const t = j / N;
+      const u = Math.max(0, Math.min(1, (t - 0.42) / 0.58));
+      const al = 1 - u * u * (3 - 2 * u);
+      for (const x of [-0.5, 0.5]) pos.push(x, 0.5 - t * 0.37, 0), col.push(c.r, c.g, c.b, al);
+      if (j) idx.push(j * 2 - 2, j * 2, j * 2 - 1, j * 2 - 1, j * 2, j * 2 + 1);
+    }
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute('color', new THREE.Float32BufferAttribute(col, 4));
+    g.setIndex(idx);
+    shadeMesh = new THREE.Mesh(g, new THREE.MeshBasicMaterial({vertexColors: true, transparent: true, depthWrite: false, toneMapped: false}));
+    shadeMesh.renderOrder = 1;
+  }
+  const d = dist + 2.6, k = d / dist;
+  shadeMesh.quaternion.copy(cam.quaternion);
+  shadeMesh.position.copy(cam.position).add(new THREE.Vector3(0, 0, -d).applyQuaternion(cam.quaternion));
+  shadeMesh.scale.set(h * k, h * k, 1);
+  (shadeMesh.material as THREE.MeshBasicMaterial).opacity = a;
+  return shadeMesh;
+};
+
 const mixCam = (a: Cam, b: Cam, u: number): Cam => ({x: mix(a.x, b.x, u), y: mix(a.y, b.y, u), h: mix(a.h, b.h, u), yaw: mix(a.yaw ?? 0, b.yaw ?? 0, u), pitch: mix(a.pitch ?? 0, b.pitch ?? 0, u), z: mix(a.z ?? 0, b.z ?? 0, u)});
 const FOV = 20;
 
@@ -50,6 +78,8 @@ export type StageProps = {
   /** objek tambahan khusus babak (prop) */
   extra?: (f: number) => THREE.Object3D | null;
   voice?: {wf: WordsFile; start: number};
+  /** gelapkan latar di bahagian atas untuk kapsyen (0–1); watak dan prop di depan tidak terjejas */
+  shade?: number;
   width?: number;
   height?: number;
   style?: React.CSSProperties;
@@ -106,6 +136,10 @@ const draw = (cv: HTMLCanvasElement, f: number, fps: number, p: StageProps) => {
   const at = new THREE.Vector3(k.x, k.y, k.z ?? 0);
   cam.position.set(at.x + Math.sin(yaw) * Math.cos(pitch) * dist, at.y + Math.sin(pitch) * dist, at.z + Math.cos(yaw) * Math.cos(pitch) * dist);
   cam.lookAt(at);
+  if (p.shade) {
+    cam.updateMatrixWorld();
+    scene.add(captionShade(cam, dist, h, p.shade));
+  }
   addLights(scene, p.light ?? set?.light ?? 'studio', new THREE.Vector3(k.x, 4.5, 0), Math.min(9, Math.max(6, k.h * 0.6)));
   r.render(scene, cam);
   const x = cv.getContext('2d')!;
