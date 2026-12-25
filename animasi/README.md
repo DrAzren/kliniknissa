@@ -52,6 +52,30 @@ Contoh: `<Avatar preset={preset} mood="happy" pose="wave" width={560} />`
 ### Tambah avatar baru
 Tambah satu objek dalam `config/avatars.json` (salin `dr-azren`, tukar `id` dan warna). Medan: `skin`, `skinShade`, `hair` (`side-part`/`short`), `hairColor`, `top`, `topColor`, `topShade`, `accessory` (`glasses-round` atau `null`), `stethoscope`, `watch`, `stubble`. Kemudian `npm run render -- --avatar=<id-baru>`. Untuk gaya rambut/baju baharu, tambah bentuknya dalam `src/components/Avatar.tsx`. Sudah ada: `hair: "hijab"` (tudung bawal, warna `hijabColor`/`hijabShade`) dan `moustache: true`. Watak cerita yang bukan pencerita (contohnya Aina, Mak, Ayah dalam `kenali-bipolar`) ditakrif dalam fail `scenes.tsx` topik itu, bukan dalam `config/avatars.json`.
 
+## Gaya avatar 3D (mulai 25 Dis 2026)
+Semua muka manusia ialah avatar 3D yang dibina dengan kod (three.js dalam Remotion). Tiada imej AI. Contoh lengkap: topik `berhenti-merokok`, `demensia` dan `takut-ke-sekolah`.
+
+```
+src/avatar3d/cast.ts            barisan watak (Dr. Azren, Zaki, Mak Rokiah, Damia ...): warna kulit, rambut/tudung, baju
+src/avatar3d/actor.ts           Actor: x, z, yaw, mood, pose, legs, hold, talk ... (nilai tetap atau senarai [bingkai, nilai])
+src/avatar3d/poses.ts           pose dan mood
+src/avatar3d/kit3d.tsx          <Shot> (set + kamera + pelakon + prop) dan animasi prop (show, plaque, confetti, tears ...)
+src/avatar3d/world.ts           set: ruang tamu, dapur, bilik, klinik, jalan kampung, padang, pagar sekolah, studio
+src/avatar3d/props3.ts          prop 3D
+src/topics/_kit3d/shared.tsx    babak kongsi: Five3D ("5 perkara"), Closing3D, row3, tag3, driveIn (ambulans)
+```
+
+| Arahan | Fungsi |
+|---|---|
+| `npx tsx scripts/shots.ts --topic=<id> [--at=3.2,7.5] [--n=3] [--scale=0.4]` | Helaian semakan pantas dalam `out/shots/` (24 gambar ≈ 40 s). |
+| `npx tsx scripts/chunks.ts --topics=<id>,<id>` | Render akhir: bahagian 8 saat dalam 4 proses serentak, dicantum dan diberi audio ke `out/<id>/dr-azren.mp4`. Tiga video ≈ 35 minit tanpa GPU. |
+| `npm run cover -- --topic=<id>` | Thumbnail 3D. |
+
+- **Watak baharu:** tambah satu baris dalam `cast.ts` (salin watak yang hampir sama, tukar `id` dan warna).
+- **Selepas ubah kod:** `chunks.ts` melangkau bahagian yang sudah siap. Padam bahagian yang terjejas dalam `out/<id>/chunks/` dahulu.
+- **Ruang teks:** kapsyen duduk pada y 250–520 px dan label "#N" pada y 1385–1495 px. Letak muka dan prop di antaranya, sekurang-kurangnya 0.25 unit dari tepi.
+- **Huruf 3D:** fon 3D tiada `"`, `&` dan `›`. `text3` memberi ralat jika ada huruf yang tiada.
+
 ## Buat video topik baharu
 1. Salin `topics/dunia-tanpa-kesihatan-mental/` dan `src/topics/dunia-tanpa-kesihatan-mental/` ke id baharu.
 2. Edit `script.json`:

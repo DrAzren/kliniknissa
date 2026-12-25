@@ -139,7 +139,7 @@ const Klinik: React.FC<SceneProps> = (p) => {
         show(once('nk2', () => tag3('ada nikotin').clone()), k, aVape + 9, [1.85, 10.36, 1.35], 1, {seed: 2}),
       )}
     >
-      {f < aRokok - 6 ? <Stamp f={f} a={aCop} top="DIAGNOSIS" big="KETAGIH NIKOTIN" bigSize={92} y={510} /> : null}
+      <Stamp f={f} a={aCop} out={aRokok - 9} top="DIAGNOSIS" big="KETAGIH NIKOTIN" bigSize={92} y={510} />
     </Shot>
   );
 };

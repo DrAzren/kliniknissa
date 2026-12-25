@@ -87,11 +87,12 @@ export const Check: React.FC<{size?: number; bg?: string}> = ({size = 48, bg = C
 );
 
 /** Cop diagnosis besar. */
-export const Stamp: React.FC<{f: number; a: number; top: string; big: string; sub?: string; bigSize?: number; y?: number}> = ({f, a, top, big, sub, bigSize = 130, y = 560}) => {
-  if (f < a - 6) return null;
-  const s = interpolate(f - a + 6, [0, 6, 10], [1.8, 0.94, 1], clamp);
+export const Stamp: React.FC<{f: number; a: number; top: string; big: string; sub?: string; bigSize?: number; y?: number; out?: number}> = ({f, a, top, big, sub, bigSize = 130, y = 560, out = Infinity}) => {
+  if (f < a - 6 || f >= out + 6) return null;
+  const k = f < out ? 1 : 1 - (f - out) / 6;
+  const s = interpolate(f - a + 6, [0, 6, 10], [1.8, 0.94, 1], clamp) * (0.6 + 0.4 * k);
   return (
-    <div style={{position: 'absolute', left: 40, top: y, width: 1000, display: 'flex', justifyContent: 'center', transform: `scale(${s}) rotate(-5deg)`, opacity: interpolate(f - a + 6, [0, 3], [0, 1], clamp)}}>
+    <div style={{position: 'absolute', left: 40, top: y, width: 1000, display: 'flex', justifyContent: 'center', transform: `scale(${s}) rotate(-5deg)`, opacity: interpolate(f - a + 6, [0, 3], [0, 1], clamp) * k}}>
       <div style={{background: C.navy, border: `10px solid ${C.labelPink}`, borderRadius: 40, padding: '24px 54px', textAlign: 'center', boxShadow: '0 30px 70px rgba(18,11,51,.6)'}}>
         <Txt size={38} color={C.violet[4]}>{top}</Txt>
         <Txt size={bigSize} color={C.yellow} style={{lineHeight: 1.02, whiteSpace: 'pre'}}>{big}</Txt>
