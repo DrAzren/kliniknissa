@@ -167,6 +167,7 @@ export class Character {
       lip: kind === 'woman' || kind === 'elderWoman' ? '#C9605E' : undefined,
       glasses: preset.accessory === 'glasses-round' ? 'round' : preset.accessory ? 'square' : null,
       glassesColor: preset.glassesColor,
+      glassesTucked: hijab,
       moustache: preset.moustache ? preset.hairColor : null,
     }, ref);
     headG.add(this.face.group);

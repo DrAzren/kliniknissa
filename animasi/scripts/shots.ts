@@ -1,6 +1,6 @@
 // Gambar pegun pantas untuk semakan: beberapa pelayar serentak yang diguna semula, kemudian dicantum menjadi satu helaian.
 //   npx tsx scripts/shots.ts --topic=X [--scenes=intro,zaki] [--at=1.2,3.4] [--n=2] [--scale=0.5] [--cols=5] [--name=semak]
-//   npx tsx scripts/shots.ts --id=Gallery3D --frames=0,1,2
+//   npx tsx scripts/shots.ts --id=Demo3D --frames=0,60,120
 import path from 'node:path';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';

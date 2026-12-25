@@ -258,9 +258,9 @@ const Tiga: React.FC<SceneProps> = (p) => {
         (bat.userData.label as (u: boolean) => void)(k >= aPeluang - 2);
         return G(
           show(bat, k, 8, [1.7, 9.6, 0.5], 0.9, {rot: [0, -0.1, 0.03 * Math.sin(k * 0.9) * (drain < 0.4 && k < aKaun ? 1 : 0)]}),
-          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.3, h: 1.18, s: 0.54}), k, aKaun, [1.64, 8.25, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.3, h: 1.18, s: 0.54, em: 0.42}), k, aTamp, [1.64, 6.95, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
-          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.3, h: 1.18, s: 0.5, em: 0.42}), k, aGula, [1.64, 5.65, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.chat3(), 'Kaunseling', {w: 3.5, h: 1.18, s: 0.54, em: 0.265}), k, aKaun, [1.6, 8.25, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.patch3(), 'Tampalan\nnikotin', {w: 3.5, h: 1.18, s: 0.54, em: 0.265}), k, aTamp, [1.6, 6.95, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
+          show(row3('t3', () => K.gum3(), 'Gula-gula\ngetah nikotin', {w: 3.5, h: 1.18, s: 0.5, em: 0.265}), k, aGula, [1.6, 5.65, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
         );
       }}
     />
@@ -328,7 +328,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
       cam={{x: 0, y: 7.7, h: 13.4, pitch: 1}}
       actors={[
         {
-          preset: CAST.zaki, scale: 0.42, x: x - 0.1 * fall, y: y + hopY + 0.45 * Math.sin(Math.PI * clamp01((f - aTer - 1) / 8)) - 1.36 * fall, z: 0.9, noShadow: true, tilt: [-12 * fall, 0],
+          preset: CAST.zaki, scale: 0.42, x: x - 0.1 * fall, y: y + hopY + 0.45 * Math.sin(Math.PI * clamp01((f - aTer - 1) / 8)) - 1.1 * fall, z: 0.9, noShadow: true, tilt: [-12 * fall, 0],
           yaw: [[0, 12], [aTer - 2, 48], [aTak + 14, 22], [aJaya - 4, 0]],
           mood: [[0, 'smile'], [aTer, 'shock'], [aTak - 4, 'pain'], [aTak + 10, 'serious'], [aJaya - 4, 'joy']],
           pose: [[0, 'down'], [aTer, 'headBoth'], [aTak + 10, 'azam'], [aJaya - 4, 'cheer']],
@@ -367,9 +367,9 @@ const Segera: React.FC<SceneProps> = (p) => {
       actors={[{preset: CAST.zaki, x: -1.75, yaw: 8, mood: [[0, 'worried'], [aDada - 2, 'pain'], [aNafas, 'shock'], [aBatuk, 'pain']], pose: [[0, 'down'], [aDada - 5, 'chest'], [aBatuk - 2, 'cough']], flush: {color: '#8fa3b8', amount: 0.18}}]}
       extra={(k) => G(
         pulse('dada', k, [-1.7, 5.55, 1.7], {r: 1.35, color: '#FFD0D6', k: ramp(k, aDada, 6) * (1 - ramp(k, aBatuk, 8))}),
-        show(row3('sg', () => K.crackHeart(), 'Sakit dada', {w: 3.4, h: 1.24, s: 0.6, em: 0.46}), k, aDada, [1.7, 9.7, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
-        show(row3('sg', () => K.lungs3(), 'Sesak nafas', {w: 3.4, h: 1.24, s: 0.52, em: 0.46}), k, aNafas, [1.7, 8.32, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
-        show(row3('sg', () => K.tissue3(), 'Batuk\nberdarah', {w: 3.4, h: 1.24, s: 0.56, em: 0.44}), k, aBatuk, [1.7, 6.94, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
+        show(row3('sg', () => K.crackHeart(), 'Sakit\ndada', {w: 3.4, h: 1.24, s: 0.6, em: 0.35}), k, aDada, [1.7, 9.7, 0.4], 1, {seed: 1, rot: [0, -0.08, 0]}),
+        show(row3('sg', () => K.lungs3(), 'Sesak\nnafas', {w: 3.4, h: 1.24, s: 0.52, em: 0.35}), k, aNafas, [1.7, 8.32, 0.4], 1, {seed: 2, rot: [0, -0.08, 0]}),
+        show(row3('sg', () => K.tissue3(), 'Batuk\nberdarah', {w: 3.4, h: 1.24, s: 0.56, em: 0.35}), k, aBatuk, [1.7, 6.94, 0.4], 1, {seed: 3, rot: [0, -0.08, 0]}),
         driveIn(k, aRawat - 4, once('ambS', () => K.ambulance3()), [1.2, 3.5, 2.2], 0.78),
       )}
     >

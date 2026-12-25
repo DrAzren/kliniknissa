@@ -43,6 +43,8 @@ export type FaceStyle = {
   lip?: string;
   glasses?: 'round' | 'square' | null;
   glassesColor?: string;
+  /** tangkai pendek yang berakhir di bawah tudung */
+  glassesTucked?: boolean;
   moustache?: string | null;
 };
 
@@ -147,7 +149,7 @@ export class FaceRig {
     this.line = new Dyn(this.lineGeo(N), dark);
     this.line.mesh.renderOrder = 14;
     this.group.add(this.mask.mesh, this.cavity, this.tongue, this.teeth.mesh, this.rim.mesh, this.line.mesh);
-    if (st.glasses) this.group.add(this.buildGlasses(st.glasses, st.glassesColor ?? '#3b3a42'));
+    if (st.glasses) this.group.add(this.buildGlasses(st.glasses, st.glassesColor ?? '#3b3a42', !!st.glassesTucked));
     if (st.moustache) this.group.add(this.buildMoustache(st.moustache));
   }
 
@@ -350,7 +352,7 @@ export class FaceRig {
   }
 
   /* ---------- aksesori ---------- */
-  private buildGlasses(kind: 'round' | 'square', color: string): THREE.Group {
+  private buildGlasses(kind: 'round' | 'square', color: string, tucked: boolean): THREE.Group {
     const g = new THREE.Group();
     const metal = new THREE.MeshStandardMaterial({color, roughness: 0.28, metalness: 0.75, envMapIntensity: 1.6});
     const lens = new THREE.MeshPhysicalMaterial({color: '#ffffff', transparent: true, opacity: 0.1, roughness: 0.04, depthWrite: false});
@@ -402,7 +404,7 @@ export class FaceRig {
       // tangkai ke telinga
       const hx = cx + R * Math.cos(yaw);
       const hz = z0 - (cx + R) * Math.sin(yaw) * 0.9;
-      put(sweep(catmull([[s * hx, 0.05, hz], [s * (hx + 0.09), 0.055, hz - 0.07], [s * 1.07, 0.02, 0.35], [s * 1.13, -0.1, -0.12], [s * 1.12, -0.32, -0.32]], 18), {segs: 7, size: () => [0.019, 0.019], caps: true}), metal, false);
+      put(sweep(catmull([[s * hx, 0.05, hz], [s * (hx + 0.09), 0.055, hz - 0.07], ...((tucked ? [[s * 1.02, 0.03, 0.4], [s * 0.96, 0, 0.16]] : [[s * 1.07, 0.02, 0.35], [s * 1.13, -0.1, -0.12], [s * 1.12, -0.32, -0.32]]) as V3[])], 18), {segs: 7, size: () => [0.019, 0.019], caps: true}), metal, false);
     }
     // jambatan hidung
     const bx = cx - R * Math.cos(yaw) + 0.005;

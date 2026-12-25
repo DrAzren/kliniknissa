@@ -13,7 +13,7 @@ import {Stamp} from '../_kit/kit';
 import {at, C, Closing3D, driveIn, Five3D, Mid, Name, Pill, row3, SceneProps, tag3, tick3, useCurrentFrame} from '../_kit3d/shared';
 
 const clip = (key: string) => still(once(`clip|${key}`, () => K.clipboard3()), [0, -0.45, 0.45], 0.62, [Math.PI * 0.62, Math.PI, 0]);
-const bagHand = (key: string) => still(once(`bag|${key}`, () => K.shopBag()), [0, -0.62, 0.02], 0.8, [Math.PI, 0, 0]);
+const bagHand = (key: string) => still(once(`bag|${key}`, () => K.shopBag()), [0, -0.52, 0.08], 0.95, [0, 1.2, 0]);
 const q3 = (key: string, c: string, f: number, a: number, pos: P3, s: number, rz: number, seed: number, out?: number) => show(once(`q|${key}`, () => qmark(c)), f, a, pos, s, {rot: [0, 0, rz], seed, bob: 0.1, out});
 
 const Intro: React.FC<SceneProps> = (p) => {
@@ -205,7 +205,7 @@ const Satu: React.FC<SceneProps> = (p) => {
         extra={(k) => G(
           show(once('br1', () => K.brain3()), k, 10, [1.7, 9.05, 0.4], 1.1, {rot: [0, -0.25 + 0.15 * Math.sin(k / 16), 0]}),
           show(plaque('d1', () => K.hourglass3(), 'Penuaan biasa', {w: 2.9, h: 2.3, s: 0.72, at: [0, 0.32, 0.45], em: 0.4}), k, aBukan - 4, [1.75, 6.55, 0.6], 1, {rot: [0, -0.08, 0]}),
-          show(once('br1x', () => K.cross3()), k, aBukan + 10, [2.85, 7.5, 1.5], 1.05, {bob: 0}),
+          show(once('br1x', () => K.cross3()), k, aBukan + 10, [2.68, 7.5, 1.5], 1.0, {bob: 0}),
         )}
       />
     );
@@ -267,7 +267,7 @@ const Dua: React.FC<SceneProps> = (p) => {
 
 const Tiga: React.FC<SceneProps> = (p) => {
   const aTeka = at(p, 'Jangan teka', 0.6), aMur = at(p, 'Kemurungan', 1.8), aTir = at(p, 'masalah tiroid', 2.8), aB = at(p, 'kurang vitamin', 3.9), aUbat = at(p, 'kesan ubat', 5.6), aNampak = at(p, 'boleh nampak', 6.4), aRawat = at(p, 'boleh dirawat', 8.4);
-  const r = (k: number, i: number, icon: () => THREE.Object3D, label: string, a: number, s: number) => show(row3('dt', icon, label, {w: 3.25, h: 1.12, s, em: 0.31}), k, a, [1.66, 10.0 - i * 1.29, 0.4], 1, {seed: i, rot: [0, -0.08, 0]});
+  const r = (k: number, i: number, icon: () => THREE.Object3D, label: string, a: number, s: number) => show(row3('dt', icon, label, {w: 3.5, h: 1.12, s, em: 0.29}), k, a, [1.6, 10.0 - i * 1.29, 0.4], 1, {seed: i, rot: [0, -0.08, 0]});
   return (
     <Shot
       p={p}

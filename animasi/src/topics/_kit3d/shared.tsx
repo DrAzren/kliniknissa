@@ -35,8 +35,8 @@ export const row3 = (key: string, icon: () => THREE.Object3D, label: string, o: 
     i.scale.setScalar(s);
     i.position.set(-w / 2 + 0.78 + dx, dy, 0.42);
     g.add(i);
-    const t = text3(label, em, fg, {flat: true, depth: 0.03, maxW: w - 1.75, lineH: 1.1});
-    t.position.set(0.68, 0, 0.14);
+    const t = text3(label, em, fg, {flat: true, depth: 0.03, maxW: w - 1.45, lineH: 1.1});
+    t.position.set(0.575, 0, 0.14);
     g.add(t);
     return g;
   });

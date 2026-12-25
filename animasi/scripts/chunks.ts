@@ -17,7 +17,7 @@ const child = async () => {
   const serveUrl = arg('serve')!;
   const comp = await selectComposition({serveUrl, id: j.id, inputProps: j.props, browserExecutable, chromiumOptions});
   const tmp = j.out.replace(/\.mp4$/, '.part.mp4');
-  await renderMedia({serveUrl, composition: comp, inputProps: j.props, outputLocation: tmp, codec: 'h264', videoBitrate: '8M', muted: true, pixelFormat: 'yuv420p', frameRange: [j.from, j.to], concurrency: Number(arg('tabs', '1')), browserExecutable, chromiumOptions, timeoutInMilliseconds: 120000});
+  await renderMedia({serveUrl, composition: comp, inputProps: j.props, outputLocation: tmp, codec: 'h264', videoBitrate: '6500K', muted: true, pixelFormat: 'yuv420p', frameRange: [j.from, j.to], concurrency: Number(arg('tabs', '1')), browserExecutable, chromiumOptions, timeoutInMilliseconds: 120000});
   fs.renameSync(tmp, j.out);
 };
 
