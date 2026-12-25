@@ -46,7 +46,8 @@ export type FaceStyle = {
   moustache?: string | null;
 };
 
-class Dyn {
+/** Jejaring yang bucunya dikemas kini setiap bingkai. */
+export class Dyn {
   mesh: THREE.Mesh;
   private p: THREE.BufferAttribute;
   private n: THREE.BufferAttribute;
@@ -171,7 +172,7 @@ export class FaceRig {
     let top = hh * k;
     let bot = -hh * k;
     top = Math.min(top, hh * (1 - 1.7 * f.lid) - f.lidTilt * out * hh * 0.55 + (f.lidTilt ? -Math.abs(f.lidTilt) * hh * 0.28 : 0) + (f.lid || f.lidTilt ? 0 : hh));
-    bot = Math.max(bot, -hh * (1 - 1.5 * f.squint) - (f.squint ? 0 : hh) - s * s * hh * 0.55);
+    bot = Math.max(bot, -hh * (1 - 1.5 * f.squint) - (f.squint ? 0 : hh) - s * s * hh * 0.18);
     if (top < bot + 0.02) top = bot + 0.02;
     const q = Math.pow(e, 0.8);
     return {x: s * w, top: mix(arcY + th, top, q), bot: mix(arcY - th, bot, q), e: q};

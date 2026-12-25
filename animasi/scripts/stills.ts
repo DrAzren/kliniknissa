@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {renderStill} from '@remotion/renderer';
 import {arg, readJson, ROOT, topicDir, topicId} from './util';
-import {browserExecutable, getBundle, getComp} from './remotion';
+import {browserExecutable, chromiumOptions, getBundle, getComp} from './remotion';
 import {sceneTimings} from '../src/lib/timeline';
 
 (async () => {
@@ -25,7 +25,7 @@ import {sceneTimings} from '../src/lib/timeline';
   const files: string[] = [];
   for (const [name, t] of points) {
     const file = path.join(outDir, `${name}.png`);
-    await renderStill({serveUrl: await getBundle(), composition: comp, output: file, frame: Math.min(comp.durationInFrames - 1, Math.round(t * 30)), inputProps: props, browserExecutable});
+    await renderStill({serveUrl: await getBundle(), composition: comp, output: file, frame: Math.min(comp.durationInFrames - 1, Math.round(t * 30)), inputProps: props, browserExecutable, chromiumOptions});
     files.push(file);
     console.log('✓', name, t.toFixed(2) + 's');
   }

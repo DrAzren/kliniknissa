@@ -162,10 +162,16 @@ export const buildTop = (kind: string, b: BodyShape, headOcc: SDF): Top => {
     // baju dalam putih
     const tee = torsoSDF(b, -0.055, topY - 0.3, b.hem + 0.6, 0.08);
     const teeCut = ell([0, topY - 0.06, 0.1], [0.36 * k, 0.4 * k, 0.6]);
-    inner.push(surfaceNets((x, y, z) => smax(tee(x, y, z), -teeCut(x, y, z), 0.04), [-1.2 * k, yV - 0.3, -0.2], [1.2 * k, topY, 0.9], 0.06, (p) => {
+    inner.push(surfaceNets((x, y, z) => smax(tee(x, y, z), -teeCut(x, y, z), 0.04), [-0.75 * k, yV - 0.25, -0.1], [0.75 * k, topY, 0.9], 0.036, (p) => {
       const v = mix(0.72, 1, smooth(yV, yV + 0.4, p[1]));
       return [v, v, v];
     }));
+    const nk: V3[] = [];
+    for (let i = 0; i <= 20; i++) {
+      const a = mix(-1.35, 1.35, i / 20);
+      nk.push(frontOf(tee, Math.sin(a) * 0.355 * k, topY - 0.06 - Math.cos(a) * 0.395 * k, 0.002));
+    }
+    inner.push(sweep(catmull(nk, 40), {segs: 7, up: [0, 0, 1], size: () => [0.03, 0.022], caps: true, color: () => [1, 1, 1]}));
     // poket
     trim.push(panel(shell, 0.26 * k, 0.72 * k, mix(b.hem, topY, 0.42), mix(b.hem, topY, 0.61)));
     for (const m of [1, -1]) {
@@ -229,6 +235,30 @@ export const limb = (l: number, r0: number, r1: number, tint: 'skin' | 'cloth', 
       return tint === 'skin' ? [1, 1, 1] : [1, 1, 1];
     },
   });
+};
+
+/** Lengan lentur: satu tiub dari bahu ke pergelangan, siku membulat (tiada sambungan). `end` = bahagian lengan bawah yang ditutup. */
+export const armTube = (S: V3, E: V3, W0: V3, r0: number, rE: number, r1: number, end = 1): MeshData => {
+  const W: V3 = [mix(E[0], W0[0], end), mix(E[1], W0[1], end), mix(E[2], W0[2], end)];
+  const a = sub(E, S), b = sub(W, E);
+  const la = Math.hypot(...a), lb = Math.hypot(...b);
+  const rho = Math.min(0.46, la * 0.42, lb * 0.42);
+  const P1: V3 = [E[0] - (a[0] / la) * rho, E[1] - (a[1] / la) * rho, E[2] - (a[2] / la) * rho];
+  const P2: V3 = [E[0] + (b[0] / lb) * rho, E[1] + (b[1] / lb) * rho, E[2] + (b[2] / lb) * rho];
+  const pts: V3[] = [], rs: number[] = [];
+  const push = (p: V3, u: number) => {
+    pts.push(p);
+    rs.push(u < 0.5 ? mix(r0, rE, u * 2) : mix(rE, r1, (u - 0.5) * 2) + 0.022 * Math.sin(Math.PI * Math.min(1, (u - 0.5) * 2.6)));
+  };
+  for (let i = 0; i < 8; i++) push([mix(S[0], P1[0], i / 8), mix(S[1], P1[1], i / 8), mix(S[2], P1[2], i / 8)], (i / 8) * 0.38);
+  for (let i = 0; i <= 10; i++) {
+    const t = i / 10, q = 1 - t;
+    push([0, 1, 2].map((k) => q * q * P1[k] + 2 * q * t * E[k] + t * t * P2[k]) as V3, 0.38 + t * 0.24);
+  }
+  for (let i = 1; i <= 8; i++) push([mix(P2[0], W[0], i / 8), mix(P2[1], W[1], i / 8), mix(P2[2], W[2], i / 8)], 0.62 + (i / 8) * 0.38);
+  let n: V3 = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+  if (Math.hypot(...n) < 1e-3 * la * lb) n = Math.abs(a[2]) < 0.8 * la ? [0, 0, 1] : [1, 0, 0];
+  return sweep(pts, {segs: 20, up: norm(n), size: (_, i) => [rs[i], rs[i]], caps: true});
 };
 
 /** Lengan baju pendek: tiub longgar dengan kelim. */

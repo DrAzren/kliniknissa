@@ -41,7 +41,7 @@ export type Pose3D = keyof typeof POSES3D;
 
 const mixArm = (a: Arm, b: Arm, t: number): Arm => ({w: mixV(a.w, b.w, t), dir: mixV(a.dir, b.dir, t), palm: mixV(a.palm, b.palm, t), pole: mixV(a.pole, b.pole, t), hand: t < 0.5 ? a.hand : b.hand});
 export const mixPose = (a: PoseDef, b: PoseDef, t: number): PoseDef =>
-  t <= 0 ? a : t >= 1 ? b : {R: mixArm(a.R, b.R, t), L: mixArm(a.L, b.L, t), lean: mixV(a.lean, b.lean, t), head: mixV(a.head, b.head, t)};
+  t === 0 ? a : t === 1 ? b : {R: mixArm(a.R, b.R, t), L: mixArm(a.L, b.L, t), lean: mixV(a.lean, b.lean, t), head: mixV(a.head, b.head, t)};
 export const mirrorPose = (p: PoseDef): PoseDef => ({R: p.L, L: p.R, lean: [p.lean[0], -p.lean[1], -p.lean[2]], head: [p.head[0], -p.head[1], -p.head[2]]});
 
 /* ---------- mood ---------- */
@@ -67,8 +67,8 @@ export const MOODS3D = {
 export type Mood3D = keyof typeof MOODS3D;
 
 export const mixFace = (a: FaceParams, b: FaceParams, t: number): FaceParams => {
-  if (t <= 0) return a;
-  if (t >= 1) return b;
+  if (t === 0) return a;
+  if (t === 1) return b;
   const o = {} as Record<string, unknown>;
   for (const k of Object.keys(a) as (keyof FaceParams)[]) {
     const x = a[k], y = b[k];

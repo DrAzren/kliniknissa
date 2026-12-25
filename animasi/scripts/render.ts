@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import {execFileSync, spawnSync} from 'node:child_process';
 import {renderMedia, renderStill} from '@remotion/renderer';
 import {arg, readJson, ROOT, topicDir, topicId} from './util';
-import {browserExecutable, getBundle, getComp} from './remotion';
+import {browserExecutable, chromiumOptions, getBundle, getComp} from './remotion';
 
 const TARGET_LUFS = -14;
 const MAX_TP = -1.05;
@@ -34,7 +34,7 @@ async function renderOne(topic: string, avatar: string, coverIntro: boolean) {
   let last = -1;
   await renderMedia({
     serveUrl: await getBundle(), composition: comp, inputProps: props, outputLocation: raw, codec: 'h264',
-    videoBitrate: '8M', audioCodec: 'aac', audioBitrate: '192k', pixelFormat: 'yuv420p', browserExecutable, concurrency: 4,
+    videoBitrate: '8M', audioCodec: 'aac', audioBitrate: '192k', pixelFormat: 'yuv420p', browserExecutable, chromiumOptions, concurrency: 4,
     onProgress: ({progress}) => {
       const p = Math.floor(progress * 10);
       if (p !== last) { last = p; process.stdout.write(`${p * 10}% `); }
@@ -66,7 +66,7 @@ async function cover(topic: string, avatar: string) {
   const props = {topic, avatar};
   const comp = await getComp('Cover', props);
   const file = path.join(outDir, `${avatar}-cover.png`);
-  await renderStill({serveUrl: await getBundle(), composition: comp, output: file, inputProps: props, browserExecutable});
+  await renderStill({serveUrl: await getBundle(), composition: comp, output: file, inputProps: props, browserExecutable, chromiumOptions});
   console.log('  ✓', file);
 }
 

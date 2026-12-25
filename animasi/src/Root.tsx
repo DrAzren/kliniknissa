@@ -4,6 +4,7 @@ import {Video, CoverStill, VideoProps, COVER_INTRO, TAIL} from './Video';
 import {AvatarSheet} from './AvatarSheet';
 import {TOPICS} from './topics';
 import {FPS, H, W} from './theme';
+import {Cast3D, Demo3D, DEMO_FRAMES} from './avatar3d/Demo';
 import './fonts';
 
 const calc: CalculateMetadataFunction<VideoProps> = ({props}) => {
@@ -20,6 +21,8 @@ export const Root: React.FC = () => (
       defaultProps={{topic: 'dunia-tanpa-kesihatan-mental', avatar: 'dr-azren', coverIntro: false, silent: false} as VideoProps}
       calculateMetadata={calc} />
     <Still id="Cover" component={CoverStill} width={W} height={H} defaultProps={{topic: 'dunia-tanpa-kesihatan-mental', avatar: 'dr-azren'}} />
+    <Composition id="Demo3D" component={Demo3D} width={W} height={H} fps={FPS} durationInFrames={DEMO_FRAMES} />
+    <Still id="Cast3D" component={Cast3D} width={1920} height={1080} />
     <Still id="AvatarSheet" component={AvatarSheet} width={1080} height={1920} defaultProps={{avatar: 'dr-azren'}} />
   </>
 );

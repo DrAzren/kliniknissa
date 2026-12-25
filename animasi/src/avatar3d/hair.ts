@@ -157,15 +157,16 @@ const shortMan = (k = 1): Lock[] => {
     L.push({p: [[44 * s, 42, -0.04], [58 * s, 42, 0.13], [76 * s, 31, 0.16], [96 * s, 14, 0.12]], w: 0.2, t: 0.1});
     L.push({p: [[52 * s, 56, 0.03], [72 * s, 54, 0.17], [92 * s, 40, 0.18], [108 * s, 20, 0.13]], w: 0.22, t: 0.11});
   }
-  // atas: helai pendek menyerong ke satu sisi, dari depan ke belakang
-  for (let r = 0; r < 4; r++)
+  // atas: helai pendek menyerong ke satu sisi, dari depan ke belakang, merendah ke ubun-ubun
+  for (let r = 0; r < 3; r++)
     for (let i = 0; i < 6; i++) {
       const az = mix(-46, 40, i / 5) + (r % 2 ? 7 : 0) + jitter(i, r) * 4;
       const el = 46 + r * 12;
-      L.push({p: [[az, el, r ? 0.06 : -0.05], [az - 7, el + 9, (0.2 + r * 0.02) * k], [az - 18, el + 17, (0.24 + r * 0.015) * k], [az - 34 - r * 6, el + 21, 0.17 * k]], w: 0.2, t: 0.12, blunt: 2.2});
+      L.push({p: [[az, el, r ? 0.06 : -0.05], [az - 7, Math.min(80, el + 9), (0.2 - r * 0.012) * k], [az - 18, Math.min(81, el + 17), (0.22 - r * 0.015) * k], [az - 34 - r * 6, Math.min(80, el + 20), 0.15 * k]], w: 0.2, t: 0.11, blunt: 2.2});
     }
-  L.push({p: [[90, 72, 0.08], [130, 84, 0.24], [-160, 76, 0.24], [-168, 58, 0.18]], w: 0.26, t: 0.12});
-  L.push({p: [[-90, 72, 0.08], [-150, 84, 0.24], [165, 74, 0.24], [165, 56, 0.18]], w: 0.26, t: 0.12});
+  L.push({p: [[70, 66, 0.08], [100, 80, 0.2], [168, 78, 0.2], [186, 56, 0.17]], w: 0.3, t: 0.1});
+  L.push({p: [[-70, 66, 0.08], [-110, 80, 0.19], [-168, 74, 0.2], [-178, 52, 0.17]], w: 0.3, t: 0.1});
+  L.push({p: [[0, 78, 0.12], [30, 86, 0.2], [170, 82, 0.2], [180, 62, 0.18]], w: 0.3, t: 0.1});
   return L;
 };
 
@@ -243,7 +244,7 @@ export const buildHair = (style: HairStyle, h: HeadShape): {cap: MeshData; locks
   const s = new Scalp(faceSDF(h));
   const L = {'side-part': sidePart, short: shortMan, 'short-grey': elderMan, boy, girl, baby}[style]();
   const capF = capSDF(h, style === 'baby' ? 0.025 : 0.1, style === 'short-grey' ? HAIRLINE_ELDER : HAIRLINE_MALE);
-  const cap = surfaceNets(capF, [-1.3, -1.1, -1.5], [1.3, 1.6, 1.2], 0.055, () => [0.75, 0.75, 0.75]);
+  const cap = surfaceNets(capF, [-1.3, -1.1, -1.5], [1.3, 1.6, 1.2], 0.044, () => [0.75, 0.75, 0.75]);
   const locks = mergeMesh(L.map((l, i) => lockMesh(s, l, 1 + jitter(i, 5) * 0.08)));
   return {cap, locks, occluder: capF};
 };

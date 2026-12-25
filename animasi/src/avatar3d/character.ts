@@ -1,8 +1,8 @@
 // Himpunkan satu watak: kepala + muka + rambut/tudung + baju + tangan + kaki, dengan rangka dan IK lengan.
 import * as THREE from 'three';
 import type {AvatarPreset} from '../components/Avatar';
-import {BODIES, BodyShape, buildShoe, buildStethoscope, buildTop, buildWatch, limb, shortSleeve} from './body';
-import {FaceParams, FaceRig, JAW, jawWeight} from './face';
+import {armTube, BODIES, BodyShape, buildShoe, buildStethoscope, buildTop, buildWatch, shortSleeve} from './body';
+import {Dyn, FaceParams, FaceRig, JAW, jawWeight} from './face';
 import {add, cone, cross, dot, ell, len, MeshData, mix, mul, norm, occlusion, SDF, smax, smin, smooth, sub, surfaceNets, V3} from './geo';
 import {buildHair, HairStyle} from './hair';
 import {buildHand, HandPose} from './hand';
@@ -59,6 +59,8 @@ type ArmRig = {
   fore: THREE.Group;
   hand: THREE.Group;
   meshes: Map<HandPose, THREE.Mesh>;
+  /** tiub yang dibengkokkan setiap bingkai: [jejaring, jejari bahu, siku, hujung, bahagian lengan bawah] */
+  tubes: [Dyn, number, number, number, number][];
 };
 
 const MAN = BODIES.man;
@@ -81,6 +83,7 @@ export class Character {
   private headBase: Float32Array;
   private arms: ArmRig[] = [];
   private neckY: number;
+  private skinMat: THREE.MeshStandardMaterial;
   private mouthY: number;
 
   constructor(readonly preset: Preset3D, ref = 1) {
@@ -92,7 +95,7 @@ export class Character {
     this.neckY = b.chin + 0.12;
 
     const std = (color: THREE.ColorRepresentation, roughness: number, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({color, roughness, vertexColors: true, ...extra});
-    const skin = std(preset.skin, 0.6);
+    const skin = (this.skinMat = std(preset.skin, 0.6));
     const top = std(preset.topColor, 0.88);
     const trim = new THREE.MeshStandardMaterial({color: shift(preset.topColor, 0.62), roughness: 0.9});
     const put = (g: THREE.Object3D, m: MeshData, mat: THREE.Material, cast = true) => {
@@ -166,19 +169,29 @@ export class Character {
     const a = b.arm;
     for (const side of [1, -1] as const) {
       const upper = new THREE.Group(), fore = new THREE.Group(), hand = new THREE.Group();
+      const tubes: ArmRig['tubes'] = [];
+      const tube = (mat: THREE.Material, r0: number, rE: number, r1: number, end: number) => {
+        const m = armTube([0, 0, 0], [0, -a.upper, 0], [0, -a.upper - a.fore, 0.01], r0, rE, r1, end);
+        m.col = new Float32Array(m.pos.length).fill(1);
+        const d = new Dyn(m, mat);
+        d.mesh.castShadow = d.mesh.receiveShadow = true;
+        this.spine.add(d.mesh);
+        tubes.push([d, r0, rE, r1, end]);
+      };
       if (long) {
-        put(upper, limb(a.upper, a.r * 1.3, a.r * 1.3, 'cloth'), top);
-        put(fore, limb(a.fore * 0.9, a.r * 1.24, a.r * 1.18, 'cloth'), top);
-        const cuff = shortSleeve(a.fore * 0.97, a.r * 1.24, a.r * 1.22);
-        put(fore, cuff.main, top);
-        put(fore, cuff.trim, trim, false);
-        put(fore, limb(a.fore, a.r * 0.8, a.wrist, 'skin'), skin);
+        tube(top, a.r * 1.36, a.r * 1.24, a.r * 1.17, 0.92);
+        tube(skin, a.r * 0.8, a.r * 0.8, a.wrist, 1.02);
+        const cuff = shortSleeve(a.fore * 0.97, a.r * 1.2, a.r * 1.22);
+        const cg = new THREE.Group();
+        cg.scale.set(1, 1, 1);
+        put(cg, cuffRing(a.fore, a.r * 1.24), top);
+        put(cg, cuff.trim, trim, false);
+        fore.add(cg);
       } else {
-        put(upper, limb(a.upper, a.r, a.r * 0.96, 'skin'), skin);
+        tube(skin, a.r, a.r * 0.95, a.wrist, 1.02);
         const sl = shortSleeve(a.upper * 0.72, a.r * 1.3, a.r * 1.68);
         put(upper, sl.main, top);
         put(upper, sl.trim, trim, false);
-        put(fore, limb(a.fore, a.r * 0.9, a.wrist, 'skin', {bulge: 0.05}), skin);
       }
       if (preset.watch && side > 0) {
         const w = buildWatch(a.wrist * 1.04);
@@ -189,7 +202,7 @@ export class Character {
         fore.add(wg);
       }
       const meshes = new Map<HandPose, THREE.Mesh>();
-      this.arms.push({side, upper, fore, hand, meshes});
+      this.arms.push({side, upper, fore, hand, meshes, tubes});
       this.spine.add(upper, fore, hand);
       hand.scale.set(side * b.hand, b.hand, b.hand);
       hand.userData.skin = skin;
@@ -236,6 +249,7 @@ export class Character {
     const S: V3 = [b.shoulder[0], b.shoulder[1] + breath * 0.025, b.shoulder[2]];
     // sasaran relatif bahu lelaki, diskalakan ikut panjang lengan; tinggi ikut tanda badan
     let W: V3 = [mix(d.w[0] * kx, S[0] + (d.w[0] - MAN.shoulder[0]) * reach, 0.5), mapY(b, d.w[1]), d.w[2] * mix(1, kx, 0.6)];
+    if (this.preset.hair === 'hijab' && d.w[1] > MAN.chin - 0.5) W[0] += 0.2; // tangan di luar kain tudung
     if (d.w[1] < MAN.shoulder[1] - 1.9) W[1] = S[1] + (d.w[1] - MAN.shoulder[1]) * reach;
     const lift = smooth(-0.1, 1, (W[1] - S[1]) / (b.arm.upper + b.arm.fore));
     S[1] += 0.2 * lift;
@@ -260,12 +274,20 @@ export class Character {
     a.upper.position.set(s2[0], s2[1] + oy, s2[2]);
     a.upper.quaternion.copy(basis(sub(e2, s2), [0, 0, 1]));
     a.fore.position.set(e2[0], e2[1] + oy, e2[2]);
+    const o = (p: V3): V3 => [p[0], p[1] + oy, p[2]];
+    for (const [t, r0, rE, r1, end] of a.tubes) t.set(armTube(o(s2), o(e2), o(w2), r0, rE, r1, end));
     const palm = fx(d.palm), dir = fx(d.dir);
     a.fore.quaternion.copy(basis(sub(w2, e2), palm));
     a.hand.position.set(w2[0], w2[1] + oy, w2[2]);
     a.hand.quaternion.copy(basis(dir, palm));
     if (wave && s > 0) a.hand.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), wave));
     this.setHand(a, d.hand);
+  }
+
+  /** Warna kulit sementara: demam (merah) atau pucat. */
+  flush(color: string | null, amount: number) {
+    this.skinMat.color.set(this.preset.skin);
+    if (color && amount) this.skinMat.color.lerp(new THREE.Color(color), amount);
   }
 
   update(st: CharState) {
@@ -304,6 +326,19 @@ export class Character {
     for (const a of this.arms) this.poseArm(a, a.side > 0 ? pose.R : pose.L, st.breath, st.wave ?? 0);
   }
 }
+
+/** Hujung lengan panjang: gelang kain yang berongga di pergelangan. */
+const cuffRing = (l: number, r: number): MeshData => {
+  const f: SDF = (x, y, z) => {
+    const rr = Math.hypot(x, z);
+    const side = Math.abs(rr - r * 0.93) - 0.035;
+    return smax(side, Math.abs(y + l * 0.88) - 0.13, 0.05);
+  };
+  return surfaceNets(f, [-r - 0.1, -l * 0.88 - 0.25, -r - 0.1], [r + 0.1, -l * 0.88 + 0.25, r + 0.1], 0.036, (p) => {
+    const v = Math.hypot(p[0], p[2]) < r * 0.93 ? 0.5 : 1;
+    return [v, v, v];
+  });
+};
 
 /** Baju kurung: labuh ke lutut. */
 const longTop = (b: BodyShape): BodyShape => {
