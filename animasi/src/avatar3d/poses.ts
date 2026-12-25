@@ -6,12 +6,15 @@ import {HandPose} from './hand';
 /** Koordinat untuk lengan sebelah kanan penonton, pada saiz badan lelaki dewasa (x + = ke luar badan). */
 export type Arm = {w: V3; dir: V3; palm: V3; pole: V3; hand: HandPose};
 export type PoseDef = {R: Arm; L: Arm; lean: V3; head: V3};
+/** Sudut kaki dalam radian: hip + = peha ke depan, knee + = betis ke belakang, foot 0 = tapak rata, 1 = ikut betis. */
+export type Leg = {hip: number; knee: number; foot?: number; out?: number};
+export type Legs = {R: Leg; L: Leg; /** lambungan di atas lantai */ hop?: number; /** anjakan tetap badan (jika tiada, kaki terendah menyentuh lantai) */ dy?: number};
 
 const POLE: V3 = [0.55, -0.75, -0.6];
-const arm = (w: V3, dir: V3, palm: V3, hand: HandPose = 'relax', pole: V3 = POLE): Arm => ({w, dir, palm, pole, hand});
-const DOWN = arm([1.4, 3.82, 0.14], [0.02, -1, 0.12], [-1, 0, -0.12], 'relax', [0.6, 0, -1]);
-const HIP = arm([1.3, 4.72, 0.22], [-0.86, -0.42, 0.18], [-0.2, 0.25, -1], 'fist', [1, 0, -0.45]);
-const pose = (R: Arm, L: Arm = DOWN, lean: V3 = [0, 0, 0], head: V3 = [0, 0, 0]): PoseDef => ({R, L, lean, head});
+export const arm = (w: V3, dir: V3, palm: V3, hand: HandPose = 'relax', pole: V3 = POLE): Arm => ({w, dir, palm, pole, hand});
+export const DOWN = arm([1.4, 3.82, 0.14], [0.02, -1, 0.12], [-1, 0, -0.12], 'relax', [0.6, 0, -1]);
+export const HIP = arm([1.3, 4.72, 0.22], [-0.86, -0.42, 0.18], [-0.2, 0.25, -1], 'fist', [1, 0, -0.45]);
+export const pose = (R: Arm, L: Arm = DOWN, lean: V3 = [0, 0, 0], head: V3 = [0, 0, 0]): PoseDef => ({R, L, lean, head});
 
 export const POSES3D = {
   down: pose(DOWN),
@@ -79,3 +82,18 @@ export const mixFace = (a: FaceParams, b: FaceParams, t: number): FaceParams => 
   return o as unknown as FaceParams;
 };
 export const mixMood = (a: MoodDef, b: MoodDef, t: number): MoodDef => ({face: mixFace(a.face, b.face, t), head: mixV(a.head, b.head, t), lean: mixV(a.lean, b.lean, t)});
+
+/* ---------- berlari / berjalan (fasa dalam radian; satu kitar = 2π = dua langkah) ---------- */
+export const runLegs = (ph: number, k = 1): Legs => {
+  const leg = (p: number): Leg => ({hip: k * (0.32 + 0.82 * Math.sin(p)), knee: k * (0.28 + 1.35 * Math.max(0, Math.cos(p)) ** 1.3), foot: 0.75});
+  return {R: leg(ph), L: leg(ph + Math.PI), hop: 0.16 * k * Math.abs(Math.sin(ph))};
+};
+export const walkLegs = (ph: number, k = 1): Legs => {
+  const leg = (p: number): Leg => ({hip: k * 0.42 * Math.sin(p), knee: k * (0.06 + 0.55 * Math.max(0, Math.cos(p))), foot: 0.6});
+  return {R: leg(ph), L: leg(ph + Math.PI)};
+};
+export const runPose = (ph: number): PoseDef => {
+  const a = (s: number): Arm => arm([1.12 - 0.18 * Math.max(0, s), 5.02 + 0.62 * Math.max(0, s) + 0.1 * s, 0.3 + 0.95 * s], [-0.2, 0.3 + 0.5 * s, 0.95], [-1, 0, -0.05], 'fist', [0.5, -0.3, -1]);
+  const s = Math.sin(ph);
+  return {R: a(-s), L: a(s), lean: [0.13, 0.1 * s, 0], head: [-0.08, -0.05 * s, 0]};
+};

@@ -100,7 +100,7 @@ export function tokens(script: ScriptFile, wf: WordsFile): Token[] {
   return toks;
 }
 
-const endsSentence = (t: string) => /[.,?!…​]$/.test(t) || t.endsWith('...');
+const endsSentence = (t: string) => /[.,?!…​]["”]?$/.test(t);
 
 export function phrases(script: ScriptFile, wf: WordsFile): Phrase[] {
   const toks = tokens(script, wf);
@@ -120,8 +120,8 @@ export function phrases(script: ScriptFile, wf: WordsFile): Phrase[] {
     cur.push(t);
     const next = toks[i + 1];
     const nextEnds = next && endsSentence(next.text);
-    const comma = /,$/.test(t.text) && !/[.?!…]$/.test(t.text);
-    const nextIsLast = next && /[.?!…]$/.test(next.text) && !/,$/.test(next.text);
+    const comma = /,["”]?$/.test(t.text);
+    const nextIsLast = next && /[.?!…]["”]?$/.test(next.text);
     const hardEnd = endsSentence(t.text) && !comma;
     const softEnd = comma && cur.length >= 2 && !(nextIsLast && cur.length < 4);
     if (hardEnd || softEnd || cur.length >= 5 || (cur.length >= 4 && !nextEnds)) flush();

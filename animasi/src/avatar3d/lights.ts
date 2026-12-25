@@ -1,11 +1,14 @@
 // Pencahayaan standard: cahaya utama hangat dari kiri atas, isi lembut, cahaya tepi ungu dari belakang.
 import * as THREE from 'three';
 
-export type Mood3DLight = 'studio' | 'day' | 'night' | 'warm';
+export type Mood3DLight = 'studio' | 'day' | 'night' | 'warm' | 'dusk' | 'alert' | 'morning';
 const L: Record<Mood3DLight, {key: string; keyI: number; sky: string; ground: string; hemi: number; rim: string; rimI: number; env: number}> = {
   studio: {key: '#fff1e0', keyI: 2.35, sky: '#ffeede', ground: '#a87c92', hemi: 0.95, rim: '#b7a2ff', rimI: 1.5, env: 0.5},
   day: {key: '#fff3dc', keyI: 2.7, sky: '#e9f3ff', ground: '#c9a58c', hemi: 1.05, rim: '#ffe2b8', rimI: 1.1, env: 0.55},
-  night: {key: '#cfd3ff', keyI: 1.45, sky: '#a9a6e8', ground: '#4a3a78', hemi: 0.85, rim: '#8f7bff', rimI: 2.0, env: 0.35},
+  night: {key: '#ffdcb4', keyI: 1.85, sky: '#c9c2f2', ground: '#7a5f96', hemi: 1.0, rim: '#8f7bff', rimI: 2.2, env: 0.4},
+  dusk: {key: '#ffd2a6', keyI: 1.75, sky: '#f0cdea', ground: '#b98aa0', hemi: 1.25, rim: '#ff9a62', rimI: 2.6, env: 0.5},
+  alert: {key: '#ffe3dc', keyI: 2.3, sky: '#ffd9dc', ground: '#a0506a', hemi: 0.95, rim: '#ff8aa0', rimI: 1.7, env: 0.45},
+  morning: {key: '#fff0d6', keyI: 2.4, sky: '#fff6ea', ground: '#d2a890', hemi: 1.1, rim: '#ffdca8', rimI: 1.2, env: 0.55},
   warm: {key: '#ffdcae', keyI: 2.3, sky: '#ffe6cc', ground: '#9a6a70', hemi: 0.95, rim: '#ffb98a', rimI: 1.3, env: 0.45},
 };
 

@@ -1,0 +1,261 @@
+{
+ "id": "takut-ke-sekolah",
+ "title": "Anak Takut ke Sekolah: Bukan Mengada",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Anak menangis, sakit perut, tak mahu ke sekolah? Jangan terus kata dia mengada.\n\n[storytelling] Adik Damia, tujuh tahun, baru masuk Tahun Satu. Setiap pagi, perutnya sakit. Di pintu pagar, dia peluk ibunya kuat-kuat. \"Adik nak balik.\" Tapi hujung minggu, sakit perutnya hilang.\n\n[curious] Doktor memeriksanya, dan tak jumpa penyakit fizikal. Rupa-rupanya... Damia mengalami kebimbangan berpisah.\n\nRasa takut pada awal sekolah memang biasa. Ini lima cara membantu anak.\n\nSatu. Sakit perutnya memang betul terasa, walaupun puncanya cemas. Jangan ketawakan dia.\n\nDua. Berlatih awal. Lawat sekolah, cuba pakai uniform, dan biasakan tidur awal.\n\nTiga. Ucap selamat tinggal dengan ringkas. Peluk, senyum, beritahu bila ibu akan datang, kemudian pergi. Jangan hilang senyap-senyap.\n\nEmpat. Jangan biarkan anak lama di rumah. Makin lama tak pergi, makin susah kembali. Bincang dengan guru, dan mula sedikit demi sedikit.\n\nLima. Tanya dengan lembut. \"Apa yang paling susah di sekolah?\" Mungkin dia dibuli, takut ke tandas, atau tak faham pelajaran.\n\n[urgent] Jumpa doktor kalau ketakutan berlarutan lebih empat minggu, atau mengganggu makan dan tidur. Kalau sakit perut disertai demam atau muntah, periksa segera.\n\n[hopeful] Damia dan ibunya ada rahsia. Setiap pagi, mereka lukis hati kecil di tapak tangan. Minggu ketiga, dia melambai sendiri di pintu pagar.\n\n[warmly] Takut bukan mengada. Dengan sokongan, anak belajar jadi berani. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow K1rduiLagavMzCVsMyIs, generation R8RxYIQvRNyJ8mmacql3, 85.79 s. SFX baharu: bell.mp3 (7yTapFvTK2VRzaii2mVy). Muzik dan SFX lain diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "damia",
+   "marker": "Adik Damia"
+  },
+  {
+   "id": "pagar",
+   "marker": "Di pintu pagar"
+  },
+  {
+   "id": "minggu",
+   "marker": "Tapi hujung minggu"
+  },
+  {
+   "id": "klinik",
+   "marker": "Doktor memeriksanya"
+  },
+  {
+   "id": "lima",
+   "marker": "Rasa takut pada"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Sakit",
+   "n": 1,
+   "label": "Sakitnya betul terasa"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Berlatih",
+   "n": 2,
+   "label": "Berlatih awal"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Ucap",
+   "n": 3,
+   "label": "Selamat tinggal ringkas"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Jangan",
+   "n": 4,
+   "label": "Jangan lama di rumah"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Tanya",
+   "n": 5,
+   "label": "Tanya dengan lembut"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jumpa doktor kalau"
+  },
+  {
+   "id": "hati",
+   "marker": "Damia dan ibunya"
+  },
+  {
+   "id": "melambai",
+   "marker": "Minggu ketiga"
+  },
+  {
+   "id": "penutup",
+   "marker": "Takut bukan mengada"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "sakit perut",
+  "ke sekolah",
+  "mengada",
+  "Adik Damia",
+  "7 tahun",
+  "Tahun 1",
+  "perutnya sakit",
+  "pintu pagar",
+  "peluk ibunya",
+  "nak balik",
+  "hujung minggu",
+  "hilang",
+  "penyakit fizikal",
+  "kebimbangan berpisah",
+  "memang biasa",
+  "5 cara",
+  "betul terasa",
+  "cemas",
+  "Jangan ketawakan",
+  "Berlatih awal",
+  "Lawat sekolah",
+  "uniform",
+  "tidur awal",
+  "ringkas",
+  "Peluk",
+  "senyum",
+  "bila ibu akan datang",
+  "senyap-senyap",
+  "lama di rumah",
+  "susah kembali",
+  "guru",
+  "sedikit demi sedikit",
+  "dengan lembut",
+  "paling susah",
+  "dibuli",
+  "tandas",
+  "pelajaran",
+  "4 minggu",
+  "makan dan tidur",
+  "demam",
+  "muntah",
+  "periksa segera",
+  "rahsia",
+  "hati kecil",
+  "tapak tangan",
+  "Minggu ketiga",
+  "melambai",
+  "sokongan",
+  "berani",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tujuh tahun": "7 tahun",
+  "Tahun Satu": "Tahun 1",
+  "lima cara": "5 cara",
+  "empat minggu": "4 minggu",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "alarm.mp3",
+    "at": "Setiap pagi perutnya",
+    "offset": -0.1,
+    "volume": 0.3
+   },
+   {
+    "file": "bell.mp3",
+    "at": "Di pintu pagar",
+    "offset": -0.1,
+    "volume": 0.7
+   },
+   {
+    "file": "pop.mp3",
+    "at": "hilang Doktor",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "sting.mp3",
+    "at": "kebimbangan berpisah",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Sakit",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Berlatih",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Ucap",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Tanya",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "footsteps.mp3",
+    "at": "kemudian pergi",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "tick.mp3",
+    "at": "lebih empat minggu",
+    "offset": 0,
+    "volume": 0.35
+   },
+   {
+    "file": "brush.mp3",
+    "at": "mereka lukis hati",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "heart.mp3",
+    "at": "hati kecil",
+    "offset": 0.1,
+    "volume": 0.4
+   },
+   {
+    "file": "bell.mp3",
+    "at": "Minggu ketiga",
+    "offset": -0.1,
+    "volume": 0.6
+   },
+   {
+    "file": "chime.mp3",
+    "at": "dia melambai",
+    "offset": 0,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "SEKOLAH BUKA 4 JANUARI",
+  "headline": [
+   "TAKUT KE",
+   "SEKOLAH?"
+  ],
+  "highlight": "Anak bukan mengada",
+  "sub": "5 cara membantu anak",
+  "tags": []
+ }
+}

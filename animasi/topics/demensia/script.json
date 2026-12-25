@@ -1,0 +1,253 @@
+{
+ "id": "demensia",
+ "title": "Demensia: Bukan Sekadar Pelupa",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Mak asyik tanya soalan yang sama? Jangan terus kata, \"Biasalah, dah tua.\"\n\n[storytelling] Mak Rokiah, tujuh puluh dua tahun. Cuti sekolah ini, anaknya Aida pulang ke kampung, dan perasan sesuatu. Periuk hangus di dapur. Nama cucu tertukar. Suatu petang, dia pergi ke kedai... dan tak jumpa jalan pulang.\n\n[serious] Aida membawanya jumpa doktor. Selepas beberapa pemeriksaan, doktor sahkan... Mak Rokiah ada demensia. Di Malaysia, kira-kira satu daripada sepuluh warga emas mengalaminya.\n\nIni lima perkara yang keluarga perlu tahu.\n\nSatu. Demensia bukan proses penuaan biasa. Sekali-sekala lupa di mana letak kunci, itu biasa. Sesat di jalan yang biasa dilalui, itu petanda.\n\nDua. Bukan ingatan sahaja. Susah cari perkataan, keliru masa dan tempat, atau perangai berubah.\n\nTiga. Jangan teka sendiri. Kemurungan, masalah tiroid, kurang vitamin B dua belas, atau kesan ubat, boleh nampak seperti demensia. Ada yang boleh dirawat.\n\nEmpat. Jangan bertengkar. Guna ayat pendek, beri masa menjawab, dan kekalkan rutin.\n\nLima. Jaga penjaga juga. Bergilir dengan adik-beradik. Penjaga yang letih mudah murung.\n\n[urgent] Kalau warga emas tiba-tiba keliru, itu kecemasan. Bawa ke hospital segera.\n\n[hopeful] Demensia belum ada penawar, tapi rawatan dan sokongan boleh membantu. Aida labelkan almari, dan memasak bersama ibunya setiap petang. Mak Rokiah mungkin lupa nama... tapi dia tahu dia disayangi.\n\n[warmly] Lupa yang mengganggu hidup, jangan dibiarkan. Bawa mereka jumpa doktor. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow K1rduiLagavMzCVsMyIs, generation dPbiRjAcUD2DSkbDuGfd, 90.28 s. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "rokiah",
+   "marker": "Mak Rokiah"
+  },
+  {
+   "id": "hangus",
+   "marker": "Periuk hangus"
+  },
+  {
+   "id": "sesat",
+   "marker": "Suatu petang"
+  },
+  {
+   "id": "klinik",
+   "marker": "Aida membawanya"
+  },
+  {
+   "id": "statistik",
+   "marker": "Di Malaysia"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini lima perkara"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Demensia",
+   "n": 1,
+   "label": "Bukan penuaan biasa"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Bukan",
+   "n": 2,
+   "label": "Bukan ingatan sahaja"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Jangan",
+   "n": 3,
+   "label": "Jangan teka sendiri"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Jangan",
+   "n": 4,
+   "label": "Jangan bertengkar"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Jaga",
+   "n": 5,
+   "label": "Jaga penjaga juga"
+  },
+  {
+   "id": "segera",
+   "marker": "Kalau warga emas"
+  },
+  {
+   "id": "harapan",
+   "marker": "Demensia belum"
+  },
+  {
+   "id": "dapur",
+   "marker": "Aida labelkan"
+  },
+  {
+   "id": "penutup",
+   "marker": "Lupa yang mengganggu"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "soalan yang sama",
+  "Biasalah",
+  "dah tua",
+  "Mak Rokiah",
+  "72 tahun",
+  "Aida",
+  "kampung",
+  "perasan sesuatu",
+  "Periuk hangus",
+  "Nama cucu tertukar",
+  "jalan pulang",
+  "pemeriksaan",
+  "demensia",
+  "1 daripada 10",
+  "warga emas",
+  "5 perkara",
+  "keluarga",
+  "bukan proses penuaan biasa",
+  "kunci",
+  "Sesat",
+  "petanda",
+  "ingatan",
+  "perkataan",
+  "masa dan tempat",
+  "perangai berubah",
+  "teka sendiri",
+  "Kemurungan",
+  "tiroid",
+  "vitamin B12",
+  "kesan ubat",
+  "boleh dirawat",
+  "Jangan bertengkar",
+  "ayat pendek",
+  "beri masa",
+  "rutin",
+  "penjaga",
+  "Bergilir",
+  "letih",
+  "murung",
+  "tiba-tiba keliru",
+  "kecemasan",
+  "hospital segera",
+  "penawar",
+  "rawatan",
+  "sokongan",
+  "labelkan almari",
+  "memasak",
+  "disayangi",
+  "mengganggu hidup",
+  "jumpa doktor",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tujuh puluh dua tahun": "72 tahun",
+  "lima perkara": "5 perkara",
+  "satu daripada sepuluh": "1 daripada 10",
+  "vitamin B dua belas": "vitamin B12",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "fry.mp3",
+    "at": "Periuk hangus",
+    "offset": -0.1,
+    "volume": 0.45
+   },
+   {
+    "file": "sting.mp3",
+    "at": "tak jumpa jalan",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "sting.mp3",
+    "at": "ada demensia",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Demensia",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Bukan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Jaga",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "keys.mp3",
+    "at": "letak kunci",
+    "offset": -0.1,
+    "volume": 0.5
+   },
+   {
+    "file": "tick.mp3",
+    "at": "beri masa",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "siren.mp3",
+    "at": "Kalau warga emas",
+    "offset": 0.1,
+    "volume": 0.22
+   },
+   {
+    "file": "heart.mp3",
+    "at": "dia disayangi",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "chime.mp3",
+    "at": "dia disayangi",
+    "offset": 0.1,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "MAK ASYIK LUPA?",
+  "headline": [
+   "DEMENSIA"
+  ],
+  "highlight": "Bukan sekadar pelupa",
+  "sub": "5 perkara yang keluarga perlu tahu",
+  "tags": []
+ }
+}

@@ -7,7 +7,8 @@ import {WordsFile} from '../lib/timeline';
 import {Actor, actorState, getCharacter, track, Track} from './actor';
 import {mix} from './geo';
 import {addLights, Mood3DLight} from './lights';
-import {getSet, SetName, softDisc} from './sets';
+import {softDisc} from './sets';
+import {getSet, SetName} from './world';
 import {studioEnv} from './three-util';
 
 /** Kamera: x,y = titik dunia di tengah bingkai; h = tinggi dunia yang nampak; yaw/pitch darjah mengelilingi titik itu. */
@@ -74,15 +75,22 @@ const draw = (cv: HTMLCanvasElement, f: number, fps: number, p: StageProps) => {
     const c = getCharacter(a.preset, n);
     const s = actorState(a, f, fps, p.voice);
     c.root.position.set(a.x ?? 0, a.y ?? 0, a.z ?? 0);
-    c.root.rotation.y = (s.yaw * Math.PI) / 180;
+    const [tx, tz] = a.tilt ?? [0, 0];
+    c.root.rotation.set((tx * Math.PI) / 180, (s.yaw * Math.PI) / 180, (tz * Math.PI) / 180, 'ZYX');
     c.root.scale.setScalar(a.scale ?? 1);
     c.flush(a.flush?.color ?? null, a.flush?.amount ?? 0);
     c.update(s);
+    c.hold('R', a.hold?.R ?? null);
+    c.hold('L', a.hold?.L ?? null);
+    c.slots.head.clear();
+    c.slots.body.clear();
+    a.wear?.forEach((o) => c.slots.head.add(o));
+    a.carry?.forEach((o) => c.slots.body.add(o));
     scene.add(c.root);
-    if (!a.y) {
+    if ((a.y ?? 0) < 0.6 && !a.noShadow) {
       const b = blob(nb++);
       const w = c.body.shoulder[0] * (a.scale ?? 1);
-      b.position.set(a.x ?? 0, 0.012 + nb * 0.001, (a.z ?? 0) + 0.1);
+      b.position.set(a.x ?? 0, (a.floor ?? 0) + 0.012 + nb * 0.001, (a.z ?? 0) + 0.1);
       b.scale.set(2.5 * w, 1.75 * w, 1);
       scene.add(b);
     }

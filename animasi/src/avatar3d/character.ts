@@ -8,7 +8,7 @@ import {buildHair, HairStyle} from './hair';
 import {buildHand, HandPose} from './hand';
 import {buildHead, faceSDF, FaceMap, HEADS} from './head';
 import {buildHijab} from './hijab';
-import {Arm, PoseDef} from './poses';
+import {Arm, Leg, Legs, PoseDef} from './poses';
 import {toGeo} from './three-util';
 
 export type Kind = 'man' | 'woman' | 'child' | 'elder' | 'elderWoman' | 'baby';
@@ -23,6 +23,16 @@ export type Preset3D = AvatarPreset & {
 };
 
 export const kindOf = (p: Preset3D): Kind => p.kind ?? (p.hair === 'hijab' ? 'woman' : p.hair === 'short-grey' ? 'elder' : 'man');
+
+/** Jejaring dibina sekali bagi setiap jenis badan / gaya rambut / baju, kemudian dikongsi oleh semua watak. */
+const meshCache = new Map<string, unknown>();
+const cached = <T,>(k: string, make: () => T): T => {
+  let v = meshCache.get(k) as T | undefined;
+  if (v === undefined) meshCache.set(k, (v = make()));
+  return v;
+};
+/** Salinan kedudukan bucu untuk jejaring yang diubah setiap bingkai. */
+const own = (m: MeshData): MeshData => ({...m, pos: m.pos.slice()});
 
 const shift = (hex: string, f: number) => new THREE.Color(hex).multiplyScalar(f);
 const handCache = new Map<HandPose, THREE.BufferGeometry>();
@@ -51,6 +61,8 @@ export type CharState = {
   breath: number;
   /** goyangan tangan kanan penonton (lambai) radian */
   wave?: number;
+  /** kaki bergerak (berlari, berjalan); tanpa ini kaki berdiri tegak */
+  legs?: Legs | null;
 };
 
 type ArmRig = {
@@ -74,6 +86,8 @@ const mapY = (b: BodyShape, y: number) => {
 
 export class Character {
   root = new THREE.Group();
+  /** objek tambahan: `head` = ruang kepala (asalan paras mata, +z depan), `body` = ruang watak (asalan lantai) */
+  readonly slots = {head: new THREE.Group(), body: new THREE.Group()};
   readonly body: BodyShape;
   readonly kind: Kind;
   private spine = new THREE.Group();
@@ -88,6 +102,13 @@ export class Character {
   /** bucu baju di bawah pinggang: kekal menegak walaupun badan membongkok, supaya kain sarung tidak tertembus */
   private hems: {pos: THREE.BufferAttribute; base: Float32Array; idx: number[]; w: number[]}[] = [];
   private hemKey = '';
+  private legG = new THREE.Group();
+  private lower!: THREE.Mesh;
+  private shoes: THREE.Group[] = [];
+  private rig: {pelvis: THREE.Mesh; tubes: Dyn[]} | null = null;
+  private pants!: THREE.MeshStandardMaterial;
+  private skirt = false;
+  private held: Record<'R' | 'L', THREE.Object3D | null> = {R: null, L: null};
 
   constructor(readonly preset: Preset3D, ref = 1) {
     const kind = (this.kind = kindOf(preset));
@@ -115,9 +136,11 @@ export class Character {
     headG.position.y = b.eye - this.neckY;
     this.headPivot.position.set(0, this.neckY - b.hip[1], 0);
     this.headPivot.add(headG);
+    headG.add(this.slots.head);
+    this.root.add(this.slots.body);
     let occ: SDF;
     if (hijab) {
-      const hj = buildHijab(h, b);
+      const hj = cached(`hijab|${kind}`, () => buildHijab(h, b));
       occ = hj.occluder;
       const cm = std(preset.hijabColor ?? '#8E7CC3', 0.9);
       put(headG, hj.hood, cm);
@@ -125,18 +148,18 @@ export class Character {
       dr.position.y = -b.hip[1];
     } else {
       const style: HairStyle = (['side-part', 'short', 'short-grey', 'boy', 'girl', 'baby'] as const).find((x) => x === preset.hair) ?? 'short';
-      const hair = buildHair(style, h);
+      const hair = cached(`hair|${style}|${kind}`, () => buildHair(style, h));
       occ = hair.occluder;
       const hm = std(preset.hairColor, 0.48);
       put(headG, hair.cap, std(new THREE.Color(preset.hairColor).multiplyScalar(0.55), 0.95, {envMapIntensity: 0.3}));
       put(headG, hair.locks, hm);
     }
-    const headData = buildHead(h, occ, 0.55, !hijab);
+    const headData = own(cached(`head|${kind}|${preset.hair}`, () => buildHead(h, occ, 0.55, !hijab)));
     this.headBase = headData.pos.slice();
     this.headMesh = put(headG, headData, skin);
     this.headMesh.frustumCulled = false;
     const brow = preset.browColor ?? (hijab ? '#2b1c18' : preset.hairColor);
-    this.face = new FaceRig(new FaceMap(faceSDF(h)), h, {
+    this.face = new FaceRig(cached(`map|${kind}`, () => new FaceMap(faceSDF(h))), h, {
       skin: preset.skin,
       brow,
       browThick: kind === 'woman' || kind === 'elderWoman' || preset.girl ? 0.62 : kind === 'child' ? 0.8 : 1,
@@ -149,7 +172,7 @@ export class Character {
     headG.add(this.face.group);
 
     /* badan */
-    const t = buildTop(preset.top, preset.top === 'kurung' ? longTop(b) : b, hijab ? (() => 9) : (x, y, z) => Math.min(faceSDF(h)(x, y, z), 9));
+    const t = cached(`top|${kind}|${preset.top}|${hijab}`, () => buildTop(preset.top, preset.top === 'kurung' ? longTop(b) : b, hijab ? (() => 9) : (x, y, z) => Math.min(faceSDF(h)(x, y, z), 9)));
     const inBody = (m: MeshData, mat: THREE.Material, cast = true) => {
       const o = put(this.spine, m, mat, cast);
       o.position.y = -b.hip[1];
@@ -165,8 +188,8 @@ export class Character {
       }
       if (idx.length) this.hems.push({pos, base, idx, w});
     };
-    t.main.forEach((m) => withHem(inBody(m, top)));
-    t.trim.forEach((m) => withHem(inBody(m, trim, false)));
+    t.main.forEach((m) => withHem(inBody(own(m), top)));
+    t.trim.forEach((m) => withHem(inBody(own(m), trim, false)));
     t.inner.forEach((m) => inBody(m, std('#F4F1EC', 0.9)));
     t.skin.forEach((m) => inBody(m, skin));
     if (preset.stethoscope) {
@@ -226,9 +249,11 @@ export class Character {
     const skirt = preset.top === 'kurung' && !preset.girl ? true : preset.top === 'kurung';
     this.root.add(this.spine);
     this.spine.position.y = b.hip[1];
-    const lower = skirt ? skirtMesh(b) : legsMesh(b);
-    put(this.root, lower, pants);
-    const shoe = buildShoe(b.shoe);
+    this.pants = pants;
+    this.skirt = skirt;
+    this.lower = put(this.root, cached(`lower|${kind}|${skirt}`, () => (skirt ? skirtMesh(b) : legsMesh(b))), pants);
+    this.root.add(this.legG);
+    const shoe = cached(`shoe|${b.shoe}`, () => buildShoe(b.shoe));
     for (const s of [1, -1]) {
       const g = new THREE.Group();
       g.position.set(b.hip[0] * s * 1.1, 0, -0.06);
@@ -237,7 +262,8 @@ export class Character {
       put(g, shoe.upper, std(c, 0.6));
       put(g, shoe.sole, std(hijab ? '#E9E2DC' : '#FFFFFF', 0.7));
       put(g, shoe.lace, new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.7}));
-      this.root.add(g);
+      this.legG.add(g);
+      this.shoes.push(g);
     }
     this.spine.add(this.headPivot);
   }
@@ -297,6 +323,73 @@ export class Character {
     this.setHand(a, d.hand);
   }
 
+  /** Letak prop dalam tangan (R/L = kanan/kiri penonton). Rujukan: pergelangan di asalan, jari ke -y, tapak ke +z. */
+  hold(side: 'R' | 'L', o: THREE.Object3D | null) {
+    const g = this.arms.find((a) => (side === 'R' ? a.side > 0 : a.side < 0))!.hand;
+    const prev = this.held[side];
+    if (prev && prev !== o && prev.parent === g) g.remove(prev);
+    this.held[side] = o;
+    if (o && o.parent !== g) g.add(o);
+  }
+
+  private poseLegs(l: Legs | null | undefined) {
+    const b = this.body;
+    const on = !!l && !this.skirt;
+    this.lower.visible = !on;
+    if (this.rig) for (const m of [this.rig.pelvis, ...this.rig.tubes.map((t) => t.mesh)]) m.visible = on;
+    this.legG.position.y = 0;
+    this.spine.position.y = b.hip[1];
+    if (!on) {
+      const dy = l?.dy ?? 0;
+      this.lower.position.y = this.legG.position.y = dy;
+      this.spine.position.y += dy;
+      this.shoes.forEach((g, i) => {
+        const s = i ? -1 : 1;
+        const k: Leg | undefined = s > 0 ? l?.R : l?.L;
+        // kain sarung: kasut melangkah ke depan/belakang di bawah kain
+        g.position.set(b.hip[0] * s * 1.1, k ? Math.max(0, -k.hip) * 0.5 : 0, -0.06 + (k ? Math.sin(k.hip) * 0.55 : 0));
+        g.rotation.set(k ? Math.max(0, -k.hip) * 0.9 : 0, s * 0.12, 0);
+      });
+      return;
+    }
+    const [hx, hy, hz] = b.hip;
+    const L1 = hy - 0.1 - b.knee, L2 = b.knee - b.ankle;
+    const joint = (s: number, k: Leg): [V3, V3, V3, number] => {
+      const S: V3 = [hx * s, hy - 0.1, hz];
+      const a = k.hip - k.knee, o = (k.out ?? 0) * s;
+      const E = add(S, mul(norm([o, -Math.cos(k.hip), Math.sin(k.hip)]), L1));
+      const W = add(E, mul(norm([o * 0.4, -Math.cos(a), Math.sin(a)]), L2));
+      return [S, E, W, -a * (k.foot ?? 1)];
+    };
+    const js = [joint(1, l!.R), joint(-1, l!.L)] as const;
+    if (!this.rig) {
+      const pel = cached(`pelvis|${this.kind}`, () => pelvisMesh(b));
+      const pelvis = new THREE.Mesh(toGeo(pel), this.pants);
+      const tubes = js.map(([S, E, W]) => {
+        const m = armTube(S, E, W, b.leg, b.leg * 0.93, b.leg * 0.97);
+        m.col = new Float32Array(m.pos.length).fill(1);
+        return new Dyn(m, this.pants);
+      });
+      for (const m of [pelvis, ...tubes.map((t) => t.mesh)]) {
+        m.castShadow = m.receiveShadow = true;
+        this.legG.add(m);
+      }
+      this.rig = {pelvis, tubes};
+    }
+    let low = 9;
+    const sc = b.shoe;
+    js.forEach(([S, E, W, th], i) => {
+      this.rig!.tubes[i].set(armTube(S, E, W, b.leg, b.leg * 0.93, b.leg * 0.97));
+      const g = this.shoes[i];
+      g.rotation.set(th, (i ? -1 : 1) * 0.08, 0);
+      g.position.set(W[0], W[1] - b.ankle * Math.cos(th), W[2] - b.ankle * Math.sin(th) - 0.02);
+      low = Math.min(low, g.position.y + Math.min(0, -0.95 * sc * Math.sin(th), 0.42 * sc * Math.sin(th)));
+    });
+    const dy = (l!.dy ?? -low) + (l!.hop ?? 0);
+    this.legG.position.y = dy;
+    this.spine.position.y = b.hip[1] + dy;
+  }
+
   /** Warna kulit sementara: demam (merah) atau pucat. */
   flush(color: string | null, amount: number) {
     this.skinMat.color.set(this.preset.skin);
@@ -328,6 +421,7 @@ export class Character {
     const L = add(st.lean, pose.lean);
     this.spine.rotation.set(L[0], L[1], L[2]);
     this.spine.scale.set(1, 1, 1 + st.breath * 0.012);
+    this.poseLegs(st.legs);
     this.straightenHem(L);
     const H = add(st.head, pose.head);
     this.headPivot.rotation.set(H[0] - L[0] * 0.5, H[1], H[2] - L[2] * 0.6, 'YXZ');
@@ -402,6 +496,15 @@ const legsMesh = (b: BodyShape): MeshData => {
     return smax(d, b.ankle - 0.02 - y, 0.07);
   };
   return surfaceNets(f, [-1.4, b.ankle - 0.2, -1], [1.4, hy + 0.85, 1], 0.065, shadeOf(f));
+};
+
+/** Pinggul sahaja, untuk kaki yang boleh bergerak. */
+const pelvisMesh = (b: BodyShape): MeshData => {
+  const [hx, hy, hz] = b.hip;
+  const l = b.torso[b.torso.length - 1];
+  const pel = ell([0, hy + 0.12, hz + 0.02], [l[1] * 0.93, 0.62, l[2] * 0.92], 2.4);
+  const f: SDF = (x, y, z) => smin(pel(x, y, z), Math.min(...[1, -1].map((s) => ell([hx * s, hy - 0.12, hz], [b.leg * 1.02, b.leg * 1.02, b.leg * 1.02])(x, y, z))), 0.15);
+  return surfaceNets(f, [-1.4, hy - 0.9, -1], [1.4, hy + 0.85, 1], 0.07, shadeOf(f));
 };
 
 const skirtMesh = (b: BodyShape): MeshData => {

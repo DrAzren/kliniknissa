@@ -6,8 +6,8 @@ import type {Mood3DLight} from './lights';
 
 export type Set3D = {group: THREE.Group; light: Mood3DLight; clear: string};
 
-const mat = (color: THREE.ColorRepresentation, roughness = 0.9, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({color, roughness, ...extra});
-const glow = (color: THREE.ColorRepresentation) => new THREE.MeshBasicMaterial({color});
+export const mat = (color: THREE.ColorRepresentation, roughness = 0.9, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({color, roughness, ...extra});
+export const glow = (color: THREE.ColorRepresentation) => new THREE.MeshBasicMaterial({color});
 type P3 = [number, number, number];
 
 export const put = (g: THREE.Object3D, geo: THREE.BufferGeometry, m: THREE.Material, at: P3 = [0, 0, 0], rot: P3 = [0, 0, 0], shadow = true) => {
@@ -20,8 +20,8 @@ export const put = (g: THREE.Object3D, geo: THREE.BufferGeometry, m: THREE.Mater
   return o;
 };
 export const rbox = (w: number, h: number, d: number, r = 0.12) => new RoundedBoxGeometry(w, h, d, 4, Math.min(r, w / 2 - 0.001, h / 2 - 0.001, d / 2 - 0.001));
-const cyl = (r0: number, r1: number, h: number, n = 40) => new THREE.CylinderGeometry(r0, r1, h, n);
-const ball = (r: number) => new THREE.SphereGeometry(r, 32, 20);
+export const cyl = (r0: number, r1: number, h: number, n = 40) => new THREE.CylinderGeometry(r0, r1, h, n);
+export const ball = (r: number) => new THREE.SphereGeometry(r, 32, 20);
 
 /** Lantai yang melengkung naik menjadi dinding (cyclorama); gradien dan cahaya bulat disimpan pada warna bucu. */
 const cyclorama = (floor: string, low: string, high: string, halo: string, haloY = 7.4, haloR = 6.2, zBack = -7, R = 3.5): THREE.Mesh => {
@@ -90,36 +90,37 @@ export const plant = (s = 1, pot = '#F3EDE6', leaf = '#3E9B73'): THREE.Group => 
   return g;
 };
 
-const studio = (): Set3D => {
+/** Studio: [lantai, bawah, atas, cahaya] dan warna bebola. */
+export const studio = (c: [string, string, string, string] = ['#4A2FA6', '#42289A', '#1B0F4E', '#8A63E0'], balls: [string, string, string] = ['#8E74E8', '#E4629F', '#F6C945'], stars = true): Set3D => {
   const g = new THREE.Group();
-  g.add(cyclorama('#4A2FA6', '#42289A', '#1B0F4E', '#8A63E0'));
+  g.add(cyclorama(...c));
   // titik cahaya dan bebola lembut
   const rnd = (n: number) => {
     const s = Math.sin(n * 91.7) * 9871.3;
     return s - Math.floor(s);
   };
   const star = new THREE.SphereGeometry(1, 10, 8);
-  for (let i = 0; i < 46; i++) {
+  for (let i = 0; i < (stars ? 46 : 0); i++) {
     const o = new THREE.Mesh(star, glow(i % 7 === 0 ? '#F6C945' : '#EDE6FF'));
     o.position.set((rnd(i) - 0.5) * 13, 5 + rnd(i + 50) * 11, -5.6 - rnd(i + 90) * 0.8);
     o.scale.setScalar(0.02 + rnd(i + 130) * 0.035);
     g.add(o);
   }
-  const bm = [mat('#8E74E8', 0.5), mat('#E4629F', 0.5), mat('#F6C945', 0.5)];
+  const bm = balls.map((b) => mat(b, 0.5));
   ([[-4.6, 1.0, -4.2, 1.0, 0], [4.9, 0.7, -4.6, 0.7, 1], [3.9, 0.36, -3.1, 0.36, 2]] as const).forEach(([x, y, z, r, k]) => put(g, ball(r), bm[k], [x, y, z]));
-  return {group: g, light: 'studio', clear: C.night[2]};
+  return {group: g, light: 'studio', clear: c[2]};
 };
 
-const windowGroup = (w: number, h: number): THREE.Group => {
+export const windowGroup = (w: number, h: number, tone: [string, string, string] = ['#8FC7F2', '#DDF1FB', '#BFE3C4'], clouds = true, frame = '#ffffff'): THREE.Group => {
   const g = new THREE.Group();
   const cv = document.createElement('canvas');
   cv.width = 8;
   cv.height = 128;
   const x = cv.getContext('2d')!;
   const gr = x.createLinearGradient(0, 0, 0, 128);
-  gr.addColorStop(0, '#8FC7F2');
-  gr.addColorStop(0.7, '#DDF1FB');
-  gr.addColorStop(1, '#BFE3C4');
+  gr.addColorStop(0, tone[0]);
+  gr.addColorStop(0.7, tone[1]);
+  gr.addColorStop(1, tone[2]);
   x.fillStyle = gr;
   x.fillRect(0, 0, 8, 128);
   const t = new THREE.CanvasTexture(cv);
@@ -127,12 +128,12 @@ const windowGroup = (w: number, h: number): THREE.Group => {
   const sky = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({map: t}));
   g.add(sky);
   const cloud = glow('#ffffff');
-  ([[-0.7, 0.8, 0.34], [-0.35, 0.92, 0.42], [0.05, 0.8, 0.3], [0.7, 0.2, 0.22], [0.95, 0.26, 0.28]] as const).forEach(([cx, cy, r]) => {
+  if (clouds) ([[-0.7, 0.8, 0.34], [-0.35, 0.92, 0.42], [0.05, 0.8, 0.3], [0.7, 0.2, 0.22], [0.95, 0.26, 0.28]] as const).forEach(([cx, cy, r]) => {
     const m = new THREE.Mesh(new THREE.CircleGeometry(r, 24), cloud);
     m.position.set(cx, cy, 0.01);
     g.add(m);
   });
-  const fm = mat('#ffffff', 0.7);
+  const fm = mat(frame, 0.7);
   put(g, rbox(w + 0.4, 0.22, 0.24, 0.08), fm, [0, h / 2 + 0.05, 0.08]);
   put(g, rbox(w + 0.6, 0.24, 0.44, 0.08), fm, [0, -h / 2 - 0.05, 0.16]);
   for (const s of [-1, 0, 1]) put(g, rbox(s ? 0.22 : 0.12, h + 0.1, 0.2, 0.05), fm, [(s * w) / 2, 0, 0.08]);
@@ -140,7 +141,7 @@ const windowGroup = (w: number, h: number): THREE.Group => {
   return g;
 };
 
-const room = (wall: string, wallTop: string, floor: string, skirting = '#ffffff'): THREE.Group => {
+export const room = (wall: string, wallTop: string, floor: string, skirting = '#ffffff'): THREE.Group => {
   const g = new THREE.Group();
   const wg = new THREE.PlaneGeometry(40, 24, 1, 12);
   const col: number[] = [];
@@ -157,7 +158,7 @@ const room = (wall: string, wallTop: string, floor: string, skirting = '#ffffff'
   return g;
 };
 
-const klinik = (): Set3D => {
+export const klinik = (): Set3D => {
   const g = room('#CDBFF0', '#E9E2FB', '#D9B99A');
   const w = windowGroup(3.4, 4.2);
   w.position.set(3.1, 7.75, -5.35);
@@ -187,13 +188,4 @@ const klinik = (): Set3D => {
   q.position.set(6.4, 0, -2.8);
   g.add(q);
   return {group: g, light: 'day', clear: '#CDBFF0'};
-};
-
-const MAKERS = {studio, klinik};
-export type SetName = keyof typeof MAKERS;
-const cache = new Map<SetName, Set3D>();
-export const getSet = (n: SetName): Set3D => {
-  let s = cache.get(n);
-  if (!s) cache.set(n, (s = MAKERS[n]()));
-  return s;
 };

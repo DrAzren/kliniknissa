@@ -1,0 +1,265 @@
+{
+ "id": "berhenti-merokok",
+ "title": "Berhenti Merokok: Kenapa Azam Selalu Tewas?",
+ "voice": {
+  "voice_id": "lN6exnzhuXDOyNQfsVSR",
+  "voice_name": "Dr Azren",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Azam berhenti merokok, tapi hari ketiga dah tewas? Itu bukan sebab anda lemah.\n\n[storytelling] Encik Zaki, tiga puluh lapan tahun. Setiap tahun baharu, dia berazam berhenti merokok. Dia tukar ke vape, tapi tetap tak lepas. Suatu malam, anaknya bertanya, \"Ayah, kenapa ayah selalu batuk?\" Zaki terdiam.\n\n[curious] Dia jumpa doktor, dan baru faham... Zaki ketagih nikotin. Ada dalam rokok, dan dalam kebanyakan vape.\n\n[serious] Ini lima perkara yang perlu anda tahu.\n\nSatu. Tiga hari pertama paling mencabar. Anda mudah marah, resah, dan susah fokus. Biasanya reda dalam tiga hingga empat minggu.\n\nDua. Rasa ketagih datang macam ombak. Biasanya berlalu dalam tiga hingga lima minit. Tangguhkan, minum air, tarik nafas, dan buat perkara lain.\n\nTiga. Jangan harap semangat sahaja. Kaunseling, dan ubat seperti tampalan atau gula-gula getah nikotin, menambah peluang anda.\n\nEmpat. Kenali pencetus. Kopi, stres, atau kawan yang merokok. Tukar rutin, dan beritahu keluarga tarikh anda berhenti.\n\nLima. Tergelincir sebatang tak bermakna gagal. Ramai orang mencuba beberapa kali sebelum berjaya.\n\n[urgent] Tapi kalau sakit dada, sesak nafas, atau batuk berdarah, dapatkan rawatan segera.\n\n[hopeful] Selepas setahun berhenti, risiko serangan jantung turun kira-kira separuh berbanding perokok. Zaki pilih tarikh, dan minta bantuan doktor. Tiga bulan kemudian, dia berlari di padang bersama anaknya.\n\n[warmly] Tahun baharu ini, jangan berhenti seorang diri. Minta bantuan. Saya Doktor Azren.",
+  "note": "1 take sahaja (pilihan A+). ElevenLabs Flow K1rduiLagavMzCVsMyIs, generation NWHB2zTtlKFSK2i2kS9y, 91.17 s. SFX baharu: lighter.mp3 (wBQ0doI1INlNsrx27eK1). Muzik dan SFX lain diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "zaki",
+   "marker": "Encik Zaki"
+  },
+  {
+   "id": "malam",
+   "marker": "Suatu malam"
+  },
+  {
+   "id": "klinik",
+   "marker": "Dia jumpa doktor"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini lima perkara"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Tiga",
+   "n": 1,
+   "label": "3 hari pertama paling sukar"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Rasa",
+   "n": 2,
+   "label": "Ketagih macam ombak"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Jangan",
+   "n": 3,
+   "label": "Dapatkan bantuan"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Kenali",
+   "n": 4,
+   "label": "Kenali pencetus"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Tergelincir",
+   "n": 5,
+   "label": "Tergelincir bukan gagal"
+  },
+  {
+   "id": "segera",
+   "marker": "Tapi kalau sakit"
+  },
+  {
+   "id": "setahun",
+   "marker": "Selepas setahun"
+  },
+  {
+   "id": "pulih",
+   "marker": "Zaki pilih"
+  },
+  {
+   "id": "penutup",
+   "marker": "Tahun baharu ini"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "berhenti merokok",
+  "hari ketiga",
+  "tewas",
+  "bukan",
+  "lemah",
+  "Encik Zaki",
+  "38 tahun",
+  "tahun baharu",
+  "berazam",
+  "vape",
+  "tak lepas",
+  "batuk",
+  "ketagih nikotin",
+  "rokok",
+  "5 perkara",
+  "3 hari pertama",
+  "paling mencabar",
+  "mudah marah",
+  "resah",
+  "susah fokus",
+  "3–4 minggu",
+  "macam ombak",
+  "3–5 minit",
+  "Tangguhkan",
+  "minum air",
+  "tarik nafas",
+  "perkara lain",
+  "semangat sahaja",
+  "Kaunseling",
+  "tampalan",
+  "gula-gula getah",
+  "menambah peluang",
+  "pencetus",
+  "Kopi",
+  "stres",
+  "kawan yang merokok",
+  "Tukar rutin",
+  "tarikh",
+  "Tergelincir",
+  "tak bermakna gagal",
+  "beberapa kali",
+  "berjaya",
+  "sakit dada",
+  "sesak nafas",
+  "batuk berdarah",
+  "rawatan segera",
+  "setahun berhenti",
+  "serangan jantung",
+  "separuh",
+  "pilih tarikh",
+  "bantuan doktor",
+  "3 bulan",
+  "berlari",
+  "seorang diri",
+  "Minta bantuan",
+  "Dr. Azren"
+ ],
+ "corrections": {
+  "tiga puluh lapan tahun": "38 tahun",
+  "lima perkara": "5 perkara",
+  "Tiga hari pertama": "3 hari pertama",
+  "tiga hingga empat minggu": "3–4 minggu",
+  "tiga hingga lima minit": "3–5 minit",
+  "Tiga bulan kemudian": "3 bulan kemudian",
+  "Doktor Azren": "Dr. Azren"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "lighter.mp3",
+    "at": "Azam berhenti",
+    "offset": 0.0,
+    "volume": 0.9
+   },
+   {
+    "file": "sting.mp3",
+    "at": "dah tewas",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "cough.mp3",
+    "at": "anaknya bertanya",
+    "offset": 0.1,
+    "volume": 0.6
+   },
+   {
+    "file": "sting.mp3",
+    "at": "ketagih nikotin",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Tiga",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Rasa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Kenali",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Tergelincir",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "tick.mp3",
+    "at": "Tangguhkan",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pour.mp3",
+    "at": "minum air",
+    "offset": -0.1,
+    "volume": 0.35
+   },
+   {
+    "file": "siren.mp3",
+    "at": "Tapi kalau sakit",
+    "offset": 0.1,
+    "volume": 0.22
+   },
+   {
+    "file": "heart.mp3",
+    "at": "risiko serangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "footsteps.mp3",
+    "at": "dia berlari",
+    "offset": -0.1,
+    "volume": 0.55
+   },
+   {
+    "file": "chime.mp3",
+    "at": "bersama anaknya",
+    "offset": 0,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "AZAM TAHUN BAHARU",
+  "headline": [
+   "BERHENTI",
+   "MEROKOK"
+  ],
+  "highlight": "Kenapa azam selalu tewas?",
+  "sub": "5 perkara yang perlu anda tahu",
+  "tags": []
+ }
+}
