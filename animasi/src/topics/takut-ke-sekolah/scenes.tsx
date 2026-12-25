@@ -48,7 +48,7 @@ const Damia: React.FC<SceneProps> = (p) => {
         set="bilik"
         cam={{x: 0, y: 5.7, h: 11, pitch: 2}}
         actors={[{preset: CAST.damia, x: -0.55, z: 1.2, yaw: 4, mood: [[0, 'smile'], [aTahun, 'happy']], pose: [[0, 'wave'], [aTahun - 6, 'explain2']], carry: [beg()]}]}
-        extra={(k) => G(show(once('thn1', () => K.dayCard('1', 'TAHUN', '#2C93BD', 1.7, 1.9)), k, aTahun - 3, [1.95, 7.0, 1.2], 1, {rot: [0, -0.12, 0.05]}))}
+        extra={(k) => G(show(once('thn1', () => K.dayCard('1', 'TAHUN', '#2C93BD', 1.7, 1.9)), k, aTahun - 3, [1.8, 7.0, 1.2], 0.96, {rot: [0, -0.12, 0.05]}))}
       >
         <Name a={4} text="Adik Damia, 7 tahun" />
       </Shot>
