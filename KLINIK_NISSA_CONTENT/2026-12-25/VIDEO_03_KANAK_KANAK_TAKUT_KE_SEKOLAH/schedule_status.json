@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-25_VIDEO_03_KANAK_KANAK_TAKUT_KE_SEKOLAH_takut-ke-sekolah",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Azren' lN6exnzhuXDOyNQfsVSR, requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, made for kids OFF, TikTok auto-music OFF."
+    "publishing_instruction": "Scheduled on Metricool at the user's request on 2026-12-29 (AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable, no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 491720171,
+      "uuid": "-1656567927223533284",
+      "publish_at": "2026-12-30T12:20:00+08:00",
+      "networks": [
+        "facebook REEL",
+        "instagram REEL (shown on feed)",
+        "tiktok PUBLIC_TO_EVERYONE"
+      ],
+      "higgsfield_media": {
+        "video": "288817cd-90a5-4009-9938-000218ec1c70",
+        "thumbnail": "903c716c-5e2f-43e9-b23c-8a7574049c40"
+      },
+      "is_ai_generated": false,
+      "commercial_content": false,
+      "auto_add_music": false
+    }
+  ],
   "suggested_tiktok_title": "Anak takut ke sekolah: bukan mengada",
   "elevenlabs": {
     "flow_id": "K1rduiLagavMzCVsMyIs",
@@ -24,5 +43,5 @@
   },
   "higgsfield_credits": 0,
   "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
-  "notes": "Medical review still pending."
+  "notes": "Scheduled 2026-12-29 for 2026-12-30. Medical review still pending."
 }

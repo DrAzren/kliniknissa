@@ -1,6 +1,6 @@
 # 2026-12-25 — 3 video animasi (gaya baharu: avatar 3D)
 
-> Status: SIAP, belum dijadualkan. Pilihan A+ diluluskan pada 25 Dis 2026. Kredit sebenar: ElevenLabs ≈2,231.9, Higgsfield 0. Butiran dalam `DAILY_PRODUCTION_REPORT.md`.
+> Status: SIAP dan dijadualkan di Metricool untuk Rabu 30 Dis 2026 (10:15 berhenti merokok, 12:20 takut ke sekolah, 18:20 demensia). Pilihan A+ diluluskan pada 25 Dis 2026. Kredit sebenar: ElevenLabs ≈2,231.9, Higgsfield 0. Butiran dalam `DAILY_PRODUCTION_REPORT.md`.
 
 ## Gaya baharu: avatar 3D daripada kod
 - Semua muka manusia (Dr. Azren dan setiap watak cerita) ialah avatar 3D yang dibina dengan kod (`three.js` dalam Remotion, folder `animasi/src/avatar3d/`). Tiada imej AI dan tiada kredit Higgsfield.

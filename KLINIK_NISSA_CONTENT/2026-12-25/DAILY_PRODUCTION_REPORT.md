@@ -6,7 +6,7 @@ Three animated videos in a **new style: every human face is a 3D avatar built in
 
 The user approved option **A+** on 2026-12-25: new voice (1 take each, no retries) plus 2 new SFX; music and other SFX reused.
 
-Topics were checked against every earlier topic on every branch; none repeat. No helpline number. **No clinic CTA.** **Not scheduled** on Metricool.
+Topics were checked against every earlier topic on every branch; none repeat. No helpline number. **No clinic CTA.** Scheduled on Metricool for 30 Dec 2026 (see *Scheduling* below).
 
 ## Video 1 — VIDEO_01_KESIHATAN_BERHENTI_MEROKOK (`berhenti-merokok`)
 - **Topic:** "Berhenti Merokok: Kenapa Azam Selalu Tewas?" (New Year resolutions).
@@ -68,7 +68,7 @@ MOH guidance was **not read** for any of the three: the MOH pages could not be o
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈2,231.9 credits** (estimate before approval: ~4,465 for option A+)
@@ -83,3 +83,14 @@ MOH guidance was **not read** for any of the three: the MOH pages could not be o
 - 3D rendering is slower than the old 2D style because this machine has no GPU. `scripts/chunks.ts` renders 8-second parts in 4 processes, then joins them; `scripts/shots.ts` makes quick contact sheets for layout checks.
 - Every shot was checked on stills, and the finished parts were checked again on frames taken from the rendered video.
 - Pronunciation could not be checked automatically. Please listen for: nikotin, vape, pencetus, tampalan, tergelincir; demensia, tiroid, vitamin B dua belas, labelkan, penuaan; mengada, uniform, dibuli, cemas.
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2026-12-29 ~15:30: "Jadualkan esok". Scheduled for the next day, Wednesday 30 Dec. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Wed 30 Dec 10:15 | VIDEO_01 Berhenti Merokok | 491718785 | TikTok 10:00 top hour of the day, FB 10:00 second best |
+| Wed 30 Dec 12:20 | VIDEO_03 Takut ke Sekolah | 491720171 | FB and IG 12:00 top hour of the day; parents on lunch break, school opens on Monday 4 Jan |
+| Wed 30 Dec 18:20 | VIDEO_02 Demensia | 491722571 | TikTok 18:00 second best, IG 18:00 strong; families at home after work |
+
+10:00, 12:00 and 18:00 are the three best hours of the day when the three networks are combined. Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits); Metricool's own copies of the videos and covers were downloaded and are byte-identical to the local files. No other post was scheduled for these topics. Medical review is still pending: please check before 10:15.
