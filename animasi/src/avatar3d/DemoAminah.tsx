@@ -60,7 +60,7 @@ const Minit: React.FC<P> = ({start, at}) => (
     extra={(f) => {
       const c = once('demo-jam', () => clock3());
       setClock(c, 2 + f / 60);
-      return G(show(c, f, at('sepuluh'), [1.95, 8.0, 0.2], 1.3), show(once('demo-10', () => text3('10 MINIT', 0.8, '#F6C945', {depth: 0.16, bevel: 0.03, maxW: 2.55})), f, at('minit'), [1.95, 6.2, 0.5]));
+      return G(show(c, f, at('sepuluh'), [1.72, 8.0, 0.2], 1.25), show(once('demo-10', () => text3('10 MINIT', 0.8, '#F6C945', {depth: 0.16, bevel: 0.03, maxW: 2.2})), f, at('minit'), [1.72, 6.2, 0.5]));
     }}
   />
 );

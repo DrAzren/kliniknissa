@@ -6,7 +6,7 @@
 - **Suara:** klon ElevenLabs "Dr Aminah" (`uFdZbpnXsSJhPEhajxEx`), model `eleven_v4`, 1 take setiap video.
 - **Avatar:** dibina dengan kod (`animasi/src/avatar3d/`), ikut reka bentuk Dr. Aminah dalam video gout 5 Nov 2026: tudung lilit firus dengan anak tudung biru gelap, kot putih labuh, tunik biru gelap, stetoskop biru gelap. Tiada imej AI baharu dan tiada kredit Higgsfield.
 - Semua watak cerita juga avatar 3D daripada kod.
-- Pratonton: `konsep_kulit_3D.jpg` (3 konsep kulit) dan `pratonton_dr_aminah_3D.mp4` (22 s; guna semula suara lama Dr. Aminah daripada video denggi 5 Nov, **bukan untuk disiarkan**).
+- Pratonton: `perbandingan_dr_aminah.jpg` (reka bentuk asal dan avatar kod), `konsep_kulit_3D.jpg` (3 konsep kulit) dan `pratonton_dr_aminah_3D.mp4` (22 s; guna semula suara lama Dr. Aminah daripada video denggi 5 Nov, **bukan untuk disiarkan**).
 - ⚠️ Rekod lama masih menanda kebenaran suara Dr. Aminah sebagai belum disahkan. Sahkan Dr. Aminah bersetuju suara, nama dan rupa avatarnya digunakan sebelum siaran.
 
 ## Konsep yang kekal
