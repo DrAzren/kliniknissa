@@ -364,7 +364,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
         actors={[
           {preset: CAST.intan, x: -2.0, z: 0, yaw: 10, mood: [[0, 'smile'], [aItu + 8, 'joy']], pose: 'childShoulder', look: [0.03, -0.04]},
           {preset: CAST.harith, x: lerp(0.75, 0.02, h), z: 0.75, yaw: -38, mood: [[0, 'smile'], [aItu + 6, 'joy']], pose: 'hugFront'},
-          {preset: CAST.aminah, x: 2.15, z: 0, yaw: -12, talk: true, mood: 'happy', pose: [[0, 'stop'], [aContoh - 6, 'thumbs']], flip: true},
+          {preset: CAST.aminah, x: 2.15, z: 0, yaw: -12, talk: true, mood: 'happy', pose: [[0, 'stop'], [aContoh - 6, 'thumbs']]},
         ]}
         extra={(k) => G(
           show(tag3('Bukan lemah', '#6157C5', 0.46), k, at(p, 'bukan lemah', 7.5), [0, 10.05, 0.6], 1, {out: aContoh - 10, bob: 0.03}),
