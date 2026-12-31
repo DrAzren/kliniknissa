@@ -1,4 +1,4 @@
-# Storyboard — "Haid Tak Teratur: PCOS Kini Bernama PMOS" (93.10 s, 1080×1920, 30 fps)
+# Storyboard — "Haid Tak Teratur: PCOS Kini Bernama PMOS" (93.13 s, 1080×1920, 30 fps)
 Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `pmos`). Semua muka manusia ialah avatar 3D yang dibina dengan kod (`src/avatar3d/`), termasuk Dr. Aminah. Watak cerita (rekaan): **Cik Balqis** (27 tahun, tudung krim, baju kurung merah jambu), **kawannya** (tudung hijau, baju biru), dan sepasang **ibu bapa dengan bayi** dalam babak #5. Tiada imej AI. Tiada CTA klinik; papan tanda klinik generik (palang hijau, tanpa nama). Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N". Gerak bibir Dr. Aminah ikut masa perkataan.
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -16,13 +16,13 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `pmos`). Semua muk
 | 10 | 65.90–72.25 | lima5 | Ruang tamu. Ibu mendukung bayi, bapa di sebelah; hati 3D. Plak "Semula jadi" dan "Bantuan doktor". | whoosh, pop, heart | #5 Masih boleh hamil |
 | 11 | 72.25–79.94 | doktor | Studio merah. Tiga plak: Tak datang 3 kali, Darah terlalu banyak, Mungkin hamil? Ujian dahulu. Pil "JUMPA DOKTOR KALAU…". | whoosh, page | — |
 | 12 | 79.94–87.41 | harapan | Jalan kampung waktu senja: Balqis berjalan. Ruang tamu: segelas air dan plak Ubat. Kalendar "SETAHUN" makin penuh, konfeti. | whoosh, footsteps, chime | — |
-| 13 | 87.41–93.10 | penutup | Studio merah jambu. Balqis, Dr. Aminah dan kawannya; "Haid tak teratur bukan remeh", "Jangan malu bertanya"; penafian pendidikan. | whoosh | — |
+| 13 | 87.41–93.13 | penutup | Studio merah jambu. Balqis, Dr. Aminah dan kawannya; "Haid tak teratur bukan remeh", "Jangan malu bertanya"; penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Aminah (`uFdZbpnXsSJhPEhajxEx`, `eleven_v4`), 1 take (92.60 s, generation `ZdHJyZthynARebaTPU7s`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `jx0crybHYefBBbhBSXyX`. Dalam video, suara dinaikkan dengan pemampatan lembut dan limiter (−15.1 LUFS); `voiceover.mp3` ialah fail asal.
 - Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
 - SFX: semua diguna semula (0 kredit), tiada yang baharu. Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: (diisi selepas render) LUFS (gain, dengan limiter untuk puncak sahaja).
+- Kekuatan bunyi akhir: −13.8 LUFS (gain, dengan limiter untuk puncak sahaja).
 - `page.mp3` pada "Haidnya datang" (9.68 s), volume 0.5
 - `pop.mp3` pada "Jerawatnya degil" (12.96 s), volume 0.4
 - `pop.mp3` pada "bulu halus" (14.56 s), volume 0.4

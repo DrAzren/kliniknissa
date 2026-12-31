@@ -1,4 +1,4 @@
-# Storyboard — "Anak Rabun Jauh? Cermin Mata Tak Rosakkan Mata" (92.37 s, 1080×1920, 30 fps)
+# Storyboard — "Anak Rabun Jauh? Cermin Mata Tak Rosakkan Mata" (92.40 s, 1080×1920, 30 fps)
 Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `rabun-jauh`). Semua muka manusia ialah avatar 3D yang dibina dengan kod (`src/avatar3d/`), termasuk Dr. Aminah. Watak cerita (rekaan): **Adik Alya** (9 tahun, rambut tocang dua), **ibunya** (tudung biru muda, baju merah jambu), **cikgu**, dua **rakan sekelas** dan seorang **kawan** di padang. Tiada imej AI. Tiada CTA klinik; tiada papan tanda klinik; carta huruf mata generik. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N". Gerak bibir Dr. Aminah ikut masa perkataan.
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -16,13 +16,13 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `rabun-jauh`). Sem
 | 10 | 71.39–77.73 | segera | Studio merah. Dua gambar mata 3D: "Nampak putih" dan "Juling". Pil "JUMPA DOKTOR", kemudian "JANGAN TUNGGU". | whoosh, siren | — |
 | 11 | 77.73–84.06 | harapan | Ruang tamu: ibu menghulurkan cermin mata. Halaman rumah: pokok yang kabur menjadi jelas, setiap daun nampak. "Daunnya banyak!", konfeti. | whoosh, chime | — |
 | 12 | 84.06–87.15 | kelas | Bilik darjah. Alya memakai cermin mata dan angkat tangan paling awal. | whoosh | — |
-| 13 | 87.15–92.37 | penutup | Studio ungu. Ibu, Dr. Aminah dan Alya; "Anak tak fokus?", "Periksa matanya dahulu"; penafian pendidikan. | whoosh | — |
+| 13 | 87.15–92.40 | penutup | Studio ungu. Ibu, Dr. Aminah dan Alya; "Anak tak fokus?", "Periksa matanya dahulu"; penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Aminah (`uFdZbpnXsSJhPEhajxEx`, `eleven_v4`), 1 take (91.87 s, generation `upRB64YFtB1yo8n2kRoP`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `jx0crybHYefBBbhBSXyX`. Dalam video, suara dinaikkan dengan pemampatan lembut dan limiter (−15.0 LUFS); `voiceover.mp3` ialah fail asal.
 - Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
 - SFX: semua diguna semula (0 kredit), tiada yang baharu. Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: (diisi selepas render) LUFS (gain, dengan limiter untuk puncak sahaja).
+- Kekuatan bunyi akhir: −13.9 LUFS (gain, dengan limiter untuk puncak sahaja).
 - `bell.mp3` pada "Kata cikgu" (8.28 s), volume 0.35
 - `page.mp3` pada "salah salin" (10.08 s), volume 0.45
 - `sting.mp3` pada "memang kabur" (18.48 s), volume 0.45

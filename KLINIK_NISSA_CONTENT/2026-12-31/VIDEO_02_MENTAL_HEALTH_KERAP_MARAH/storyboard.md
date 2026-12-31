@@ -1,4 +1,4 @@
-# Storyboard — "Asyik Marah Anak? 5 Cara Tenangkan Diri" (95.66 s, 1080×1920, 30 fps)
+# Storyboard — "Asyik Marah Anak? 5 Cara Tenangkan Diri" (95.67 s, 1080×1920, 30 fps)
 Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `kerap-marah`). Semua muka manusia ialah avatar 3D yang dibina dengan kod (`src/avatar3d/`), termasuk Dr. Aminah. Watak cerita (rekaan): **Puan Intan** (36 tahun, tudung merah tua, baju biru) dan anaknya **Harith** (baju sekolah putih, seluar biru gelap). Tiada imej AI. Tiada CTA klinik; tiada papan tanda. Kapsyen atas ikut perkataan (kata kunci kuning), label bawah "#N". Gerak bibir Dr. Aminah ikut masa perkataan.
 
 | # | Masa (s) | Babak | Visual | SFX | Label bawah |
@@ -16,13 +16,13 @@ Animasi avatar 3D (three.js dalam Remotion, `animasi/`, topik `kerap-marah`). Se
 | 10 | 61.90–71.74 | lima5 | Ruang tamu. Intan meminta maaf dalam tiga belon dialog; Harith mula tersenyum. Studio merah jambu: pelukan, tag "Bukan lemah" dan "Contoh yang baik". | whoosh, pop, heart | #5 Minta maaf pada anak |
 | 11 | 71.74–81.41 | bantuan | Studio merah: plak Marah sukar dikawal, Takut mencederakan, Murung lebih 2 minggu; pil "DAPATKAN BANTUAN KALAU…". Studio biru: emoji marah berpusing menjadi murung, "Boleh jadi tanda kemurungan". | whoosh | — |
 | 12 | 81.41–88.94 | kini | Bilik waktu malam: Intan dan Harith menyiapkan beg sekolah di meja. Dapur: gelas tumpah lagi; Intan menarik nafas; Harith menghulurkan kain. | whoosh, splash, chime | — |
-| 13 | 88.94–95.66 | penutup | Studio teal. Intan, Dr. Aminah dan Harith; "Tak perlu sempurna", "Cukup mahu mencuba lagi"; penafian pendidikan. | whoosh | — |
+| 13 | 88.94–95.67 | penutup | Studio teal. Intan, Dr. Aminah dan Harith; "Tak perlu sempurna", "Cukup mahu mencuba lagi"; penafian pendidikan. | whoosh | — |
 
 ## Audio
 - Suara: Dr Aminah (`uFdZbpnXsSJhPEhajxEx`, `eleven_v4`), 1 take (95.16 s, generation `nF2cWKP3ri1ljIRThvzH`), masa perkataan Scribe (0 kredit). ElevenLabs Flow `jx0crybHYefBBbhBSXyX`. Dalam video, suara dinaikkan dengan pemampatan lembut dan limiter (−15.1 LUFS); `voiceover.mp3` ialah fail asal.
 - Muzik: guna semula `jenis-nyamuk/music.mp3` (0 kredit), volume 0.16, fadeIn 0.4, fadeOut 2.5, endVolume 0.3.
 - SFX: semua diguna semula (0 kredit), tiada yang baharu. Whoosh 0.35 pada setiap potongan.
-- Kekuatan bunyi akhir: (diisi selepas render) LUFS (gain, dengan limiter untuk puncak sahaja).
+- Kekuatan bunyi akhir: −14.1 LUFS (gain, dengan limiter untuk puncak sahaja).
 - `alarm.mp3` pada "Pagi sekolah" (7.79 s), volume 0.28
 - `splash.mp3` pada "susu tumpah" (10.36 s), volume 0.5
 - `sting.mp3` pada "dia menjerit" (11.68 s), volume 0.45
