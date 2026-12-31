@@ -1,0 +1,242 @@
+{
+ "id": "rabun-jauh",
+ "title": "Anak Rabun Jauh? Cermin Mata Tak Rosakkan Mata",
+ "voice": {
+  "voice_id": "uFdZbpnXsSJhPEhajxEx",
+  "voice_name": "Dr Aminah",
+  "model_id": "eleven_v4",
+  "text": "[curious] Anak asyik mengecilkan mata, atau duduk rapat depan televisyen? Mungkin dia tak nampak dengan jelas.\n\n[storytelling] Adik Alya, sembilan tahun. Kata cikgu, dia selalu salah salin di kelas. Ibunya sangka dia tak fokus. Sampai suatu hari, Alya bertanya, \"Mak, tulisan di papan putih tu... memang kabur, kan?\"\n\n[serious] Ujian mata memberi jawapannya. Alya rabun jauh, atau miopia. Yang dekat nampak jelas, yang jauh jadi kabur.\n\nIni lima perkara yang ibu bapa perlu tahu.\n\nSatu. Anak jarang mengadu. Dia sangka semua orang nampak begitu. Perhatikan kalau dia kerap sakit kepala, gosok mata, atau duduk dekat dengan skrin.\n\nDua. Cermin mata tak merosakkan mata. Cermin mata yang betul tak menjadikan rabun makin teruk.\n\nTiga. Bawa anak main di luar, kira-kira dua jam sehari. Ia boleh membantu mengurangkan risiko rabun.\n\nEmpat. Rehatkan mata. Selepas dua puluh minit membaca atau tengok skrin, pandang jauh sekurang-kurangnya dua puluh saat.\n\nLima. Periksa mata sebelum masuk sekolah, kemudian setiap tahun. Rabun boleh bertambah ketika anak membesar. Ada kanta dan ubat titis khas yang boleh memperlahankannya.\n\n[urgent] Tapi kalau anak mata nampak putih dalam gambar, atau matanya juling, bawa dia jumpa doktor. Jangan tunggu.\n\n[hopeful] Hari pertama pakai cermin mata, Alya pandang pokok di depan rumah. \"Mak... daunnya banyak!\" Kini, dia angkat tangan paling awal di kelas.\n\n[warmly] Sebelum marah anak tak fokus, periksa matanya dahulu. Saya Doktor Aminah.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow jx0crybHYefBBbhBSXyX, generation upRB64YFtB1yo8n2kRoP, 91.87 s. Dinaikkan dengan pemampatan lembut dan limiter; fail asal disimpan sebagai voiceover.mp3. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "alya",
+   "marker": "Adik Alya"
+  },
+  {
+   "id": "kabur",
+   "marker": "Sampai suatu"
+  },
+  {
+   "id": "ujian",
+   "marker": "Ujian mata"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini lima perkara"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Anak",
+   "n": 1,
+   "label": "Anak jarang mengadu"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Cermin",
+   "n": 2,
+   "label": "Cermin mata tak merosakkan"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Bawa",
+   "n": 3,
+   "label": "Main di luar"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Rehatkan",
+   "n": 4,
+   "label": "Rehatkan mata"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Periksa",
+   "n": 5,
+   "label": "Periksa setiap tahun"
+  },
+  {
+   "id": "segera",
+   "marker": "Tapi kalau"
+  },
+  {
+   "id": "harapan",
+   "marker": "Hari pertama"
+  },
+  {
+   "id": "kelas",
+   "marker": "Kini dia"
+  },
+  {
+   "id": "penutup",
+   "marker": "Sebelum marah"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "mengecilkan mata",
+  "televisyen",
+  "nampak dengan jelas",
+  "Adik Alya",
+  "9 tahun",
+  "salah salin",
+  "tak fokus",
+  "papan putih",
+  "kabur",
+  "Ujian mata",
+  "rabun jauh",
+  "miopia",
+  "dekat nampak jelas",
+  "jauh jadi kabur",
+  "5 perkara",
+  "ibu bapa",
+  "jarang mengadu",
+  "sakit kepala",
+  "gosok mata",
+  "duduk dekat",
+  "tak merosakkan",
+  "Cermin mata yang betul",
+  "makin teruk",
+  "main di luar",
+  "2 jam",
+  "mengurangkan risiko",
+  "Rehatkan mata",
+  "20 minit",
+  "pandang jauh",
+  "20 saat",
+  "sebelum masuk sekolah",
+  "setiap tahun",
+  "bertambah",
+  "kanta",
+  "ubat titis",
+  "memperlahankannya",
+  "nampak putih",
+  "juling",
+  "jumpa doktor",
+  "Jangan tunggu",
+  "Hari pertama",
+  "cermin mata",
+  "daunnya banyak",
+  "angkat tangan",
+  "paling awal",
+  "periksa matanya",
+  "Dr. Aminah"
+ ],
+ "corrections": {
+  "sembilan tahun": "9 tahun",
+  "lima perkara": "5 perkara",
+  "dua jam": "2 jam",
+  "dua puluh minit": "20 minit",
+  "dua puluh saat": "20 saat",
+  "ibu bapa": "ibu bapa",
+  "papan putih": "papan putih",
+  "ubat titis": "ubat titis",
+  "Doktor Aminah": "Dr. Aminah"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "bell.mp3",
+    "at": "Kata cikgu",
+    "offset": -0.2,
+    "volume": 0.35
+   },
+   {
+    "file": "page.mp3",
+    "at": "salah salin",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "sting.mp3",
+    "at": "memang kabur",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "rabun jauh atau",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Anak",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Cermin",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Bawa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Rehatkan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "tick.mp3",
+    "at": "pandang jauh",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Periksa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "siren.mp3",
+    "at": "Tapi kalau",
+    "offset": 0.1,
+    "volume": 0.2
+   },
+   {
+    "file": "chime.mp3",
+    "at": "daunnya banyak",
+    "offset": 0.1,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ANAK KECILKAN MATA?",
+  "headline": [
+   "RABUN",
+   "JAUH"
+  ],
+  "highlight": "Cermin mata tak rosakkan mata",
+  "sub": "5 perkara ibu bapa perlu tahu",
+  "tags": [
+   "Dr. Aminah"
+  ]
+ }
+}

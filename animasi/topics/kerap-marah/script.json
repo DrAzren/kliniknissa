@@ -1,0 +1,250 @@
+{
+ "id": "kerap-marah",
+ "title": "Asyik Marah Anak? 5 Cara Tenangkan Diri",
+ "voice": {
+  "voice_id": "uFdZbpnXsSJhPEhajxEx",
+  "voice_name": "Dr Aminah",
+  "model_id": "eleven_v4",
+  "text": "[concerned] Pagi-pagi dah menjerit pada anak, lepas tu menyesal? Anda tak keseorangan.\n\n[storytelling] Puan Intan, tiga puluh enam tahun. Pagi sekolah, semua nak cepat. Air susu tumpah... dan dia menjerit. Anaknya, Harith, terdiam. Matanya berair. Malam itu, Intan tengok anaknya tidur, dan dia pula yang menangis.\n\n[serious] Marah itu emosi biasa. Tapi kalau terlalu kerap, sampai mengganggu hidup dan hubungan, jangan biarkan.\n\nIni lima cara tenangkan diri.\n\nSatu. Kenali amaran badan. Jantung laju, otot tegang, badan rasa panas. Itu masa untuk berhenti.\n\nDua. Berhenti seketika. Pastikan anak selamat, beralih ke tempat lain, kira sampai sepuluh, dan tarik nafas perlahan-lahan.\n\nTiga. Jangan lepaskan geram. Memukul bantal atau menjerit tak meredakan marah. Yang lebih membantu ialah menenangkan badan.\n\nEmpat. Cakap perasaan sendiri, jangan melabel anak. \"Mak penat, Mak perlukan bantuan.\" Bukan, \"Kamu ni memang degil!\"\n\nLima. Minta maaf pada anak. \"Tadi Mak menjerit. Mak minta maaf. Lain kali, Mak akan bertenang dahulu.\" Itu bukan lemah. Itu contoh yang baik.\n\n[serious] Dapatkan bantuan kalau marah sukar dikawal, anda takut mencederakan sesiapa, atau murung lebih dua minggu. Mudah marah juga boleh jadi tanda kemurungan.\n\n[hopeful] Kini, Intan siapkan beg sekolah malam sebelumnya. Bila air tumpah lagi, dia tarik nafas... dan Harith hulurkan kain.\n\n[warmly] Anak tak perlukan ibu bapa yang sempurna. Cukup yang mahu mencuba lagi. Saya Doktor Aminah.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow jx0crybHYefBBbhBSXyX, generation nF2cWKP3ri1ljIRThvzH, 95.16 s. Dinaikkan dengan pemampatan lembut dan limiter; fail asal disimpan sebagai voiceover.mp3. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "intan",
+   "marker": "Puan Intan"
+  },
+  {
+   "id": "tumpah",
+   "marker": "Air susu"
+  },
+  {
+   "id": "malam",
+   "marker": "Malam itu"
+  },
+  {
+   "id": "marah",
+   "marker": "Marah itu"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini lima cara"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Kenali",
+   "n": 1,
+   "label": "Kenali amaran badan"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Berhenti",
+   "n": 2,
+   "label": "Berhenti seketika"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Jangan",
+   "n": 3,
+   "label": "Jangan lepaskan geram"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Cakap",
+   "n": 4,
+   "label": "Cakap perasaan sendiri"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Minta",
+   "n": 5,
+   "label": "Minta maaf pada anak"
+  },
+  {
+   "id": "bantuan",
+   "marker": "Dapatkan bantuan"
+  },
+  {
+   "id": "kini",
+   "marker": "Kini Intan"
+  },
+  {
+   "id": "penutup",
+   "marker": "Anak tak perlukan"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "menjerit",
+  "menyesal",
+  "tak keseorangan",
+  "Puan Intan",
+  "36 tahun",
+  "semua nak cepat",
+  "tumpah",
+  "Harith",
+  "terdiam",
+  "berair",
+  "tidur",
+  "menangis",
+  "emosi biasa",
+  "terlalu kerap",
+  "mengganggu hidup",
+  "hubungan",
+  "jangan biarkan",
+  "5 cara",
+  "tenangkan diri",
+  "amaran badan",
+  "Jantung laju",
+  "otot tegang",
+  "panas",
+  "berhenti",
+  "Berhenti seketika",
+  "anak selamat",
+  "sampai 10",
+  "tarik nafas",
+  "lepaskan geram",
+  "Memukul bantal",
+  "tak meredakan",
+  "menenangkan badan",
+  "perasaan sendiri",
+  "jangan melabel",
+  "bantuan",
+  "degil",
+  "Minta maaf",
+  "minta maaf",
+  "bertenang dahulu",
+  "contoh yang baik",
+  "bukan lemah",
+  "sukar dikawal",
+  "mencederakan sesiapa",
+  "murung",
+  "2 minggu",
+  "tanda kemurungan",
+  "malam sebelumnya",
+  "hulurkan kain",
+  "sempurna",
+  "mencuba lagi",
+  "Dr. Aminah"
+ ],
+ "corrections": {
+  "tiga puluh enam tahun": "36 tahun",
+  "lima cara": "5 cara",
+  "sampai sepuluh": "sampai 10",
+  "dua minggu": "2 minggu",
+  "beg sekolah": "beg sekolah",
+  "ibu bapa": "ibu bapa",
+  "Doktor Aminah": "Dr. Aminah"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "alarm.mp3",
+    "at": "Pagi sekolah",
+    "offset": -0.1,
+    "volume": 0.28
+   },
+   {
+    "file": "splash.mp3",
+    "at": "susu tumpah",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "sting.mp3",
+    "at": "dia menjerit",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "heart.mp3",
+    "at": "Jantung laju",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kenali",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Berhenti",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "tick.mp3",
+    "at": "kira sampai",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Jangan",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Cakap",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Minta",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "heart.mp3",
+    "at": "contoh yang baik",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "splash.mp3",
+    "at": "air tumpah lagi",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "chime.mp3",
+    "at": "Harith hulurkan",
+    "offset": 0.1,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "ASYIK MARAH ANAK?",
+  "headline": [
+   "KERAP",
+   "MARAH"
+  ],
+  "highlight": "5 cara tenangkan diri",
+  "sub": "Anda tak keseorangan",
+  "tags": [
+   "Dr. Aminah"
+  ]
+ }
+}

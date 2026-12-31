@@ -1,0 +1,269 @@
+{
+ "id": "pmos",
+ "title": "Haid Tak Teratur: PCOS Kini Bernama PMOS",
+ "voice": {
+  "voice_id": "uFdZbpnXsSJhPEhajxEx",
+  "voice_name": "Dr Aminah",
+  "model_id": "eleven_v4",
+  "text": "[curious] Haid asyik lambat, kadang berbulan-bulan tak datang? Mungkin P-C-O-S... yang kini ada nama baharu.\n\n[storytelling] Cik Balqis, dua puluh tujuh tahun. Haidnya datang lima, enam kali sahaja setahun. Jerawatnya degil, dan bulu halus mula tumbuh di dagu. Kawannya kata, \"Stres kerja je tu.\"\n\n[serious] Doktor bertanya tentang haidnya, periksa darah, dan buat ultrabunyi. Balqis ada P-M-O-S... nama baharu bagi P-C-O-S, sejak Mei dua ribu dua puluh enam.\n\nIni lima perkara yang wanita perlu tahu.\n\nSatu. Kenapa namanya ditukar? Sebab ia bukan masalah ovari semata-mata. Hormon dan metabolisme seluruh badan turut terlibat.\n\nDua. Tak semestinya ada sista. Doktor menilai corak haid, hormon, dan ovari. Ultrabunyi sahaja tak cukup.\n\nTiga. Risiko kencing manis dan darah tinggi meningkat. Jadi, periksa gula dan tekanan darah.\n\nEmpat. Belum ada penawar, tapi boleh dikawal. Makan sihat dan aktif bergerak membantu, walaupun berat tak turun. Ubat pula ikut keperluan anda.\n\nLima. Masih boleh hamil. Ramai berjaya, secara semula jadi atau dengan bantuan doktor.\n\n[serious] Jumpa doktor kalau haid tak datang tiga kali berturut-turut, atau darah terlalu banyak. Kalau mungkin hamil, buat ujian dahulu.\n\n[hopeful] Balqis mula berjalan setiap petang, dan makan ubat ikut nasihat doktor. Beberapa bulan kemudian, haidnya lebih teratur.\n\n[warmly] Haid tak teratur bukan perkara remeh. Jangan malu bertanya. Saya Doktor Aminah.",
+  "note": "1 take sahaja (pilihan A). ElevenLabs Flow jx0crybHYefBBbhBSXyX, generation ZdHJyZthynARebaTPU7s, 92.60 s. Dinaikkan dengan pemampatan lembut dan limiter; fail asal disimpan sebagai voiceover.mp3. Muzik dan SFX diguna semula."
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "marker": null
+  },
+  {
+   "id": "balqis",
+   "marker": "Cik Balqis"
+  },
+  {
+   "id": "tanda",
+   "marker": "Jerawatnya degil"
+  },
+  {
+   "id": "klinik",
+   "marker": "Doktor bertanya"
+  },
+  {
+   "id": "nama",
+   "marker": "Balqis ada"
+  },
+  {
+   "id": "lima",
+   "marker": "Ini lima perkara"
+  },
+  {
+   "id": "satu",
+   "marker": "Satu Kenapa",
+   "n": 1,
+   "label": "Kenapa nama ditukar"
+  },
+  {
+   "id": "dua",
+   "marker": "Dua Tak",
+   "n": 2,
+   "label": "Tak semestinya ada sista"
+  },
+  {
+   "id": "tiga",
+   "marker": "Tiga Risiko",
+   "n": 3,
+   "label": "Periksa gula dan darah"
+  },
+  {
+   "id": "empat",
+   "marker": "Empat Belum",
+   "n": 4,
+   "label": "Boleh dikawal"
+  },
+  {
+   "id": "lima5",
+   "marker": "Lima Masih",
+   "n": 5,
+   "label": "Masih boleh hamil"
+  },
+  {
+   "id": "doktor",
+   "marker": "Jumpa doktor kalau"
+  },
+  {
+   "id": "harapan",
+   "marker": "Balqis mula berjalan"
+  },
+  {
+   "id": "penutup",
+   "marker": "Haid tak teratur"
+  }
+ ],
+ "numberWords": [
+  "Satu",
+  "Dua",
+  "Tiga",
+  "Empat",
+  "Lima"
+ ],
+ "keywords": [
+  "Haid",
+  "berbulan-bulan",
+  "PCOS",
+  "PMOS",
+  "nama baharu",
+  "Cik Balqis",
+  "27 tahun",
+  "5–6 kali",
+  "setahun",
+  "Jerawatnya",
+  "bulu halus",
+  "dagu",
+  "Stres kerja",
+  "haidnya",
+  "periksa darah",
+  "ultrabunyi",
+  "Mei",
+  "2026",
+  "5 perkara",
+  "wanita",
+  "ditukar",
+  "bukan masalah ovari",
+  "Hormon",
+  "metabolisme",
+  "seluruh badan",
+  "sista",
+  "corak haid",
+  "ovari",
+  "tak cukup",
+  "kencing manis",
+  "darah tinggi",
+  "periksa gula",
+  "tekanan darah",
+  "penawar",
+  "dikawal",
+  "Makan sihat",
+  "aktif bergerak",
+  "berat tak turun",
+  "Ubat",
+  "keperluan anda",
+  "boleh hamil",
+  "berjaya",
+  "bantuan doktor",
+  "Jumpa doktor",
+  "3 kali",
+  "berturut-turut",
+  "terlalu banyak",
+  "mungkin hamil",
+  "ujian",
+  "setiap petang",
+  "nasihat doktor",
+  "lebih teratur",
+  "bukan perkara remeh",
+  "Jangan malu bertanya",
+  "Dr. Aminah"
+ ],
+ "corrections": {
+  "P-C-O-S": "PCOS",
+  "P-M-O-S": "PMOS",
+  "dua puluh tujuh tahun": "27 tahun",
+  "lima, enam kali": "5–6 kali",
+  "lima perkara": "5 perkara",
+  "dua ribu dua puluh enam": "2026",
+  "tiga kali": "3 kali",
+  "seluruh badan": "seluruh badan",
+  "aktif bergerak": "aktif bergerak",
+  "Doktor Aminah": "Dr. Aminah"
+ },
+ "audio": {
+  "music": {
+   "file": "music.mp3",
+   "volume": 0.16,
+   "fadeIn": 0.4,
+   "fadeOut": 2.5,
+   "endVolume": 0.3
+  },
+  "whooshOnCuts": 0.35,
+  "sfx": [
+   {
+    "file": "page.mp3",
+    "at": "Haidnya datang",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Jerawatnya degil",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "pop.mp3",
+    "at": "bulu halus",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "beep.mp3",
+    "at": "buat ultrabunyi",
+    "offset": 0.1,
+    "volume": 0.3
+   },
+   {
+    "file": "sting.mp3",
+    "at": "Balqis ada",
+    "offset": 0.5,
+    "volume": 0.45
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Satu Kenapa",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Dua Tak",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Tiga Risiko",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "beep.mp3",
+    "at": "periksa gula",
+    "offset": 0,
+    "volume": 0.3
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Empat Belum",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "pop.mp3",
+    "at": "Lima Masih",
+    "offset": 0,
+    "volume": 0.5
+   },
+   {
+    "file": "heart.mp3",
+    "at": "Ramai berjaya",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "page.mp3",
+    "at": "tiga kali berturut-turut",
+    "offset": 0,
+    "volume": 0.45
+   },
+   {
+    "file": "footsteps.mp3",
+    "at": "Balqis mula berjalan",
+    "offset": 0,
+    "volume": 0.4
+   },
+   {
+    "file": "chime.mp3",
+    "at": "haidnya lebih teratur",
+    "offset": 0.1,
+    "volume": 0.75
+   }
+  ]
+ },
+ "cover": {
+  "kicker": "HAID TAK TERATUR?",
+  "headline": [
+   "PCOS",
+   "PMOS"
+  ],
+  "highlight": "Nama baharu",
+  "sub": "5 perkara wanita perlu tahu",
+  "tags": [
+   "Dr. Aminah"
+  ]
+ }
+}
