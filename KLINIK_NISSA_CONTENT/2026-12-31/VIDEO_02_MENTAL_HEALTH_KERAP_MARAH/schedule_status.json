@@ -1,0 +1,28 @@
+{
+  "video_id": "2026-12-31_VIDEO_02_MENTAL_HEALTH_KERAP_MARAH_kerap-marah",
+  "status": "READY_NOT_SCHEDULED",
+  "approval_gate": {
+    "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
+    "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Aminah' uFdZbpnXsSJhPEhajxEx, her name and 3D likeness; requested by the user)",
+    "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
+    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, TikTok auto-music OFF (made for kids not applicable, no YouTube)."
+  },
+  "scheduled_posts": [],
+  "suggested_tiktok_title": "Asyik marah anak? 5 cara tenangkan diri",
+  "elevenlabs": {
+    "flow_id": "jx0crybHYefBBbhBSXyX",
+    "tts_generation_id": "nF2cWKP3ri1ljIRThvzH",
+    "tts_credits": 731.43,
+    "tts_duration_s": 95.16,
+    "sfx": {
+      "file": "alarm, chime, heart, pop, splash, sting, tick, whoosh diguna semula sahaja (0 kredit)",
+      "generation_id": "—",
+      "credits": 0
+    },
+    "music": "reused jenis-nyamuk/music.mp3 (0 credits)",
+    "scribe_credits": 0
+  },
+  "higgsfield_credits": 0,
+  "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
+  "notes": "Produced 2026-12-31. Medical review pending."
+}
