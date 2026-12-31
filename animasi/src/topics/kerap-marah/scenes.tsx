@@ -262,7 +262,7 @@ const Tiga: React.FC<SceneProps> = (p) => {
         extra={(k) => G(
           show(once('grm', () => Q.emo3('angry', 1.15)), k, 5, [1.65, 8.55, 0], 1, {rot: [0, -0.1, 0.05 * Math.sin(k * 0.8)]}),
           smoke('g1', k, [0.95, 9.5, 0], {n: 5, rise: 1.1, size: 0.22, color: '#ffffff', alpha: 0.7}), smoke('g2', k, [2.35, 9.5, 0], {n: 5, rise: 1.1, size: 0.22, color: '#ffffff', alpha: 0.7}),
-          show(once('bang', () => banSign()), k, aJangan + 12, [1.65, 8.5, 1.5], 1.7, {bob: 0}),
+          show(once('bang', () => banSign()), k, aJangan + 12, [1.58, 8.5, 1.5], 1.52, {bob: 0}),
         )}
       />
     );
@@ -381,8 +381,8 @@ const Lima5: React.FC<SceneProps> = (p) => {
       set="ruangSiang"
       cam={{x: 0, y: 6.95, h: 13.8, pitch: 2}}
       actors={[
-        {preset: CAST.intan, x: -1.55, z: 0.2, yaw: 20, tilt: [5, 0], mood: [[0, 'sad'], [aLain, 'worried'], [aTenang, 'smile']], pose: [[0, 'childShoulder'], [aTadi - 4, 'explain2'], [aMaaf - 3, 'heart'], [aLain, 'explain2']], look: [0.04, -0.045], talk: [[aTadi - 2, aItu - 8]]},
-        {preset: CAST.harith, x: 1.55, z: 1.1, yaw: -18, mood: [[0, 'sad'], [aMaaf, 'curious'], [aTenang, 'smile']], pose: [[0, 'clasp'], [aTenang + 6, 'heart']], look: [[0, [0, -0.04]], [aTadi, [-0.04, 0.04]]]},
+        {preset: CAST.intan, x: -1.78, z: 0.2, yaw: 20, tilt: [5, 0], mood: [[0, 'sad'], [aLain, 'worried'], [aTenang, 'smile']], pose: [[0, 'childShoulder'], [aTadi - 4, 'explain2'], [aMaaf - 3, 'heart'], [aLain, 'explain2']], look: [0.04, -0.045], talk: [[aTadi - 2, aItu - 8]]},
+        {preset: CAST.harith, x: 1.78, z: 1.1, yaw: -18, mood: [[0, 'sad'], [aMaaf, 'curious'], [aTenang, 'smile']], pose: [[0, 'clasp'], [aTenang + 6, 'heart']], look: [[0, [0, -0.04]], [aTadi, [-0.04, 0.04]]]},
       ]}
       extra={(k) => G(
         b('a', 'Tadi Mak\nmenjerit.', k, aTadi - 2, aMaaf - 6), b('b', 'Mak minta\nmaaf.', k, aMaaf - 1, aLain - 6, 0.52), b('c', 'Lain kali, Mak\nakan bertenang\ndahulu.', k, aLain - 1, undefined, 0.4),

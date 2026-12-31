@@ -115,7 +115,7 @@ const Kabur: React.FC<SceneProps> = (p) => {
           {preset: CAST.alya, x: -1.4, z: 1.1, yaw: 26, mood: [[0, 'neutral'], [aTanya, 'curious']], pose: [[0, 'clasp'], [aMak - 6, 'explain2']], look: [0.03, 0.045], head: [-0.12, 0, 0], talk: [[aMak - 2, aTulis]]},
           {preset: CAST.ibuAlya, x: 1.45, z: 0, yaw: -18, mood: [[0, 'smile'], [aMak, 'curious']], pose: 'clasp', look: [-0.04, -0.045], head: [0.08, 0, 0]},
         ]}
-        extra={(k) => G(show(once('mk', () => K.say3('Mak...', {tail: 'left', em: 0.62})), k, aMak - 2, [-0.95, 8.25, 0.8], 0.95))}
+        extra={(k) => G(show(once('mk', () => K.say3('Mak...', {tail: 'left', em: 0.62})), k, aMak - 2, [-1.15, 8.25, 0.8], 0.92))}
       />
     );
   const b = lerp(5, 17, ramp(f, aKabur - 10, 16));
@@ -286,8 +286,9 @@ const Empat: React.FC<SceneProps> = (p) => {
         ]}
         extra={(k) => G(
           still(once('kr4', () => Q.chair3('#B07C9A')), [-1.55, 0, 0.35]),
-          still(once('mj4', () => Q.desk3(f >= 0)), [-1.55, 0, 1.75]),
-          show(once('tb4', () => Q.tablet3()), k, aSkrin - 3, [-1.5, 3.02, 2.45], 0.8, {bob: 0, rot: [-0.95, 0, 0.05]}),
+          still(once('mj4', () => Q.desk3(false)), [-1.55, 0, 1.75]),
+          show(once('bk4', () => K.book3(false)), k, a20 - 8, [-1.5, 3.2, 2.45], 0.72, {bob: 0, rot: [-0.75, 0, 0.04], out: aSkrin - 8}),
+          show(once('tb4', () => Q.tablet3()), k, aSkrin - 3, [-1.5, 3.2, 2.45], 0.8, {bob: 0, rot: [-0.8, 0, 0.05]}),
           show(K.setClock(once('jm4', () => K.clock3('#8E74E8')), jam), k, a20 - 5, [-1.75, 8.6, 0.3], 0.92, {rot: [0, 0.08, 0]}),
           show(tag3('20 minit', '#6157C5', 0.46), k, a20, [-1.75, 7.2, 0.8], 1, {bob: 0.03}),
         )}
@@ -325,7 +326,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
         cam={{x: 0, y: 6.7, h: 13.2, pitch: 2}}
         actors={[{preset: CAST.alyaKaca, x: -1.75, z: 1.2, yaw: 6, mood: [[0, 'smile'], [aSet, 'happy']], pose: [[0, 'coverEye'], [aSet - 4, 'thumbs']], hold: {R: f < aSet - 4 ? still(once('oc5', () => Q.occluder3()), [0, 0, 0], 0.9, [Math.PI, 0, 0]) : null}}]}
         extra={(k) => G(
-          show(row3('pk', () => K.school3(), 'Sebelum\nmasuk sekolah', {w: 4.0, h: 1.75, s: 0.44, em: 0.38, dx: -0.12}), k, aSeb - 2, [1.45, 9.05, 0.3], 1, {seed: 1, rot: [0, -0.06, 0]}),
+          show(row3('pk', () => K.school3(), 'Sebelum\nmasuk sekolah', {w: 4.0, h: 1.75, s: 0.42, em: 0.36, dx: -0.14}), k, aSeb - 2, [1.45, 9.05, 0.3], 1, {seed: 1, rot: [0, -0.06, 0]}),
           show(row3('pk', () => K.cycle3(TEAL), 'Setiap\ntahun', {w: 4.0, h: 1.75, s: 0.62, em: 0.48}), k, aSet - 2, [1.45, 6.95, 0.3], 1, {seed: 2, rot: [0, -0.06, 0]}),
           tick3('p1', k, aSeb + 16, [3.12, 8.25, 1.0], true, 0.62),
           tick3('p2', k, aSet + 14, [3.12, 6.15, 1.0], true, 0.62),
@@ -353,7 +354,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
       set="studioBlue"
       push={1.02}
       cam={{x: 0, y: 7.5, h: 13.4, pitch: 1}}
-      actors={[{preset: CAST.aminah, x: -1.95, z: 0, yaw: 12, talk: true, mood: [[0, 'smile'], [aLam, 'happy']], pose: [[0, 'explain2'], [aKan + 4, 'present'], [aLam - 2, 'explain2']]}]}
+      actors={[{preset: CAST.aminah, x: -1.95, z: 0, yaw: 12, talk: true, mood: [[0, 'smile'], [aLam, 'happy']], pose: [[0, 'explain2'], [aKan + 4, 'present'], [aLam - 2, 'heart']]}]}
       extra={(k) => {
         const d = once('tts', () => Q.eyeDrop3());
         const u = ((k - aTit) / 26) % 1;
@@ -363,7 +364,7 @@ const Lima5: React.FC<SceneProps> = (p) => {
         return G(
           show(row3('kt', () => Q.lens3(), 'Kanta\nkhas', {w: 3.5, h: 1.95, s: 0.82, em: 0.5}), k, aKan - 1, [1.5, 9.45, 0.3], 1, {seed: 1, rot: [0, -0.08, 0]}),
           show(row3('kt', () => d, 'Ubat titis\nkhas', {w: 3.5, h: 1.95, s: 0.72, em: 0.46, dy: 0.1, dx: -0.06}), k, aTit - 1, [1.5, 7.2, 0.3], 1, {seed: 2, rot: [0, -0.08, 0]}),
-          show(tag3('Boleh perlahankan\nrabun', TEAL, 0.38), k, aLam, [1.52, 5.35, 1.2], 1, {bob: 0.03}),
+          show(tag3('Boleh perlahankan\nrabun', TEAL, 0.35), k, aLam, [1.45, 5.35, 0.9], 1, {bob: 0.03}),
         );
       }}
     />
@@ -466,7 +467,7 @@ const Kelas: React.FC<SceneProps> = (p) => {
       actors={[
         {preset: CAST.cikgu, x: 2.3, z: -3.2, yaw: -16, mood: 'happy', pose: 'explain', look: [-0.03, -0.03]},
         {preset: CAST.muridP, x: -3.1, z: -1.6, yaw: 8, mood: 'curious', pose: [[0, 'clasp'], [aAwal + 26, 'raise']], look: [0.04, 0]},
-        {preset: CAST.murid, x: 2.75, z: -0.9, yaw: -12, mood: 'curious', pose: [[0, 'clasp'], [aAwal + 34, 'raise']], look: [-0.05, 0]},
+        {preset: CAST.murid, x: 3.0, z: -1.3, yaw: -12, mood: 'curious', pose: [[0, 'clasp'], [aAwal + 34, 'raise']], look: [-0.05, 0]},
         {preset: CAST.alyaSekKaca, x: -0.75, z: 1.2, yaw: 2, mood: 'joy', pose: [[0, 'clasp'], [aAngkat - 5, 'raise']]},
       ]}
       extra={() => G(papan('k', '38 + 5', 1.15, 0.75, -0.95), still(once('mjk', () => Q.desk3(true)), [-0.75, 0, 2.45], 0.95))}

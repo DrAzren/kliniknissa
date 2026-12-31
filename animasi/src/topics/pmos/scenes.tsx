@@ -223,7 +223,7 @@ const Satu: React.FC<SceneProps> = (p) => {
       actors={[{preset: CAST.aminah, x: -1.85, z: 0, yaw: 12, talk: true, mood: 'serious', pose: [[0, 'explain2'], [aOvari - 14, 'stop'], [aOvari + 6, 'present']]}]}
       extra={(k) => G(
         show(once('ov1', () => Q.ovary3()), k, aSebab, [1.6, 8.6, 0.3], 1.14, {rot: [0, -0.12, 0]}),
-        show(tag3('Bukan ovari sahaja', '#E5404B', 0.36), k, aOvari - 12, [1.6, 6.75, 0.7], 1, {bob: 0.03}),
+        show(tag3('Bukan ovari sahaja', '#E5404B', 0.33), k, aOvari - 12, [1.48, 6.75, 0.7], 1, {bob: 0.03}),
       )}
     />
   );
@@ -309,7 +309,7 @@ const Tiga: React.FC<SceneProps> = (p) => {
         extra={(k) => G(
           show(row3('ris', sugar, 'Kencing\nmanis', {w: 3.5, h: 1.75, s: 0.72, em: 0.42}), k, aKm - 2, [1.58, 9.2, 0.3], 1, {seed: 1, rot: [0, -0.08, 0]}),
           show(row3('ris', pressure, 'Darah\ntinggi', {w: 3.5, h: 1.75, s: 0.72, em: 0.42}), k, aDt - 2, [1.58, 7.15, 0.3], 1, {seed: 2, rot: [0, -0.08, 0]}),
-          show(once('naik', () => K.arrowUp3('#F6C945')), k, aNaik - 2, [2.95, 8.15 + 0.12 * Math.sin(k * 0.3), 1.2], 0.95, {bob: 0}),
+          show(once('naik', () => K.arrowUp3('#F6C945')), k, aNaik - 2, [1.55, 5.5 + 0.08 * Math.sin(k * 0.3), 0.8], 0.66, {bob: 0}),
         )}
       />
     );
