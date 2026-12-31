@@ -59,6 +59,8 @@ export const POSES3D = {
   read: pose(arm([0.8, 5.35, 1.55], [-0.55, 0.45, 0.35], [-0.2, 0.1, -1], 'point', [0.9, -0.8, 0]), arm([0.62, 4.85, 1.25], [-0.35, 0.2, 0.9], [-0.3, 0.9, 0], 'hold', [0.8, -0.8, -0.2]), [0.03, 0, 0], [0.16, -0.04, 0]),
   /** tapak tangan diangkat ke depan muka/kamera (hati di tapak tangan) */
   showPalm: pose(arm([1.35, 6.35, 1.25], [0.08, 1, 0.02], [-0.05, 0, 1], 'open', [0.7, -1, -0.1]), DOWN, [0, -0.04, 0], [0, 0, -0.06]),
+  /** kanak-kanak menutup kedua-dua telinga */
+  ears: pose(arm([1.98, 7.75, 0.3], [-0.42, 0.9, -0.05], [-0.95, -0.25, 0], 'flat', [1, -0.7, 0.1]), arm([1.98, 7.75, 0.3], [-0.42, 0.9, -0.05], [-0.95, -0.25, 0], 'flat', [1, -0.7, 0.1]), [0.06, 0, 0], [0.12, 0, 0]),
   /** menyerah / tidak tahu */
   shrug: pose(arm([1.75, 5.35, 0.7], [0.72, 0.45, 0.35], [-0.1, 0.92, 0.35], 'open', [0.3, -1, -0.4]), arm([1.75, 5.35, 0.7], [0.72, 0.45, 0.35], [-0.1, 0.92, 0.35], 'open', [0.3, -1, -0.4]), [0, 0, 0], [0.02, 0, 0.12]),
 } satisfies Record<string, PoseDef>;
@@ -87,6 +89,8 @@ export const MOODS3D = {
   'fake-smile': M({browTilt: 0.55, lid: 0.12, mC: 0.1, mW: 0.27, smile: 0.4}, [0.05, 0, 0.05]),
   calm: M({open: [0, 0], arc: -1, mC: 0.1, mW: 0.27, smile: 0.6}, [0.04, 0, 0.03]),
   pain: M({open: [0, 0], arc: 0.35, browTilt: 0.7, browY: -0.06, mU: 0.02, mL: 0.06, mC: -0.05, mW: 0.24, smile: 0}, [0.12, 0, 0.06], [0.06, 0, 0]),
+  /** mengecilkan mata untuk nampak jauh */
+  squint: M({open: [0.4, 0.4], squint: 0.5, browTilt: 0.12, browY: -0.085, browArch: 0.2, mU: 0.01, mL: 0.03, mC: -0.02, mW: 0.17, smile: 0}, [-0.02, 0, 0.05], [0.08, 0, 0]),
   serious: M({browTilt: -0.3, browY: -0.02, mC: -0.01, mW: 0.21, smile: 0}, [0.03, 0, 0]),
 } satisfies Record<string, MoodDef>;
 export type Mood3D = keyof typeof MOODS3D;

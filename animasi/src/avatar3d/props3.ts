@@ -706,3 +706,32 @@ export const say3 = (s: string, o: {tail?: 'left' | 'right'; em?: number; bg?: s
   return g;
 };
 export {cigarette, heart, catmull};
+
+/* ---------- mata ---------- */
+/** Cermin mata bulat; lebar ~2.4, asalan = jambatan hidung. */
+export const glasses3 = (c = '#D9436F') => {
+  const g = g0();
+  const m = M(c, 0.35);
+  for (const s of [-1, 1]) {
+    put(g, tor(0.5, 0.075), m, [s * 0.66, 0, 0]);
+    put(g, new THREE.CircleGeometry(0.48, 40), new THREE.MeshStandardMaterial({color: '#D8F0FF', roughness: 0.05, transparent: true, opacity: 0.36, depthWrite: false}), [s * 0.66, 0, 0], [0, 0, 0], false);
+    put(g, tube([[s * 1.13, 0.12, 0], [s * 1.24, 0.14, -0.12], [s * 1.24, 0.12, -0.9], [s * 1.2, -0.16, -1.35]], 0.05), m);
+  }
+  put(g, tube([[-0.19, 0.12, 0], [0, 0.22, 0.04], [0.19, 0.12, 0]], 0.06, 20), m);
+  return g;
+};
+/** Carta mata "E" untuk ujian penglihatan. */
+export const eyeChart3 = (w = 2.5, h = 3.5) => {
+  const g = g0();
+  put(g, rbox(w + 0.24, h + 0.24, 0.16, 0.16), M('#2B2470', 0.6), [0, 0, -0.05]);
+  put(g, rbox(w, h, 0.16, 0.1), M('#ffffff', 0.7));
+  const rows: [string, number][] = [['E', 1.0], ['F P', 0.62], ['T O Z', 0.46], ['L P E D', 0.35], ['P E C F D', 0.26]];
+  let y = h / 2 - 0.62;
+  rows.forEach(([t, em], i) => {
+    const x = text3(t, em, '#1E1A4A', {flat: true, depth: 0.02});
+    x.position.set(0, y, 0.1);
+    g.add(x);
+    y -= 0.42 * em + 0.42 * (rows[i + 1]?.[1] ?? 0) + 0.2;
+  });
+  return g;
+};

@@ -95,10 +95,10 @@ export const TopShade: React.FC<{h?: number; a?: number}> = ({h = 760, a = 0.8})
   <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: h, background: `linear-gradient(180deg, rgba(25,16,70,${a}) 0%, rgba(25,16,70,${a * 0.75}) 45%, rgba(25,16,70,0) 100%)`}} />
 );
 
-const Tag: React.FC = () => {
+export const Tag: React.FC<{text?: string}> = ({text = 'Pratonton gaya 3D'}) => {
   const f = useCurrentFrame();
   return (
-    <div style={{position: 'absolute', right: 40, bottom: 60, padding: '12px 26px', borderRadius: 30, background: 'rgba(30,26,74,.72)', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: '#fff', opacity: interpolate(f, [0, 10], [0, 1], clamp)}}>Pratonton gaya 3D</div>
+    <div style={{position: 'absolute', right: 40, bottom: 60, padding: '12px 26px', borderRadius: 30, background: 'rgba(30,26,74,.72)', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: '#fff', opacity: interpolate(f, [0, 10], [0, 1], clamp)}}>{text}</div>
   );
 };
 

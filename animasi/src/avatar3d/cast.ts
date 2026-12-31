@@ -33,4 +33,12 @@ export const CAST = {
   atok3: {...base, id: 'atok3', skin: '#B9845C', hair: 'short-grey', hairColor: '#BDBABA', top: 'tee', topColor: '#C97B4A', accessory: 'glasses', glassesColor: '#2f2a28', bottomColor: '#55504A'},
   nenek2: {...base, id: 'nenek2', kind: 'elderWoman', skin: '#E0B08A', hair: 'hijab', hairColor: '#999999', browColor: '#7a6d66', hijabColor: '#A9C7E8', top: 'kurung', topColor: '#4F74A8'},
   nenek3: {...base, id: 'nenek3', kind: 'elderWoman', skin: '#C9946B', hair: 'hijab', hairColor: '#999999', browColor: '#6b5f59', hijabColor: '#E9C2CF', top: 'kurung', topColor: '#B0567C', accessory: 'glasses-round', glassesColor: '#5a3a3a'},
+  /* 31 Dis: PMOS */
+  balqis: {...base, id: 'balqis', skin: '#E6B08A', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#F4D9A0', top: 'kurung', topColor: '#D2566C', iris: '#4A2A18'},
+  /* 31 Dis: kerap marah */
+  intan: {...base, id: 'intan', skin: '#DDA47C', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#B24A62', top: 'kurung', topColor: '#4A6DB5'},
+  harith: {...base, id: 'harith', kind: 'child', skin: '#DDA880', hair: 'boy', hairColor: '#1f1512', top: 'tee', topColor: '#F6F4F8', bottomColor: '#2E4A7A', shoeColor: '#26242B'},
+  /* 31 Dis: rabun jauh */
+  alya: {...base, id: 'alya', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F2B33D', bottomColor: '#4F5FB0', shoeColor: '#D9546A'},
+  alyaKaca: {...base, id: 'alyaKaca', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F2B33D', bottomColor: '#4F5FB0', shoeColor: '#D9546A', accessory: 'glasses-round', glassesColor: '#D9436F'},
 } satisfies Record<string, Preset3D>;
