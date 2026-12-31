@@ -55,26 +55,30 @@ export const tag3 = (s: string, bg = '#E5404B', em = 0.42, fg = '#ffffff'): THRE
 /** Tanda betul/salah kecil di bucu plak. */
 export const tick3 = (key: string, f: number, a: number, pos: P3, ok = true, s = 0.62) => show(once(`tick|${key}`, () => (ok ? check3() : cross3())), f, a, pos, s, {bob: 0});
 
-/** "Ini lima perkara": Dr. Azren dengan nombor 5 besar. */
-export const Five3D: React.FC<{p: SceneProps; word: string; aFive: number; set?: SetName; extra?: Actor[]}> = ({p, word, aFive, set = 'studio', extra = []}) => (
+/** Doktor yang bercakap dalam video. */
+const DOCTORS = {azren: {preset: CAST.azren, label: 'Dr. Azren'}, aminah: {preset: CAST.aminah, label: 'Dr. Aminah'}} as const;
+export type DoctorId = keyof typeof DOCTORS;
+
+/** "Ini lima perkara": doktor dengan nombor 5 besar. */
+export const Five3D: React.FC<{p: SceneProps; word: string; aFive: number; set?: SetName; extra?: Actor[]; doctor?: DoctorId}> = ({p, word, aFive, set = 'studio', extra = [], doctor = 'azren'}) => (
   <Shot
     p={p}
     set={set}
     cam={{x: 0, y: 7.45, h: 12.4, pitch: 2}}
-    actors={[{preset: CAST.azren, x: -1.72, yaw: 9, talk: true, mood: [[0, 'smile'], [aFive, 'happy']], pose: [[0, 'explain2'], [aFive, 'present']]}, ...extra]}
+    actors={[{preset: DOCTORS[doctor].preset, x: -1.72, yaw: 9, talk: true, mood: [[0, 'smile'], [aFive, 'happy']], pose: [[0, 'explain2'], [aFive, 'present']]}, ...extra]}
     extra={(f) => {
       const k = pop(f, aFive, 14);
       const five = once('five', () => text3('5', 4.7, C.yellow, {depth: 0.24, bevel: 0.035}));
       five.position.set(1.66, 7.95, 0.2);
       five.scale.setScalar(Math.max(0.001, k));
       five.rotation.y = (1 - Math.min(1, k)) * 2.2 - 0.16 + 0.05 * Math.sin(f / 14);
-      return G(five, show(once(`five|${word}`, () => text3(word, 0.86, '#ffffff', {depth: 0.16, bevel: 0.03, maxW: 3.0})), f, aFive + 6, [1.66, 4.3, 0.5], 1, {rot: [0, -0.12, 0]}));
+      return G(five, show(once(`five|${word}`, () => text3(word, 0.86, '#ffffff', {depth: 0.16, bevel: 0.03, maxW: 2.85})), f, aFive + 6, [1.66, 4.3, 0.5], 1, {rot: [0, -0.12, 0]}));
     }}
   />
 );
 
-/** Penutup: Dr. Azren di tengah dengan watak cerita, dua ayat penting, nama dan penafian. */
-export const Closing3D: React.FC<{p: SceneProps; lines: {a: number; node: React.ReactNode}[]; aSaya: number; friends: Actor[]; azMood?: Actor['mood']; azPose?: Actor['pose']; set?: SetName; extra?: (f: number) => THREE.Object3D | null}> = ({p, lines, aSaya, friends, azMood, azPose, set = 'studio', extra}) => {
+/** Penutup: doktor di tengah dengan watak cerita, dua ayat penting, nama dan penafian. */
+export const Closing3D: React.FC<{p: SceneProps; lines: {a: number; node: React.ReactNode}[]; aSaya: number; friends: Actor[]; azMood?: Actor['mood']; azPose?: Actor['pose']; set?: SetName; extra?: (f: number) => THREE.Object3D | null; doctor?: DoctorId}> = ({p, lines, aSaya, friends, azMood, azPose, set = 'studio', extra, doctor = 'azren'}) => {
   const f = useCurrentFrame();
   return (
     <Shot
@@ -82,11 +86,11 @@ export const Closing3D: React.FC<{p: SceneProps; lines: {a: number; node: React.
       set={set}
       push={1.04}
       cam={{x: 0, y: 8.5, h: 14.4, pitch: 2}}
-      actors={[...friends, {preset: CAST.azren, x: 0, z: 1.3, talk: true, mood: azMood ?? [[0, 'smile'], [aSaya, 'happy']], pose: azPose ?? [[0, 'heart'], [aSaya, 'wave']]}]}
+      actors={[...friends, {preset: DOCTORS[doctor].preset, x: 0, z: 1.3, talk: true, mood: azMood ?? [[0, 'smile'], [aSaya, 'happy']], pose: azPose ?? [[0, 'heart'], [aSaya, 'wave']]}]}
       extra={(k) => G(confetti('penutup', k, aSaya, [0, 7.4, -0.6], 60), extra?.(k))}
     >
       {lines.map((l, i) => <Mid key={i} a={l.a} y={486 + i * 112}>{l.node}</Mid>)}
-      <Mid a={aSaya} y={1545}><Pill text="Dr. Azren" bg={C.labelPink} size={58} /></Mid>
+      <Mid a={aSaya} y={1545}><Pill text={DOCTORS[doctor].label} bg={C.labelPink} size={58} /></Mid>
       <div style={{position: 'absolute', left: 0, top: 1690, width: 1080, display: 'flex', justifyContent: 'center', opacity: interpolate(f, [aSaya, aSaya + 10], [0, 1], clamp)}}>
         <div style={{background: 'rgba(25,16,70,.62)', borderRadius: 24, padding: '8px 26px'}}><Txt size={30} color="#fff">Video ini untuk pendidikan, bukan diagnosis.</Txt></div>
       </div>

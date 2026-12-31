@@ -1,7 +1,7 @@
 // Tempat cerita dalam 3D: ruang tamu, dapur, bilik tidur, padang, jalan kampung, pagar sekolah + daftar semua set.
 import * as THREE from 'three';
 import {mix, smooth, sweep, V3} from './geo';
-import {clock3, cyl, extrude, F, M, moon3, sph, star3, tor, uniform3} from './props3';
+import {clock3, cyl, extrude, eyeChart3, F, glasses3, M, moon3, setClock, sph, star3, tor, uniform3} from './props3';
 import {ball, glow, klinik, plant, put, rbox, room, Set3D, softDisc, studio, windowGroup} from './sets';
 import {text3} from './text3';
 import {toGeo} from './three-util';
@@ -396,6 +396,84 @@ const bilik = (): Set3D => {
   return {group: g, light: 'morning', clear: '#FFF3DE'};
 };
 
+/* ---------- 31 Dis: bilik tidur malam, bilik darjah, bilik ujian mata ---------- */
+const bilikMalam = (): Set3D => {
+  const g = room('#4A5296', '#242A62', '#5B4C6E', '#6A74BE');
+  const w = windowGroup(3.2, 3.8, ['#0E0B34', '#241F66', '#443A96'], false, '#8C96D6');
+  w.position.set(2.7, 7.6, -5.35);
+  g.add(w);
+  place(g, moon3(0.52), [3.3, 8.5, -5.2]);
+  for (let i = 0; i < 9; i++) put(g, sph(0.035 + 0.03 * rnd(i)), glow('#ffffff'), [1.3 + rnd(i + 9) * 2.7, 6.0 + rnd(i + 30) * 3.1, -5.25], [0, 0, 0], false);
+  disc(g, '#B9C4FF', 3.4, 0.3, [2.9, 7.6, -5.0]);
+  for (const s of [-1, 1]) {
+    const pts: V3[] = [];
+    for (let i = 0; i <= 26; i++) pts.push([(i / 26 - 0.5) * 1.0, 0, 0.12 * Math.sin((i / 26) * Math.PI * 7)]);
+    put(g, toGeo(sweep(pts, {segs: 8, up: [0, 1, 0], size: () => [0.04, 2.5]})), M('#5E78C8', 0.9), [2.7 + 2.1 * s, 7.3, -5.1]);
+  }
+  put(g, cyl(0.07, 0.07, 5.8, 12), M('#C9D2FF', 0.6), [2.7, 9.8, -5.05], [0, 0, Math.PI / 2]);
+  const u = uniform3();
+  u.scale.setScalar(1.35);
+  place(g, u, [-3.3, 7.5, -5.2]);
+  ([[-1.5, 8.9, 0.36, '#F6C945'], [-0.7, 7.9, 0.24, '#8E74E8'], [-1.9, 7.5, 0.22, '#2BB3A3']] as const).forEach(([x, y, r, c]) => place(g, star3(r, c), [x, y, -5.35]));
+  const l = lamp(true);
+  l.scale.setScalar(0.92);
+  place(g, l, [-5.0, 0, -3.6]);
+  disc(g, '#FFC46B', 4.2, 0.6, [-5.0, 5.2, -4.0]);
+  return {group: g, light: 'night', clear: '#242A62'};
+};
+
+/** Papan putih bilik darjah: tengah [x, y, z] permukaan dan saiznya. */
+export const BOARD = {x: -0.35, y: 7.45, z: -5.18, w: 6.3, h: 3.6};
+const kelas = (): Set3D => {
+  const g = room('#FBE6BE', '#FFF6E0', '#C9966B', '#6FA8D8');
+  put(g, rbox(40, 3.1, 0.12, 0.04), M('#8FC6EA', 0.85), [0, 1.7, -5.42], [0, 0, 0], false);
+  put(g, rbox(40, 0.16, 0.2, 0.06), M('#ffffff', 0.7), [0, 3.3, -5.38], [0, 0, 0], false);
+  const {x, y, w, h} = BOARD;
+  put(g, rbox(w + 0.42, h + 0.42, 0.2, 0.12), M('#8E9DB8', 0.45, {metalness: 0.15}), [x, y, -5.36]);
+  put(g, rbox(w, h, 0.12, 0.05), M('#FCFDFF', 0.4), [x, y, -5.26], [0, 0, 0], false);
+  put(g, rbox(w * 0.7, 0.14, 0.46, 0.06), M('#8E9DB8', 0.45), [x, y - h / 2 - 0.24, -5.1]);
+  (['#E5404B', '#2F62B8', '#1E1A4A'] as const).forEach((c, i) => put(g, cyl(0.06, 0.06, 0.5, 12), M(c, 0.5), [x - 1.2 + i * 0.7, y - h / 2 - 0.11, -5.0], [0, 0, Math.PI / 2]));
+  const ck = setClock(clock3('#E4629F'), 8.2);
+  ck.scale.setScalar(0.72);
+  place(g, ck, [4.05, 9.3, -5.2]);
+  // poster huruf dan nombor
+  ([[4.05, 7.35, 'A', '#2BB3A3'], [-4.6, 8.6, '1', '#8E74E8'], [-4.6, 6.9, '2', '#F2A03D']] as const).forEach(([px, py, s, c], i) => {
+    put(g, rbox(1.25, 1.45, 0.08, 0.08), M(c, 0.75), [px, py, -5.35], [0, 0, i % 2 ? 0.04 : -0.03], false);
+    const t = text3(s, 1.1, '#ffffff', {flat: true, depth: 0.02});
+    t.position.set(px, py, -5.28);
+    g.add(t);
+  });
+  // rak buku
+  put(g, rbox(3.0, 2.9, 1.1, 0.1), M('#C98F5E', 0.75), [4.9, 1.45, -4.5]);
+  put(g, rbox(2.7, 1.15, 0.6, 0.05), M('#8A5F43', 0.85), [4.9, 0.85, -4.2]);
+  put(g, rbox(2.7, 1.15, 0.6, 0.05), M('#8A5F43', 0.85), [4.9, 2.15, -4.2]);
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 8; i++) put(g, rbox(0.24, 0.8 + 0.2 * rnd(i + r * 9), 0.5, 0.04), M(['#E4629F', '#6157C5', '#F6C945', '#2BB3A3', '#FF8A5C'][(i + r * 2) % 5], 0.75), [3.78 + i * 0.32, 0.78 + r * 1.3, -4.0]);
+  place(g, plant(0.85, '#E4629F'), [5.2, 2.9, -4.5]);
+  return {group: g, light: 'day', clear: '#FFF6E0'};
+};
+const matauji = (): Set3D => {
+  const g = room('#A9D6DC', '#E3F5F4', '#C9A183', '#ffffff');
+  put(g, rbox(40, 0.14, 0.12, 0.05), M('#6BB3BD', 0.7), [0, 3.4, -5.4], [0, 0, 0], false);
+  disc(g, '#FFFFFF', 4.0, 0.85, [-1.7, 7.6, -5.4]);
+  const c = eyeChart3(2.9, 4.0);
+  place(g, c, [-1.7, 7.5, -5.25]);
+  // rak cermin mata
+  put(g, rbox(2.9, 5.0, 0.2, 0.14), M('#ffffff', 0.7), [3.0, 7.0, -5.36]);
+  for (let i = 0; i < 4; i++) {
+    put(g, rbox(2.6, 0.1, 0.62, 0.04), M('#D3A06E', 0.65), [3.0, 5.3 + i * 1.12, -5.05]);
+    for (const s of [-1, 1]) {
+      const q = glasses3(['#D9436F', '#2A2446', '#2F62B8', '#2BB3A3', '#F2A03D', '#7C5AC8', '#8A5A3C', '#3A3A44'][i * 2 + (s > 0 ? 1 : 0)]);
+      q.scale.setScalar(0.4);
+      place(g, q, [3.0 + 0.66 * s, 5.62 + i * 1.12, -4.85]);
+    }
+  }
+  // meja alat
+  put(g, rbox(3.2, 2.7, 1.5, 0.12), M('#ffffff', 0.7), [4.6, 1.35, -4.0]);
+  put(g, rbox(3.4, 0.18, 1.7, 0.08), M('#C08B5C', 0.6), [4.6, 2.78, -4.0]);
+  place(g, plant(1.3, '#2BB3A3'), [-4.7, 0, -3.6]);
+  return {group: g, light: 'day', clear: '#E3F5F4'};
+};
+
 const MAKERS = {
   studio: () => studio(),
   studioTeal: () => studio(['#1F7F8C', '#1B6B7F', '#0F2A4E', '#4FC3B8'], ['#2BB3A3', '#F6C945', '#8E74E8']),
@@ -411,6 +489,9 @@ const MAKERS = {
   jalanSenja: () => jalan(true),
   dapur,
   bilik,
+  bilikMalam,
+  kelas,
+  matauji,
   pagar,
 };
 export type SetName = keyof typeof MAKERS;

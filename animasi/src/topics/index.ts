@@ -221,6 +221,18 @@ import {SCENES as S55} from './takut-ke-sekolah/scenes';
 import {Cover as Cover55} from './takut-ke-sekolah/Cover';
 import script55 from '../../topics/takut-ke-sekolah/script.json';
 import words55 from '../../topics/takut-ke-sekolah/words.json';
+import {SCENES as S56} from './pmos/scenes';
+import {Cover as Cover56} from './pmos/Cover';
+import script56 from '../../topics/pmos/script.json';
+import words56 from '../../topics/pmos/words.json';
+import {SCENES as S57} from './kerap-marah/scenes';
+import {Cover as Cover57} from './kerap-marah/Cover';
+import script57 from '../../topics/kerap-marah/script.json';
+import words57 from '../../topics/kerap-marah/words.json';
+import {SCENES as S58} from './rabun-jauh/scenes';
+import {Cover as Cover58} from './rabun-jauh/Cover';
+import script58 from '../../topics/rabun-jauh/script.json';
+import words58 from '../../topics/rabun-jauh/words.json';
 
 export type Topic = {
   script: ScriptFile;
@@ -285,5 +297,8 @@ export const TOPICS: Record<string, Topic> = {
   'berhenti-merokok': {script: script53 as ScriptFile, words: words53 as WordsFile, scenes: S53, Cover: Cover53},
   'demensia': {script: script54 as ScriptFile, words: words54 as WordsFile, scenes: S54, Cover: Cover54},
   'takut-ke-sekolah': {script: script55 as ScriptFile, words: words55 as WordsFile, scenes: S55, Cover: Cover55},
+  'pmos': {script: script56 as ScriptFile, words: words56 as WordsFile, scenes: S56, Cover: Cover56},
+  'kerap-marah': {script: script57 as ScriptFile, words: words57 as WordsFile, scenes: S57, Cover: Cover57},
+  'rabun-jauh': {script: script58 as ScriptFile, words: words58 as WordsFile, scenes: S58, Cover: Cover58},
   'hfmd': {script: script7 as ScriptFile, words: words7 as WordsFile, scenes: S7, Cover: Cover7},
 };

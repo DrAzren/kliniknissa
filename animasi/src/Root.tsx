@@ -6,6 +6,7 @@ import {TOPICS} from './topics';
 import {FPS, H, W} from './theme';
 import {Cast3D, Demo3D, DEMO_FRAMES} from './avatar3d/Demo';
 import {DEMO_AMINAH_FRAMES, DemoAminah, Konsep3D, KONSEP_N} from './avatar3d/DemoAminah';
+import {PROP_SHEETS, PropSheet} from './avatar3d/dev/PropSheet';
 import './fonts';
 
 const calc: CalculateMetadataFunction<VideoProps> = ({props}) => {
@@ -22,6 +23,7 @@ export const Root: React.FC = () => (
       defaultProps={{topic: 'dunia-tanpa-kesihatan-mental', avatar: 'dr-azren', coverIntro: false, silent: false} as VideoProps}
       calculateMetadata={calc} />
     <Still id="Cover" component={CoverStill} width={W} height={H} defaultProps={{topic: 'dunia-tanpa-kesihatan-mental', avatar: 'dr-azren'}} />
+    <Composition id="PropSheet" component={PropSheet} width={W} height={H} fps={FPS} durationInFrames={PROP_SHEETS} />
     <Composition id="Demo3D" component={Demo3D} width={W} height={H} fps={FPS} durationInFrames={DEMO_FRAMES} />
     <Composition id="DemoAminah" component={DemoAminah} width={W} height={H} fps={FPS} durationInFrames={DEMO_AMINAH_FRAMES} />
     <Composition id="Konsep3D" component={Konsep3D} width={W} height={H} fps={FPS} durationInFrames={KONSEP_N} />

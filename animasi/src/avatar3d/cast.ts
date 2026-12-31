@@ -41,4 +41,13 @@ export const CAST = {
   /* 31 Dis: rabun jauh */
   alya: {...base, id: 'alya', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F2B33D', bottomColor: '#4F5FB0', shoeColor: '#D9546A'},
   alyaKaca: {...base, id: 'alyaKaca', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F2B33D', bottomColor: '#4F5FB0', shoeColor: '#D9546A', accessory: 'glasses-round', glassesColor: '#D9436F'},
+  alyaSek: {...base, id: 'alyaSek', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F6F4F8', bottomColor: '#2C93BD', shoeColor: '#26242B'},
+  alyaSekKaca: {...base, id: 'alyaSekKaca', kind: 'child', girl: true, skin: '#EDBE98', hair: 'girl', hairColor: '#2b1b17', top: 'tee', topColor: '#F6F4F8', bottomColor: '#2C93BD', shoeColor: '#26242B', accessory: 'glasses-round', glassesColor: '#D9436F'},
+  kawanAlya: {...base, id: 'kawanAlya', kind: 'child', skin: '#C98F66', hair: 'boy', hairColor: '#1f1512', top: 'tee', topColor: '#3FA796', bottomColor: '#5A4B8A', shoeColor: '#F2F2F2'},
+  ibuAlya: {...base, id: 'ibuAlya', skin: '#E2AD86', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#8FB7DE', top: 'kurung', topColor: '#C4668C'},
+  harithRumah: {...base, id: 'harithRumah', kind: 'child', skin: '#DDA880', hair: 'boy', hairColor: '#1f1512', top: 'tee', topColor: '#7FBCE8', bottomColor: '#4F5F9A'},
+  kawanBalqis: {...base, id: 'kawanBalqis', skin: '#D9A075', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#7FC2A8', top: 'kurung', topColor: '#5A66BE'},
+  ibuBayi: {...base, id: 'ibuBayi', skin: '#D9A074', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#C9A7E8', top: 'kurung', topColor: '#7C5AB8'},
+  bapaBayi: {...base, id: 'bapaBayi', skin: '#C9966B', hair: 'short', hairColor: '#2A1C16', top: 'tee', topColor: '#4F9A8A', accessory: null, bottomColor: '#3A3A44'},
+  bayi: {...base, id: 'bayi', kind: 'baby', skin: '#EDBE98', hair: 'baby', hairColor: '#3a2620', top: 'tee', topColor: '#FFF1D6', bottomColor: '#FFF1D6', shoeColor: '#FFF1D6', blush: 1},
 } satisfies Record<string, Preset3D>;
