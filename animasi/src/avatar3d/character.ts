@@ -4,10 +4,11 @@ import type {AvatarPreset} from '../components/Avatar';
 import {armTube, BODIES, BodyShape, buildShoe, buildStethoscope, buildTop, buildWatch, shortSleeve} from './body';
 import {Dyn, FaceParams, FaceRig, JAW, jawWeight} from './face';
 import {add, cone, cross, dot, ell, len, MeshData, mix, mul, norm, occlusion, SDF, smax, smin, smooth, sub, surfaceNets, V3} from './geo';
+import {buildCoat} from './coat';
 import {buildHair, HairStyle} from './hair';
 import {buildHand, HandPose} from './hand';
 import {buildHead, faceSDF, FaceMap, HEADS} from './head';
-import {buildHijab} from './hijab';
+import {buildHijab, HijabStyle} from './hijab';
 import {Arm, Leg, Legs, PoseDef} from './poses';
 import {toGeo} from './three-util';
 
@@ -20,6 +21,16 @@ export type Preset3D = AvatarPreset & {
   shoeColor?: string;
   sleeve?: 'short' | 'long';
   browColor?: string;
+  /** cara tudung dipakai; 'lilit' = kemas di leher, dengan anak tudung warna `capColor` */
+  hijabStyle?: HijabStyle;
+  capColor?: string;
+  /** top 'coat' (kot makmal): warna tunik di dalam bukaan dan hujung lengan */
+  innerColor?: string;
+  stethoColor?: string;
+  /** mata: warna iris; bibir berwarna; rona pipi 0..1 */
+  iris?: string;
+  lip?: string;
+  blush?: number;
 };
 
 export const kindOf = (p: Preset3D): Kind => p.kind ?? (p.hair === 'hijab' ? 'woman' : p.hair === 'short-grey' ? 'elder' : 'man');
@@ -139,9 +150,13 @@ export class Character {
     headG.add(this.slots.head);
     this.root.add(this.slots.body);
     let occ: SDF;
+    let wrap: SDF | undefined;
+    const wear = hijab ? preset.hijabStyle ?? 'bawal' : '';
     if (hijab) {
-      const hj = cached(`hijab|${kind}`, () => buildHijab(h, b));
+      const hj = cached(`hijab|${kind}|${wear}`, () => buildHijab(h, b, preset.hijabStyle));
       occ = hj.occluder;
+      wrap = hj.wrap;
+      if (hj.cap) put(headG, hj.cap, std(preset.capColor ?? '#1E3563', 0.92));
       const cm = std(preset.hijabColor ?? '#8E7CC3', 0.9);
       put(headG, hj.hood, cm);
       const dr = put(this.spine, hj.drape, cm);
@@ -154,7 +169,8 @@ export class Character {
       put(headG, hair.cap, std(new THREE.Color(preset.hairColor).multiplyScalar(0.55), 0.95, {envMapIntensity: 0.3}));
       put(headG, hair.locks, hm);
     }
-    const headData = own(cached(`head|${kind}|${preset.hair}`, () => buildHead(h, occ, 0.55, !hijab)));
+    const blush = preset.blush ?? 0.55;
+    const headData = own(cached(`head|${kind}|${preset.hair}|${wear}|${blush}`, () => buildHead(h, occ, blush, !hijab)));
     this.headBase = headData.pos.slice();
     this.headMesh = put(headG, headData, skin);
     this.headMesh.frustumCulled = false;
@@ -164,7 +180,9 @@ export class Character {
       brow,
       browThick: kind === 'woman' || kind === 'elderWoman' || preset.girl ? 0.62 : kind === 'child' ? 0.8 : 1,
       lash: kind === 'woman' || kind === 'elderWoman' || !!preset.girl,
-      lip: kind === 'woman' || kind === 'elderWoman' ? '#C9605E' : undefined,
+      lip: preset.lip ?? (kind === 'woman' || kind === 'elderWoman' ? '#C9605E' : undefined),
+      lips: !!preset.lip,
+      iris: preset.iris,
       glasses: preset.accessory === 'glasses-round' ? 'round' : preset.accessory ? 'square' : null,
       glassesColor: preset.glassesColor,
       glassesTucked: hijab,
@@ -173,7 +191,9 @@ export class Character {
     headG.add(this.face.group);
 
     /* badan */
-    const t = cached(`top|${kind}|${preset.top}|${hijab}`, () => buildTop(preset.top, preset.top === 'kurung' ? longTop(b) : b, hijab ? (() => 9) : (x, y, z) => Math.min(faceSDF(h)(x, y, z), 9)));
+    const lab = preset.top === 'coat' ? cached(`coat|${kind}|${wear}`, () => buildCoat(b, wrap ?? (() => 9))) : null;
+    const innerMat = std(preset.innerColor ?? '#1F3A6E', 0.9);
+    const t = lab ? {main: lab.coat, trim: [], inner: [], skin: [], surf: lab.surf} : cached(`top|${kind}|${preset.top}|${hijab}`, () => buildTop(preset.top, preset.top === 'kurung' ? longTop(b) : b, hijab ? (() => 9) : (x, y, z) => Math.min(faceSDF(h)(x, y, z), 9)));
     const inBody = (m: MeshData, mat: THREE.Material, cast = true) => {
       const o = put(this.spine, m, mat, cast);
       o.position.y = -b.hip[1];
@@ -191,11 +211,17 @@ export class Character {
     };
     t.main.forEach((m) => withHem(inBody(own(m), top)));
     t.trim.forEach((m) => withHem(inBody(own(m), trim, false)));
+    if (lab) {
+      const line = new THREE.MeshStandardMaterial({color: shift(preset.topColor, 0.6), roughness: 0.9});
+      lab.tunic.forEach((m) => withHem(inBody(own(m), innerMat)));
+      lab.trim.forEach((m) => withHem(inBody(own(m), line, false)));
+      lab.button.forEach((m) => withHem(inBody(own(m), new THREE.MeshStandardMaterial({color: shift(preset.topColor, 0.86), roughness: 0.45}))));
+    }
     t.inner.forEach((m) => inBody(m, std('#F4F1EC', 0.9)));
     t.skin.forEach((m) => inBody(m, skin));
     if (preset.stethoscope) {
-      const s = buildStethoscope(b, t.surf);
-      inBody(s.tube, new THREE.MeshStandardMaterial({color: '#25232b', roughness: 0.38}));
+      const s = buildStethoscope(b, t.surf, wrap);
+      inBody(s.tube, new THREE.MeshStandardMaterial({color: preset.stethoColor ?? '#25232b', roughness: 0.38}));
       const metal = new THREE.MeshStandardMaterial({color: '#d6d9df', roughness: 0.25, metalness: 0.55});
       inBody(s.metal, metal);
       inBody(s.disc, metal);
@@ -215,7 +241,15 @@ export class Character {
         this.spine.add(d.mesh);
         tubes.push([d, r0, rE, r1, end]);
       };
-      if (long) {
+      if (lab) {
+        tube(top, a.r * 1.5, a.r * 1.38, a.r * 1.36, 0.8);
+        tube(innerMat, a.r, a.r, a.r * 1.04, 0.95);
+        tube(skin, a.r * 0.8, a.r * 0.8, a.wrist, 1.02);
+        const R = a.r * 1.47;
+        put(upper, cached(`bahu|${R}`, () => surfaceNets(ell([0, 0, 0], [R, R, R]), [-R - 0.1, -R - 0.1, -R - 0.1], [R + 0.1, R + 0.1, R + 0.1], 0.06, () => [1, 1, 1])), top);
+        put(fore, cuffRing(a.fore, a.r * 1.46, 0.8), top);
+        put(fore, cuffRing(a.fore, a.r * 1.1, 0.93), innerMat, false);
+      } else if (long) {
         tube(top, a.r * 1.36, a.r * 1.24, a.r * 1.17, 0.92);
         tube(skin, a.r * 0.8, a.r * 0.8, a.wrist, 1.02);
         const cuff = shortSleeve(a.fore * 0.97, a.r * 1.2, a.r * 1.22);
@@ -457,13 +491,13 @@ export class Character {
 }
 
 /** Hujung lengan panjang: gelang kain yang berongga di pergelangan. */
-const cuffRing = (l: number, r: number): MeshData => {
+const cuffRing = (l: number, r: number, at = 0.88): MeshData => {
   const f: SDF = (x, y, z) => {
     const rr = Math.hypot(x, z);
     const side = Math.abs(rr - r * 0.93) - 0.035;
-    return smax(side, Math.abs(y + l * 0.88) - 0.13, 0.05);
+    return smax(side, Math.abs(y + l * at) - 0.13, 0.05);
   };
-  return surfaceNets(f, [-r - 0.1, -l * 0.88 - 0.25, -r - 0.1], [r + 0.1, -l * 0.88 + 0.25, r + 0.1], 0.036, (p) => {
+  return surfaceNets(f, [-r - 0.1, -l * at - 0.25, -r - 0.1], [r + 0.1, -l * at + 0.25, r + 0.1], 0.036, (p) => {
     const v = Math.hypot(p[0], p[2]) < r * 0.93 ? 0.5 : 1;
     return [v, v, v];
   });

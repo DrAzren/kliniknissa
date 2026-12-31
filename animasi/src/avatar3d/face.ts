@@ -41,6 +41,10 @@ export type FaceStyle = {
   browThick?: number;
   lash?: boolean;
   lip?: string;
+  /** warna iris; tanpa ini mata hitam-coklat biasa */
+  iris?: string;
+  /** bibir berwarna juga ketika mulut tertutup */
+  lips?: boolean;
   glasses?: 'round' | 'square' | null;
   glassesColor?: string;
   /** tangkai pendek yang berakhir di bawah tudung */
@@ -104,9 +108,14 @@ export class FaceRig {
   private tongue: THREE.Mesh;
   private lash: boolean;
   private browT: number;
+  private iris: THREE.Color | null;
+  private lips: Dyn[] = [];
+  private fullLips: boolean;
 
   constructor(private map: FaceMap, private h: HeadShape, st: FaceStyle, ref: number) {
-    const eyeMat = new THREE.MeshStandardMaterial({color: '#1a1110', roughness: 0.16, vertexColors: true});
+    this.iris = st.iris ? new THREE.Color(st.iris) : null;
+    this.fullLips = !!st.lips;
+    const eyeMat = new THREE.MeshStandardMaterial({color: this.iris ? '#ffffff' : '#1a1110', roughness: 0.16, vertexColors: true});
     const white = new THREE.MeshBasicMaterial({color: '#ffffff'});
     const browMat = new THREE.MeshStandardMaterial({color: st.brow, roughness: 0.6});
     const dark = new THREE.MeshStandardMaterial({color: '#4a1f1c', roughness: 0.7});
@@ -149,6 +158,13 @@ export class FaceRig {
     this.line = new Dyn(this.lineGeo(N), dark);
     this.line.mesh.renderOrder = 14;
     this.group.add(this.mask.mesh, this.cavity, this.tongue, this.teeth.mesh, this.rim.mesh, this.line.mesh);
+    if (st.lips)
+      for (const s of [1, -1] as const) {
+        const m = new Dyn(this.lipGeo(N, s), new THREE.MeshStandardMaterial({color: s > 0 ? lip.clone().multiplyScalar(0.86) : lip, roughness: 0.42}));
+        m.mesh.renderOrder = 13;
+        this.lips.push(m);
+        this.group.add(m.mesh);
+      }
     if (st.glasses) this.group.add(this.buildGlasses(st.glasses, st.glassesColor ?? '#3b3a42', !!st.glassesTucked));
     if (st.moustache) this.group.add(this.buildMoustache(st.moustache));
   }
@@ -199,8 +215,17 @@ export class FaceRig {
         const l = Math.hypot(nx, ny, nz);
         pos.set(q, p);
         nor.set([nx / l, ny / l, nz / l], p);
-        const b = smooth(0.45, 0, t) * L.e; // bawah mata coklat lembut
-        col.set([1 + b * 2.4, 1 + b * 1.3, 1 + b * 0.9], p);
+        if (this.iris) {
+          // iris coklat: anak mata gelap di tengah, cincin gelap di tepi, lebih cerah di bawah
+          const ex = L.x / (this.h.eyeW * 1.0), ey = y / (this.h.eyeH * 1.0);
+          const rr = Math.hypot(ex, ey);
+          const g = smooth(0.34, 0.56, rr) * smooth(1.02, 0.78, rr) * mix(0.4, 1.15, smooth(0.5, -0.6, ey)) * L.e;
+          const I = this.iris;
+          col.set([mix(0.012, I.r, g), mix(0.007, I.g, g), mix(0.006, I.b, g)], p);
+        } else {
+          const b = smooth(0.45, 0, t) * L.e; // bawah mata coklat lembut
+          col.set([1 + b * 2.4, 1 + b * 1.3, 1 + b * 0.9], p);
+        }
         p += 3;
       }
     return {pos, nor, col, idx: gridIdx};
@@ -291,8 +316,11 @@ export class FaceRig {
       pts.push(this.P(o.x, Math.sin(a) >= 0 ? o.top : o.bot, 0.008, f.mL * JAW));
     }
     return sweep(pts, {segs: 7, closed: true, up: [0, 0, 1], size: (t) => {
-      const low = Math.max(0, -Math.sin(t * Math.PI * 2));
-      return [0.02 + low * 0.012, 0.018 + low * 0.008];
+      const sn = Math.sin(t * Math.PI * 2);
+      const low = Math.max(0, -sn);
+      // bibir berwarna: nipis di hujung, penuh di bawah
+      const q = this.fullLips ? mix(0.5, 1, Math.pow(Math.abs(sn), 0.6)) : 1;
+      return [(0.02 + low * 0.012) * q, (0.018 + low * 0.008) * q];
     }});
   }
   private lineGeo(f: FaceParams): MeshData {
@@ -304,6 +332,24 @@ export class FaceRig {
     return sweep(pts, {segs: 7, up: [0, 0, 1], caps: true, size: (t) => {
       const k = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(t * 2 - 1), 3)), 0.5) * 0.75 + 0.25;
       return [0.021 * k, 0.016 * k];
+    }});
+  }
+  /** Bibir ketika mulut tertutup: 1 = atas (nipis), -1 = bawah (penuh). */
+  private lipGeo(f: FaceParams, side: 1 | -1): MeshData {
+    const pts: V3[] = [];
+    const n = 21;
+    const T = side > 0 ? 0.027 : 0.036;
+    const k = (s: number) => Math.pow(Math.max(0, 1 - Math.pow(Math.abs(s), side > 0 ? 2.2 : 2.6)), 0.75);
+    for (let i = 0; i < n; i++) {
+      const s = (i / (n - 1)) * 2 - 1;
+      const o = outline({...f, mU: 0, mL: 0}, s * 0.94, this.h.mouthY);
+      // lekuk kecil di tengah bibir atas
+      const dip = side > 0 ? 0.35 * Math.exp(-((s / 0.16) ** 2)) : 0;
+      pts.push(this.P(o.x, o.top + side * T * k(s) * (0.82 - dip * 0.4), 0.0, 0));
+    }
+    return sweep(pts, {segs: 8, up: [0, 0, 1], caps: true, size: (t) => {
+      const q = k(t * 2 - 1);
+      return [T * q + 0.003, 0.03 * q + 0.004];
     }});
   }
   private teethGeo(f: FaceParams): MeshData {
@@ -335,6 +381,10 @@ export class FaceRig {
     });
     const open = f.mU + f.mL > 0.03;
     this.line.mesh.visible = !open;
+    this.lips.forEach((m, i) => {
+      m.mesh.visible = !open;
+      if (!open) m.set(this.lipGeo(f, i ? -1 : 1));
+    });
     for (const m of [this.mask.mesh, this.cavity, this.tongue, this.teeth.mesh, this.rim.mesh]) m.visible = open;
     if (!open) {
       this.line.set(this.lineGeo(f));

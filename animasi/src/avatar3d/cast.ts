@@ -1,9 +1,11 @@
 // Barisan watak 3D. Dr. Azren ikut helaian rasmi "Dr. Azren – Spread Positivity" (scrubs teal, cermin mata bulat, stetoskop, jam).
+// Dr. Aminah ikut reka bentuk video gout 5 Nov (tudung turquoise dililit, kot putih terbuka, tunik navy, stetoskop navy).
 import type {Preset3D} from './character';
 
 const base = {skinShade: ''} as const;
 export const CAST = {
   azren: {...base, id: 'azren3d', kind: 'man', skin: '#EDB68C', hair: 'side-part', hairColor: '#1d1717', top: 'scrubs', topColor: '#17857E', accessory: 'glasses-round', glassesColor: '#6d6a72', stethoscope: true, watch: true},
+  aminah: {...base, id: 'aminah3d', kind: 'woman', skin: '#E3AC88', hair: 'hijab', hairColor: '#2A1C18', browColor: '#38241c', hijabColor: '#34AEBC', hijabStyle: 'lilit', capColor: '#1E3563', top: 'coat', topColor: '#F1F3F9', innerColor: '#1F3A72', bottomColor: '#1B2E57', shoeColor: '#23283A', stethoscope: true, stethoColor: '#22386B', iris: '#6A3517', lip: '#D9707A', blush: 0.8},
   suraya: {...base, id: 'suraya', skin: '#E3AA80', hair: 'hijab', hairColor: '#2A1C18', hijabColor: '#C77B8B', top: 'kurung', topColor: '#D9A441'},
   ayah: {...base, id: 'ayah', skin: '#CF9A70', hair: 'short', hairColor: '#1E1512', top: 'tee', topColor: '#3E6FB0', accessory: null, moustache: true, bottomColor: '#4A4038'},
   atok: {...base, id: 'atok', skin: '#C99268', hair: 'short-grey', hairColor: '#C9C6C6', top: 'tee', topColor: '#7C9A6B', accessory: 'glasses', glassesColor: '#4b3a30', bottomColor: '#6B5A4A'},

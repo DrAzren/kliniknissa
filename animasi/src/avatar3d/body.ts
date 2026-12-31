@@ -317,13 +317,23 @@ export const buildShoe = (s: number): {upper: MeshData; sole: MeshData; lace: Me
   };
 };
 
-/** Stetoskop tergantung di leher. */
-export const buildStethoscope = (b: BodyShape, surf: SDF): {tube: MeshData; metal: MeshData; disc: MeshData} => {
+/** Stetoskop tergantung di leher. `wrap` = lilitan tudung: tiub melingkar di luar kain dan lebih jauh dari tengah. */
+export const buildStethoscope = (b: BodyShape, surf0: SDF, wrap?: SDF): {tube: MeshData; metal: MeshData; disc: MeshData} => {
   const topY = b.torso[0][0];
   const k = b.shoulder[0] / 0.84;
-  const on = (x: number, y: number, o = 0.075) => frontOf(surf, x * k, topY + y * k, o);
+  const wide = wrap ? 0.14 : 0;
+  const surf: SDF = wrap ? (x, y, z) => Math.min(surf0(x, y, z), wrap(x, y, z)) : surf0;
+  const on = (x: number, y: number, o = 0.075) => frontOf(surf, x * k + Math.sign(x) * wide, topY + y * k, o);
   const behind: V3[] = [-88, -120, -150, 180, 150, 120, 88].map((d) => {
     const a = (d * Math.PI) / 180;
+    if (wrap) {
+      // cari permukaan luar kain dari arah luar
+      const y = topY + 0.1 - Math.cos(a) * 0.05;
+      const n: V3 = [Math.sin(a), 0, Math.cos(a)];
+      const t = trace(surf, [n[0] * 2, y, n[2] * 2], [-n[0], 0, -n[2]], 2);
+      const r = 2 - (t < 0 ? 1.3 : t) + 0.045;
+      return [n[0] * r, y, n[2] * r] as V3;
+    }
     return [Math.sin(a) * 0.5 * k, topY - 0.04 - Math.cos(a) * 0.1, -0.14 + Math.cos(a) * 0.42] as V3;
   });
   const yoke = on(-0.42, -0.82);
