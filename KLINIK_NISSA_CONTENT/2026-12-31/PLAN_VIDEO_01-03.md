@@ -23,7 +23,7 @@
 | # | Folder | Topic id | Tajuk | Watak (rekaan) | Aksara | Anggaran tempoh |
 |---|---|---|---|---|---|---|
 | 01 | VIDEO_01_KESIHATAN_PMOS | `pmos` | Haid Tak Teratur: PCOS Kini Bernama PMOS | Cik Balqis, 27 | 1,421 | ~87 s |
-| 02 | VIDEO_02_MENTAL_HEALTH_KERAP_MARAH | `kerap-marah` | Asyik Marah Anak? 5 Cara Tenangkan Diri | Puan Intan, 36, dan anaknya Harith | 1,450 | ~89 s |
+| 02 | VIDEO_02_MENTAL_HEALTH_KERAP_MARAH | `kerap-marah` | Asyik Marah Anak? 5 Cara Tenangkan Diri | Puan Intan, 36, dan anaknya Harith | 1,463 | ~90 s |
 | 03 | VIDEO_03_KANAK_KANAK_RABUN_JAUH | `rabun-jauh` | Anak Rabun Jauh? Cermin Mata Tak Rosakkan Mata | Adik Alya, 9, dan ibunya | 1,469 | ~91 s |
 
 Skrip penuh: `VIDEO_0N_*/narration_script.txt`. Tempoh dikira pada ~15.4 aksara sesaat, daripada enam video terakhir; rentak suara Dr. Aminah dalam video denggi hampir sama.
@@ -59,7 +59,7 @@ Tiada CPG KKM ditemui untuk ketiga-tiga topik ini semasa carian, jadi panduan KK
   - NHS *Depression*: mudah marah tersenarai sebagai gejala kemurungan.
 - ⚠️ **Perlu disemak:**
   - Kajian 2024 dibaca melalui kenyataan universiti, bukan kertas asal. "Memukul bantal" ialah contoh yang saya pilih.
-  - Ayat "saya", bukan "kamu" datang daripada Mayo Clinic, dibaca melalui petikan carian sahaja.
+  - "Cakap perasaan sendiri, jangan melabel anak" datang daripada nasihat Mayo Clinic (ayat "saya", bukan menyalahkan), dibaca melalui petikan carian sahaja.
   - "Takut mencederakan sesiapa" tiada nombor talian, ikut arahan sedia ada.
 
 ### 03 Rabun jauh (miopia)
@@ -95,9 +95,9 @@ Tiada CPG KKM ditemui untuk ketiga-tiga topik ini semasa carian, jadi panduan KK
 
 ## Anggaran kredit ElevenLabs (Higgsfield = 0)
 Anggaran dikira ~1 kredit / aksara. Tiga batch terakhir dicaj ~0.5 kredit / aksara, jadi kos sebenar mungkin sekitar separuh.
-- **A (~4,340; mungkin ≈ 2,170 sebenar):** suara sahaja (1,421 + 1,450 + 1,469), 1 take setiap video. Muzik dan SFX diguna semula.
-- **A+ (~4,354):** A ditambah 2 SFX baharu (burung di taman, suasana kelas).
-- **B (~5,640):** A ditambah 1 muzik baharu (~90 s) yang dikongsi ketiga-tiga video.
+- **A (~4,353; mungkin ≈ 2,180 sebenar):** suara sahaja (1,421 + 1,463 + 1,469), 1 take setiap video. Muzik dan SFX diguna semula.
+- **A+ (~4,367):** A ditambah 2 SFX baharu (burung di taman, suasana kelas).
+- **B (~5,655):** A ditambah 1 muzik baharu (~90 s) yang dikongsi ketiga-tiga video.
 
 Scribe = 0 kredit. Avatar, latar dan render 3D = 0 kredit.
 

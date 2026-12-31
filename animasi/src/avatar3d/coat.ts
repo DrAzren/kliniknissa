@@ -38,7 +38,7 @@ export const buildCoat = (b: BodyShape, near: SDF): Coat => {
   const hem = b.knee + 0.12;
   const L: BodyShape = {...b, hem, torso: [...b.torso, [hem, last[1] * 1.08, last[2] * 1.12, last[3]]]};
   const outer = torsoSDF(L, 0.1, T + 0.03, hem, 0.07);
-  const tunicHem = b.hip[1] - 0.85;
+  const tunicHem = hem + 0.2; // labuh hampir ke kelim kot, menutup celah antara kaki
   const tunic = torsoSDF(L, 0.015, T + 0.03, tunicHem, 0.05);
 
   /* bukaan: lebar di dada, sempit di pinggang, longgar semula di bawah */
