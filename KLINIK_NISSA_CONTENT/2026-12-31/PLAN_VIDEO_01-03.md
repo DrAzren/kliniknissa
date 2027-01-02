@@ -1,6 +1,6 @@
 # 2026-12-31 — 3 idea video animasi (Dr. Aminah, avatar 3D)
 
-> Status: **SIAP** pada 31 Dis 2026. Pengguna memilih pilihan A (suara sahaja). Kos sebenar ≈2,176.3 kredit ElevenLabs, 0 kredit Higgsfield. Belum dijadualkan. Butiran: `DAILY_PRODUCTION_REPORT.md`.
+> Status: **SIAP** pada 31 Dis 2026 dan dijadualkan di Metricool untuk Sabtu 2 Jan 2027 (10:30 rabun jauh, 12:20 PMOS, 18:20 kerap marah). Pengguna memilih pilihan A (suara sahaja). Kos sebenar ≈2,176.3 kredit ElevenLabs, 0 kredit Higgsfield. Butiran: `DAILY_PRODUCTION_REPORT.md`.
 
 ## Yang baharu: Dr. Aminah
 - **Suara:** klon ElevenLabs "Dr Aminah" (`uFdZbpnXsSJhPEhajxEx`), model `eleven_v4`, 1 take setiap video.

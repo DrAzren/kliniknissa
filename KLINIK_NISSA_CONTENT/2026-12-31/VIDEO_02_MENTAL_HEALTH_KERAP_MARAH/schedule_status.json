@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-31_VIDEO_02_MENTAL_HEALTH_KERAP_MARAH_kerap-marah",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Aminah' uFdZbpnXsSJhPEhajxEx, her name and 3D likeness; requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, TikTok auto-music OFF (made for kids not applicable, no YouTube)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request on 2027-01-02 (AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable, no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 498732851,
+      "uuid": "4449343673990138900",
+      "publish_at": "2027-01-02T18:20:00+08:00",
+      "networks": [
+        "facebook REEL",
+        "instagram REEL (shown on feed)",
+        "tiktok PUBLIC_TO_EVERYONE"
+      ],
+      "higgsfield_media": {
+        "video": "842c1fdf-dadb-4a42-9b46-eb3d13f2f423",
+        "thumbnail": "0a9c876b-f287-4bcd-963f-381bae2d29e5"
+      },
+      "is_ai_generated": false,
+      "commercial_content": false,
+      "auto_add_music": false
+    }
+  ],
   "suggested_tiktok_title": "Asyik marah anak? 5 cara tenangkan diri",
   "elevenlabs": {
     "flow_id": "jx0crybHYefBBbhBSXyX",
@@ -24,5 +43,5 @@
   },
   "higgsfield_credits": 0,
   "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
-  "notes": "Produced 2026-12-31. Medical review pending."
+  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Medical review still pending."
 }

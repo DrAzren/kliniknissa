@@ -7,7 +7,7 @@ Three animated videos presented by **Dr. Aminah**, as the user asked: her cloned
 
 The user approved option **A** on 2026-12-31: new voice only (1 take each, no retries). Music and SFX reused.
 
-Topics were checked against every earlier topic on every branch; none repeat. No helpline number. **No clinic CTA.** **Not scheduled.**
+Topics were checked against every earlier topic on every branch; none repeat. No helpline number. **No clinic CTA.** Scheduled on Metricool for 2 Jan 2027 (see *Scheduling* below).
 
 ## Video 1 — VIDEO_01_KESIHATAN_PMOS (`pmos`)
 - **Topic:** "Haid Tak Teratur: PCOS Kini Bernama PMOS" (PCOS was renamed on 12 May 2026).
@@ -69,7 +69,7 @@ No KKM (MOH) CPG was found for any of the three topics, so MOH guidance was **no
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (READY_NOT_SCHEDULED)
+- `schedule_status.json` (SCHEDULED)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈2,176.3 credits** (estimate before approval: ~4,353 for option A)
@@ -87,3 +87,18 @@ No KKM (MOH) CPG was found for any of the three topics, so MOH guidance was **no
 - Pronunciation could not be checked automatically. Please listen for: P-C-O-S, P-M-O-S, ultrabunyi, metabolisme, ovari, sista; otot, geram, degil, mencederakan, hulurkan; miopia, televisyen, juling, titis, salah salin.
 - Older records still mark Dr. Aminah's voice authorisation as unconfirmed. Please confirm that she agrees to the use of her voice, name and 3D likeness before publishing.
 - The cover of video 3 says "SEKOLAH BUKA 4 JANUARI", so it is best published by 4 January 2027.
+
+## Scheduling (Metricool, brand Klinik Nissa, Asia/Kuala_Lumpur)
+Requested 2027-01-02 ~09:55: "post hari ini". Scheduled for the same day, Saturday 2 Jan. Facebook Reel + Instagram Reel (shown on feed) + TikTok (public), auto-publish, caption = `caption_instagram.txt`, custom thumbnail. AI-generated label OFF (IG `isAiGenerated`, TikTok `isAigc`), commercial content OFF (TikTok own brand / third party), TikTok auto-music OFF. Made-for-kids: not applicable (no YouTube on this brand).
+
+| Time (MYT) | Video | Metricool post id | Why this slot |
+|---|---|---|---|
+| Sat 2 Jan 10:30 | VIDEO_03 Rabun Jauh | 498732631 | FB and TikTok 10:00 top hour of the day; parents still have the weekend for an eye test before school opens on Monday 4 Jan |
+| Sat 2 Jan 12:20 | VIDEO_01 PMOS | 498732725 | TikTok 12:00 second best, FB 12:00 third best (almost level with 11:00) |
+| Sat 2 Jan 18:20 | VIDEO_02 Kerap Marah | 498732851 | TikTok 18:00 third best, IG 18:00 strong; families at home in the evening |
+
+10:00, 12:00 and 18:00 are the three best hours of the day when the three networks are combined. Media uploaded to the user's Higgsfield storage (free `media_upload`, 0 credits); Metricool's own copies of the videos and covers were downloaded and are byte-identical to the local files. No other post was scheduled for these topics.
+
+These videos run 92–96 s. Earlier reels of 97.6 s and 98.4 s (17–18 Nov) published on all three networks, so the length is fine. The one earlier failure (head lice, 14 Dec, FB and IG) was a file-transfer error, not the length.
+
+Medical review and Dr. Aminah's consent were still unconfirmed when these were scheduled.

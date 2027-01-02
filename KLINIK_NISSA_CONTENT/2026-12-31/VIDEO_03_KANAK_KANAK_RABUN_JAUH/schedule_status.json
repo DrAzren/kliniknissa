@@ -1,13 +1,32 @@
 {
   "video_id": "2026-12-31_VIDEO_03_KANAK_KANAK_RABUN_JAUH_rabun-jauh",
-  "status": "READY_NOT_SCHEDULED",
+  "status": "SCHEDULED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Aminah' uFdZbpnXsSJhPEhajxEx, her name and 3D likeness; requested by the user)",
     "advertising_compliance_MAB": "NOT_APPLICABLE (no clinic CTA, no clinic branding)",
-    "publishing_instruction": "Do not schedule until the user asks. When scheduling: AI-generated label OFF, commercial content OFF, TikTok auto-music OFF (made for kids not applicable, no YouTube)."
+    "publishing_instruction": "Scheduled on Metricool at the user's request on 2027-01-02 (AI-generated label OFF, commercial content OFF, TikTok auto-music OFF; made for kids not applicable, no YouTube)."
   },
-  "scheduled_posts": [],
+  "scheduled_posts": [
+    {
+      "platform": "metricool",
+      "metricool_post_id": 498732631,
+      "uuid": "5284020540135391946",
+      "publish_at": "2027-01-02T10:30:00+08:00",
+      "networks": [
+        "facebook REEL",
+        "instagram REEL (shown on feed)",
+        "tiktok PUBLIC_TO_EVERYONE"
+      ],
+      "higgsfield_media": {
+        "video": "d68f85c2-b147-4b7e-b733-d99b1ce9c715",
+        "thumbnail": "691536bd-49bc-47eb-b85b-1c93f59f2051"
+      },
+      "is_ai_generated": false,
+      "commercial_content": false,
+      "auto_add_music": false
+    }
+  ],
   "suggested_tiktok_title": "Anak rabun jauh? 5 perkara ibu bapa perlu tahu",
   "elevenlabs": {
     "flow_id": "jx0crybHYefBBbhBSXyX",
@@ -24,5 +43,5 @@
   },
   "higgsfield_credits": 0,
   "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
-  "notes": "Produced 2026-12-31. Medical review pending."
+  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Medical review still pending."
 }
