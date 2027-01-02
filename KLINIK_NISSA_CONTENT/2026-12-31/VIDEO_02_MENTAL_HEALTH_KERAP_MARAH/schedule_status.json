@@ -1,6 +1,6 @@
 {
   "video_id": "2026-12-31_VIDEO_02_MENTAL_HEALTH_KERAP_MARAH_kerap-marah",
-  "status": "PARTIALLY_PUBLISHED",
+  "status": "PUBLISHED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Aminah' uFdZbpnXsSJhPEhajxEx, her name and 3D likeness; requested by the user)",
@@ -26,7 +26,7 @@
       "commercial_content": false,
       "auto_add_music": false,
       "publish_check": {
-        "checked_at": "2027-01-02T19:02:00+08:00",
+        "checked_at": "2027-01-02T21:31:00+08:00",
         "facebook": {
           "status": "PUBLISHED",
           "url": "https://facebook.com/reel/1050465861449586"
@@ -36,10 +36,12 @@
           "url": "https://www.instagram.com/reel/DhsJqLkST2i/"
         },
         "tiktok": {
-          "status": "AWAITING_CONFIRMATION",
-          "video_id": "7726153542818924551",
-          "publicly_visible": false,
-          "note": "TikTok has the upload, but its public page answers \"item doesn't exist\" (code 10204)"
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@klinik_nissa/video/7726153739098131730",
+          "publicly_visible": true,
+          "published_at": "2027-01-02T18:22:30+08:00",
+          "views_at_check": 434,
+          "temporary_id_shown_by_metricool": "7726153542818924551"
         }
       }
     }
@@ -60,5 +62,5 @@
   },
   "higgsfield_credits": 0,
   "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
-  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Published on Facebook and Instagram; not yet visible on TikTok. Medical review still pending."
+  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Published on all three networks. Medical review still pending."
 }

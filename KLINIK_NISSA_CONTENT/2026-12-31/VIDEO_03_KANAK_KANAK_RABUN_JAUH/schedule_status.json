@@ -26,7 +26,7 @@
       "commercial_content": false,
       "auto_add_music": false,
       "publish_check": {
-        "checked_at": "2027-01-02T19:02:00+08:00",
+        "checked_at": "2027-01-02T21:31:00+08:00",
         "facebook": {
           "status": "PUBLISHED",
           "url": "https://facebook.com/reel/1487848206274688"
@@ -38,7 +38,9 @@
         "tiktok": {
           "status": "PUBLISHED",
           "url": "https://www.tiktok.com/@klinik_nissa/video/7726032987871038740",
-          "publicly_visible": true
+          "publicly_visible": true,
+          "published_at": "2027-01-02T10:33:58+08:00",
+          "views_at_check": 1441
         }
       }
     }

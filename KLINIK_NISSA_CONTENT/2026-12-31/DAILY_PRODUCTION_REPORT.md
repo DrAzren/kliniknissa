@@ -103,16 +103,17 @@ These videos run 92–96 s. Earlier reels of 97.6 s and 98.4 s (17–18 Nov) pub
 
 Medical review and Dr. Aminah's consent were still unconfirmed when these were scheduled.
 
-## Publishing check (Sat 2 Jan 2027, 19:00 MYT)
-Requested by the user: "Semak malam ini". Read-only check; nothing was posted again. 7 of 9 posts are published.
+## Publishing check (Sat 2 Jan 2027, 19:00 and 21:30 MYT)
+Requested by the user: "Semak malam ini". Read-only check; nothing was posted again. **9 of 9 posts are published.**
 
-| Video | Facebook | Instagram | TikTok |
-|---|---|---|---|
-| VIDEO_03 Rabun Jauh (10:30) | [published](https://facebook.com/reel/1487848206274688) | [published](https://www.instagram.com/reel/DhrUAJQqiyV/) | [published, public page opens](https://www.tiktok.com/@klinik_nissa/video/7726032987871038740) |
-| VIDEO_01 PMOS (12:20) | [published](https://facebook.com/reel/1039680815866320) | [published](https://www.instagram.com/reel/DhrgkbYS5yQ/) | **not visible yet** (video id 7726060832425871378) |
-| VIDEO_02 Kerap Marah (18:20) | [published](https://facebook.com/reel/1050465861449586) | [published](https://www.instagram.com/reel/DhsJqLkST2i/) | **not visible yet** (video id 7726153542818924551) |
+| Video | Facebook | Instagram | TikTok | TikTok views at 21:31 |
+|---|---|---|---|---|
+| VIDEO_03 Rabun Jauh | [published](https://facebook.com/reel/1487848206274688) | [published](https://www.instagram.com/reel/DhrUAJQqiyV/) | [published 10:33](https://www.tiktok.com/@klinik_nissa/video/7726032987871038740) | 1,441 |
+| VIDEO_01 PMOS | [published](https://facebook.com/reel/1039680815866320) | [published](https://www.instagram.com/reel/DhrgkbYS5yQ/) | [published 12:23](https://www.tiktok.com/@klinik_nissa/video/7726061258666937652) | 931 |
+| VIDEO_02 Kerap Marah | [published](https://facebook.com/reel/1050465861449586) | [published](https://www.instagram.com/reel/DhsJqLkST2i/) | [published 18:22](https://www.tiktok.com/@klinik_nissa/video/7726153739098131730) | 434 |
 
 - Facebook and Instagram: status and links from Metricool. Their public pages need a login, so they were not opened from here.
-- TikTok, PMOS and Kerap Marah: Metricool shows `AWAITING_CONFIRMATION`. The uploads reached TikTok (the ids date from 12:21 and 18:21), but the public pages answer "item doesn't exist", the same as a made-up id, while Rabun Jauh opens normally. The cause is unknown; TikTok may still be reviewing them.
-- Do not post them again before the user has looked in the TikTok app: a second copy could appear twice.
-- Metricool analytics had no data for 2 Jan yet on any network.
+- TikTok: all three public pages open.
+- **Correction:** the 19:00 check said PMOS and Kerap Marah were not visible on TikTok. That was wrong; both had been public since 12:23 and 18:22. While a post is `AWAITING_CONFIRMATION`, Metricool shows a temporary number, and TikTok gives the published video a different one. The 19:00 check opened the temporary numbers.
+- At 21:30 Metricool still showed `AWAITING_CONFIRMATION` for Kerap Marah. Its video was found in the public video list of the clinic's own TikTok profile.
+- Next time: while Metricool shows `AWAITING_CONFIRMATION`, look for the video in the profile's public list instead of opening that number.
