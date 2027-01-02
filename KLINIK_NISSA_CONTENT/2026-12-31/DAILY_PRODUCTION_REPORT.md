@@ -69,7 +69,7 @@ No KKM (MOH) CPG was found for any of the three topics, so MOH guidance was **no
 - `caption_facebook.txt`, `caption_instagram.txt`, `caption_tiktok.txt` (no hashtags)
 - `storyboard.md`
 - `medical_references.md`
-- `schedule_status.json` (SCHEDULED)
+- `schedule_status.json` (publishing status, see *Publishing check* below)
 
 ## Usage (verified from tool responses)
 - **ElevenLabs:** **≈2,176.3 credits** (estimate before approval: ~4,353 for option A)
@@ -102,3 +102,17 @@ Requested 2027-01-02 ~09:55: "post hari ini". Scheduled for the same day, Saturd
 These videos run 92–96 s. Earlier reels of 97.6 s and 98.4 s (17–18 Nov) published on all three networks, so the length is fine. The one earlier failure (head lice, 14 Dec, FB and IG) was a file-transfer error, not the length.
 
 Medical review and Dr. Aminah's consent were still unconfirmed when these were scheduled.
+
+## Publishing check (Sat 2 Jan 2027, 19:00 MYT)
+Requested by the user: "Semak malam ini". Read-only check; nothing was posted again. 7 of 9 posts are published.
+
+| Video | Facebook | Instagram | TikTok |
+|---|---|---|---|
+| VIDEO_03 Rabun Jauh (10:30) | [published](https://facebook.com/reel/1487848206274688) | [published](https://www.instagram.com/reel/DhrUAJQqiyV/) | [published, public page opens](https://www.tiktok.com/@klinik_nissa/video/7726032987871038740) |
+| VIDEO_01 PMOS (12:20) | [published](https://facebook.com/reel/1039680815866320) | [published](https://www.instagram.com/reel/DhrgkbYS5yQ/) | **not visible yet** (video id 7726060832425871378) |
+| VIDEO_02 Kerap Marah (18:20) | [published](https://facebook.com/reel/1050465861449586) | [published](https://www.instagram.com/reel/DhsJqLkST2i/) | **not visible yet** (video id 7726153542818924551) |
+
+- Facebook and Instagram: status and links from Metricool. Their public pages need a login, so they were not opened from here.
+- TikTok, PMOS and Kerap Marah: Metricool shows `AWAITING_CONFIRMATION`. The uploads reached TikTok (the ids date from 12:21 and 18:21), but the public pages answer "item doesn't exist", the same as a made-up id, while Rabun Jauh opens normally. The cause is unknown; TikTok may still be reviewing them.
+- Do not post them again before the user has looked in the TikTok app: a second copy could appear twice.
+- Metricool analytics had no data for 2 Jan yet on any network.

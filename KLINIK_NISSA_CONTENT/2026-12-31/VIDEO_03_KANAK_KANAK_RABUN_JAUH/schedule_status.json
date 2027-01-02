@@ -1,6 +1,6 @@
 {
   "video_id": "2026-12-31_VIDEO_03_KANAK_KANAK_RABUN_JAUH_rabun-jauh",
-  "status": "SCHEDULED",
+  "status": "PUBLISHED",
   "approval_gate": {
     "medical_accuracy": "PENDING (medical_references.md, items marked 'Semak')",
     "voice_identity_authorization": "PENDING_CONFIRMATION (cloned voice 'Dr Aminah' uFdZbpnXsSJhPEhajxEx, her name and 3D likeness; requested by the user)",
@@ -24,7 +24,23 @@
       },
       "is_ai_generated": false,
       "commercial_content": false,
-      "auto_add_music": false
+      "auto_add_music": false,
+      "publish_check": {
+        "checked_at": "2027-01-02T19:02:00+08:00",
+        "facebook": {
+          "status": "PUBLISHED",
+          "url": "https://facebook.com/reel/1487848206274688"
+        },
+        "instagram": {
+          "status": "PUBLISHED",
+          "url": "https://www.instagram.com/reel/DhrUAJQqiyV/"
+        },
+        "tiktok": {
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@klinik_nissa/video/7726032987871038740",
+          "publicly_visible": true
+        }
+      }
     }
   ],
   "suggested_tiktok_title": "Anak rabun jauh? 5 perkara ibu bapa perlu tahu",
@@ -43,5 +59,5 @@
   },
   "higgsfield_credits": 0,
   "visual_style": "3D avatars built in code (three.js in Remotion), no AI images",
-  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Medical review still pending."
+  "notes": "Produced 2026-12-31. Scheduled 2027-01-02 for the same day. Published on all three networks. Medical review still pending."
 }
